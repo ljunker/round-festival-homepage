@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
-const sourceUrl = new URL('../../content.de.json', import.meta.url);
+const sourceUrl = new URL('../content.de.json', import.meta.url);
 const content = JSON.parse(await readFile(sourceUrl, 'utf8')).public;
 const { event, actions } = content;
 

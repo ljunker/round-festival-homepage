@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-const sourceUrl = new URL('../../content.de.json', import.meta.url);
+const sourceUrl = new URL('../content.de.json', import.meta.url);
 const content = JSON.parse(await readFile(sourceUrl, 'utf8')).public;
 const calendarUrl = new URL(`../public/${content.actions.calendar.downloadName}`, import.meta.url);
 const calendar = await readFile(calendarUrl, 'utf8');
