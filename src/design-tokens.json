@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0",
+  "sourceFlyerSpec": "1.7",
+  "homepageSpec": "1.0",
+  "dimensionUnit": "CSS px",
+  "colors": {
+    "background": "#FAF7F0",
+    "primaryBlue": "#284883",
+    "coral": "#F4AD98",
+    "turquoise": "#8EDBD0",
+    "teal": "#167B7B",
+    "onTeal": "#FFFFFF",
+    "white": "#FFFFFF",
+    "secondaryText": "#60708B",
+    "skylineTop": "#527E9F",
+    "skylineMiddle": "#A7C3CD",
+    "skylineEnd": "#FAF7F0",
+    "borderSubtle": "#C9CDD0",
+    "ectaBorder": "#617699",
+    "ectaSecondary": "#B8C9E6"
+  },
+  "typography": {
+    "family": "DejaVu Sans",
+    "fallback": "system-ui, sans-serif",
+    "weights": {
+      "regular": 400,
+      "bold": 700
+    },
+    "bodyMin": 16,
+    "bodyLineHeight": 1.5,
+    "titleRanges": {
+      "mobile": [
+        32,
+        44
+      ],
+      "tablet": [
+        52,
+        68
+      ],
+      "desktop": [
+        64,
+        88
+      ]
+    },
+    "titleLineHeight": 1.08,
+    "cityTrackingEm": [
+      0.14,
+      0.2
+    ]
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "radii": {
+    "infoCard": 20,
+    "organizationCard": 24,
+    "button": 10
+  },
+  "layout": {
+    "containerMax": 1200,
+    "breakpoints": {
+      "compact": 0,
+      "small": 480,
+      "medium": 768,
+      "large": 1024
+    },
+    "gutters": {
+      "compact": 16,
+      "small": 24,
+      "medium": 32,
+      "large": 40
+    },
+    "compactSkylineBelow": 480,
+    "heroGapCss": "clamp(24px, 4vw, 48px)"
+  },
+  "interaction": {
+    "targetMin": 44,
+    "decorativeMotion": false,
+    "darkMode": false
+  },
+  "notes": [
+    "Ranges are starting values; text fit and zoom take precedence.",
+    "onTeal is white for web readability; the flyer has not been changed."
+  ]
+}

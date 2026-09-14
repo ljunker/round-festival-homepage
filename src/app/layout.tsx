@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
 
 import content from '../generated/content.public.json';
-import tokens from '../../design-tokens.json';
+import tokens from '../design-tokens.json';
 import './globals.css';
 
 const publicContent = content;
