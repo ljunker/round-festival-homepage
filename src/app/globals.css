@@ -1,0 +1,565 @@
+@font-face {
+  font-family: 'DejaVu Sans';
+  src: url('/fonts/DejaVuSans.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DejaVu Sans';
+  src: url('/fonts/DejaVuSans-Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --background: var(--festival-background, #faf7f0);
+  --foreground: var(--festival-blue, #284883);
+  --card: var(--festival-background, #faf7f0);
+  --card-foreground: var(--festival-blue, #284883);
+  --primary: var(--festival-blue, #284883);
+  --primary-foreground: #ffffff;
+  --secondary: var(--festival-turquoise, #8edbd0);
+  --secondary-foreground: var(--festival-blue, #284883);
+  --muted: #f0ede6;
+  --muted-foreground: var(--festival-secondary, #60708b);
+  --accent: var(--festival-coral, #f4ad98);
+  --accent-foreground: var(--festival-blue, #284883);
+  --border: var(--festival-border, #c9cdd0);
+  --input: var(--festival-border, #c9cdd0);
+  --ring: #ffffff;
+  --radius: 0.625rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  overflow-x: clip;
+  background: var(--festival-background, #faf7f0);
+  color: var(--festival-blue, #284883);
+  font-family: 'DejaVu Sans', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+.site-container {
+  width: min(100% - 32px, 1200px);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 12px;
+  left: 12px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--festival-blue, #284883);
+  font-weight: 700;
+  transform: translateY(-180%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  outline: 3px solid var(--festival-blue, #284883);
+  outline-offset: 2px;
+}
+
+.site-header {
+  position: relative;
+  isolation: isolate;
+  min-height: 116px;
+}
+
+.coral-shape {
+  position: absolute;
+  z-index: -1;
+  top: -120px;
+  left: -80px;
+  width: min(82vw, 720px);
+  height: 235px;
+  border-radius: 64px;
+  background: var(--festival-coral, #f4ad98);
+  transform: rotate(-8deg);
+  transform-origin: center;
+}
+
+.header-inner {
+  padding-top: 28px;
+}
+
+.save-the-date {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.header-rule {
+  display: block;
+  width: 104px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: var(--festival-blue, #284883);
+}
+
+.festival-page {
+  padding-bottom: 64px;
+}
+
+.festival-hero {
+  position: relative;
+  isolation: isolate;
+  padding-top: 138px;
+}
+
+.hero-art {
+  position: absolute;
+  z-index: 0;
+  top: -12px;
+  right: -16px;
+  width: 190px;
+  height: 158px;
+}
+
+.turquoise-shape {
+  position: absolute;
+  inset: 16px -60px -22px 32px;
+  border-radius: 50px;
+  background: var(--festival-turquoise, #8edbd0);
+  transform: rotate(12deg);
+}
+
+.upper-butterfly {
+  position: absolute;
+  top: -14px;
+  left: 4px;
+  width: 72px;
+  height: auto;
+}
+
+.dancing-couple {
+  position: absolute;
+  right: 4px;
+  bottom: -8px;
+  width: 78px;
+  height: auto;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.festival-title {
+  display: flex;
+  margin: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  color: var(--festival-blue, #284883);
+  font-size: clamp(2rem, 10.2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.festival-title-kicker {
+  margin-bottom: 12px;
+  font-size: clamp(1.25rem, 6vw, 1.75rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+}
+
+.festival-title-line {
+  white-space: nowrap;
+}
+
+.festival-city {
+  margin: clamp(24px, 4vw, 48px) 0 0;
+  color: var(--festival-teal, #167b7b);
+  font-size: clamp(1.75rem, 8.7vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.16em;
+}
+
+.event-card {
+  position: relative;
+  isolation: isolate;
+  margin-top: clamp(24px, 4vw, 48px);
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--festival-teal, #167b7b);
+  color: var(--festival-on-teal, #ffffff);
+}
+
+.event-card-copy {
+  position: relative;
+  z-index: 1;
+  padding: 24px;
+}
+
+.event-date,
+.event-venue,
+.event-address,
+.event-status {
+  margin: 0;
+}
+
+.event-date {
+  max-width: 18ch;
+  font-size: clamp(1.625rem, 7.2vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+}
+
+.event-venue {
+  margin-top: 14px;
+  font-size: clamp(1.125rem, 4.8vw, 1.5rem);
+  font-weight: 700;
+}
+
+.event-address {
+  margin-top: 4px;
+  font-size: 1rem;
+}
+
+.event-status {
+  margin-top: 8px;
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.calendar-link {
+  display: inline-flex;
+  min-height: 48px;
+  margin-top: 24px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 18px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: var(--festival-background, #faf7f0);
+  color: var(--festival-blue, #284883);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.calendar-link:hover {
+  background: #ffffff;
+}
+
+.calendar-link:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 7px var(--festival-blue, #284883);
+}
+
+.card-butterfly {
+  position: absolute;
+  z-index: 0;
+  right: 18px;
+  bottom: 20px;
+  width: 54px;
+  height: auto;
+  opacity: 0.78;
+}
+
+.skyline {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+}
+
+.skyline img {
+  width: 100%;
+  height: auto;
+}
+
+.organizations {
+  margin-top: 40px;
+}
+
+.section-title {
+  margin: 0 0 20px;
+  font-size: clamp(1.5rem, 5.8vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.organization-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.organization-card {
+  display: grid;
+  min-height: 178px;
+  grid-template-columns: 92px minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  border: 2px solid var(--festival-border, #c9cdd0);
+  border-radius: 24px;
+}
+
+.organization-card-ecta {
+  border-color: var(--festival-ecta-border, #617699);
+  background: var(--festival-blue, #284883);
+  color: #ffffff;
+}
+
+.organization-card-butterflies {
+  background: var(--festival-background, #faf7f0);
+  color: var(--festival-blue, #284883);
+}
+
+.organization-logo {
+  width: 92px;
+  max-height: 104px;
+  object-fit: contain;
+}
+
+.organization-copy p {
+  margin: 0;
+  font-size: clamp(0.95rem, 3.7vw, 1.125rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.organization-copy .organization-meta {
+  margin-top: 6px;
+  color: var(--festival-ecta-secondary, #b8c9e6);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+
+.organization-card-butterflies .organization-meta {
+  color: var(--festival-secondary, #60708b);
+}
+
+.site-footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--festival-border, #c9cdd0);
+  color: var(--festival-secondary, #60708b);
+  font-size: 0.875rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (min-width: 480px) {
+  .site-container {
+    width: min(100% - 48px, 1200px);
+  }
+
+  .event-card-copy {
+    padding: 32px;
+  }
+
+  .organization-card {
+    grid-template-columns: 108px minmax(0, 1fr);
+    padding: 28px;
+  }
+
+  .organization-logo {
+    width: 108px;
+  }
+
+  .card-butterfly {
+    right: 30px;
+    bottom: 26px;
+    width: 64px;
+  }
+}
+
+@media (max-width: 479px) {
+  .calendar-link {
+    width: 100%;
+  }
+
+  .card-butterfly {
+    position: static;
+    width: 44px;
+    margin: 12px 0 -8px auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .site-container {
+    width: min(100% - 64px, 1200px);
+  }
+
+  .site-header {
+    min-height: 152px;
+  }
+
+  .coral-shape {
+    top: -150px;
+    left: -110px;
+    width: min(70vw, 820px);
+    height: 320px;
+  }
+
+  .header-inner {
+    padding-top: 42px;
+  }
+
+  .save-the-date {
+    font-size: 1rem;
+  }
+
+  .festival-hero {
+    display: grid;
+    min-height: 420px;
+    grid-template-columns: minmax(0, 2fr) minmax(230px, 1fr);
+    align-items: center;
+    gap: 40px;
+    padding-top: 12px;
+  }
+
+  .hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .hero-art {
+    position: relative;
+    z-index: -1;
+    top: auto;
+    right: auto;
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    height: 360px;
+  }
+
+  .turquoise-shape {
+    inset: -30px -150px -40px 14px;
+    border-radius: 96px;
+  }
+
+  .upper-butterfly {
+    top: -64px;
+    left: -10px;
+    width: 92px;
+  }
+
+  .dancing-couple {
+    right: 12%;
+    bottom: 18px;
+    width: 140px;
+  }
+
+  .festival-title {
+    font-size: clamp(3.25rem, 7vw, 5.5rem);
+  }
+
+  .festival-title-kicker {
+    margin-bottom: 16px;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+  }
+
+  .festival-city {
+    font-size: clamp(2.25rem, 4vw, 3rem);
+  }
+
+  .event-card-copy {
+    min-height: 280px;
+    padding: 36px 40px;
+  }
+
+  .event-date {
+    max-width: none;
+  }
+
+  .organizations {
+    margin-top: 56px;
+  }
+
+  .organization-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .organization-card {
+    min-height: 206px;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 24px;
+    padding: 28px;
+  }
+
+  .organization-logo {
+    width: 112px;
+    max-height: 122px;
+  }
+
+  .organization-copy p {
+    font-size: clamp(0.9rem, 1.5vw, 1.125rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-container {
+    width: min(100% - 80px, 1200px);
+  }
+
+  .site-header {
+    min-height: 168px;
+  }
+
+  .festival-hero {
+    min-height: 500px;
+    grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  }
+
+  .upper-butterfly {
+    width: 112px;
+  }
+
+  .dancing-couple {
+    width: 176px;
+  }
+
+  .event-card-copy {
+    padding: 40px;
+  }
+}
+
+@media (forced-colors: active) {
+  .calendar-link,
+  .skip-link {
+    border: 2px solid ButtonText;
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "locale": "de-DE",
+  "phase": "save_the_date",
+  "site": {
+    "title": "ECTA Round Dance Festival 2027 · Hamburg",
+    "description": "ECTA Round Dance Festival vom 21. bis 23. Mai 2027 in der Sporthalle Wegenkamp in Hamburg-Stellingen. Weitere Informationen folgen.",
+    "canonicalUrl": "https://round-festival.kryptikk.de",
+    "imprintHref": null,
+    "privacyHref": null
+  },
+  "event": {
+    "id": "b1ce9e52-6c31-4d42-a403-c6b57a969017",
+    "name": "ECTA Round Dance Festival",
+    "eyebrow": "SAVE THE DATE",
+    "titleLines": [
+      "ECTA",
+      "ROUND DANCE",
+      "FESTIVAL"
+    ],
+    "cityLabel": "HAMBURG",
+    "dateLabel": "21.–23. MAI 2027",
+    "startDate": "2027-05-21",
+    "endDateInclusive": "2027-05-23",
+    "timeZone": "Europe/Berlin",
+    "startTime": null,
+    "endTime": null,
+    "allDay": true,
+    "location": {
+      "name": "Sporthalle Wegenkamp",
+      "street": "Wegenkamp",
+      "houseNumber": "7",
+      "postalCode": "22527",
+      "city": "Hamburg",
+      "district": "Stellingen",
+      "displayAddress": "Wegenkamp 7 · 22527 Hamburg-Stellingen",
+      "mapHref": null
+    },
+    "statusText": "Weitere Informationen folgen"
+  },
+  "actions": {
+    "calendar": {
+      "label": "Termin vormerken",
+      "downloadName": "ecta-round-dance-festival-2027.ics"
+    },
+    "flyer": {
+      "label": "Flyer herunterladen",
+      "href": null,
+      "published": false
+    }
+  },
+  "organizationsTitle": "Mit dabei",
+  "organizations": [
+    {
+      "id": "ecta",
+      "name": "European Callers and Teachers Association",
+      "lines": [
+        "European Callers and",
+        "Teachers Association",
+        "ROUND DANCE COUNCIL"
+      ],
+      "logo": "assets/ecta-logo.svg",
+      "surfaceToken": "primaryBlue",
+      "href": null
+    },
+    {
+      "id": "butterflies",
+      "name": "Butterflies Round Dance Club Hamburg e. V.",
+      "lines": [
+        "Butterflies",
+        "Round Dance Club",
+        "HAMBURG E. V."
+      ],
+      "logo": "assets/butterflies-logo.png",
+      "surfaceToken": "background",
+      "href": null
+    }
+  ],
+  "program": [],
+  "registration": null,
+  "prices": [],
+  "instructors": [],
+  "faq": []
+}
