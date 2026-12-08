@@ -10,7 +10,9 @@ Statische Website für das ECTA Round Dance Festival 2027 in Hamburg, erreichbar
 |---|---|
 | `src/content.de.json` | alle Texte und Termindaten (Quelle). Daraus werden `src/generated/content.public.json` und die Kalenderdatei `.ics` erzeugt |
 | `src/design-tokens.json` | Farben, Schrift, Abstände |
-| `src/app/` | Seite (`page.tsx`), Layout und CSS |
+| `src/app/` | Startseite (`page.tsx`), Layout und CSS |
+| `src/app/accommodation/`, `src/app/directions/` | Unterseiten `/accommodation` (Unterkunft) und `/directions` (Anreise), wie auf der Infoseite des Flyers verlinkt. Noch ohne Inhalt und noch nirgends verlinkt |
+| `src/app/_components/` | gemeinsame Bausteine (Flächen, Kopfbereich, Unterseiten-Vorlage) |
 | `src/public/` | Grafiken, Schriften, `og.png` (Vorschaubild für Links), Favicon |
 | `deploy/nginx/` | nginx-Konfiguration des Servers |
 
@@ -86,7 +88,9 @@ scp deploy/nginx/round-festival.kryptikk.de.conf USER@SERVER:/tmp/
 ssh USER@SERVER 'sudo mv /tmp/round-festival.kryptikk.de.conf /etc/nginx/sites-available/ && sudo nginx -t && sudo systemctl reload nginx'
 ```
 
-Bei reinen Inhalts- oder Designänderungen ist kein nginx-Reload nötig.
+Bei reinen Inhalts- oder Designänderungen ist kein nginx-Reload nötig. Für die Unterseiten
+(`/accommodation`, `/directions`) braucht der Server `try_files $uri $uri.html …`, weil der
+Build sie als `accommodation.html` und `directions.html` ablegt.
 
 ### 4. Kontrollieren
 
