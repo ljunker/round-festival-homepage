@@ -79,6 +79,32 @@
         "href": null
       }
     ],
+    "subpages": {
+      "festivalLine": "21.–23.05.2027 · HAMBURG",
+      "pendingText": "Informationen folgen",
+      "pendingTextTranslation": "More information to follow",
+      "backLinkLabel": "Zur Startseite",
+      "accommodation": {
+        "path": "/accommodation",
+        "metaTitle": "Unterkunft · ECTA Round Dance Festival 2027",
+        "metaDescription": "Hotelliste für das ECTA Round Dance Festival vom 21. bis 23. Mai 2027 in Hamburg. Weitere Informationen folgen.",
+        "eyebrow": "UNTERKUNFT",
+        "eyebrowTranslation": "ACCOMMODATION",
+        "title": "Hotelliste",
+        "titleTranslation": "Hotel list"
+      },
+      "directions": {
+        "path": "/directions",
+        "metaTitle": "Anreise · ECTA Round Dance Festival 2027",
+        "metaDescription": "Wegbeschreibung zur Sporthalle Wegenkamp in Hamburg-Stellingen für das ECTA Round Dance Festival 2027. Weitere Informationen folgen.",
+        "eyebrow": "ANREISE",
+        "eyebrowTranslation": "GETTING THERE",
+        "title": "Wegbeschreibung",
+        "titleTranslation": "Directions",
+        "venueHeading": "VERANSTALTUNGSORT",
+        "venueHeadingTranslation": "VENUE"
+      }
+    },
     "program": [],
     "registration": null,
     "prices": [],
