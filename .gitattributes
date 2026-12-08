@@ -1,0 +1,2 @@
+# iCalendar (RFC 5545) verlangt CRLF-Zeilenenden; die Tests prüfen das.
+*.ics text eol=crlf
