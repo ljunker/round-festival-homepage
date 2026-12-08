@@ -11,14 +11,16 @@
   "event": {
     "id": "b1ce9e52-6c31-4d42-a403-c6b57a969017",
     "name": "ECTA Round Dance Festival",
-    "eyebrow": "SAVE THE DATE",
+    "eyebrow": "EINLADUNG",
+    "eyebrowTranslation": "INVITATION",
     "titleLines": [
       "ECTA",
       "ROUND DANCE",
       "FESTIVAL"
     ],
     "cityLabel": "HAMBURG",
-    "dateLabel": "21.–23. MAI 2027",
+    "dateLabel": "21.–23.05.2027",
+    "dateLabelAccessible": "21. bis 23. Mai 2027",
     "startDate": "2027-05-21",
     "endDateInclusive": "2027-05-23",
     "timeZone": "Europe/Berlin",

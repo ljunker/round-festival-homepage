@@ -16,19 +16,19 @@
 
 :root {
   --background: var(--festival-background, #faf7f0);
-  --foreground: var(--festival-blue, #284883);
+  --foreground: var(--festival-blue, #1d488b);
   --card: var(--festival-background, #faf7f0);
-  --card-foreground: var(--festival-blue, #284883);
-  --primary: var(--festival-blue, #284883);
+  --card-foreground: var(--festival-blue, #1d488b);
+  --primary: var(--festival-blue, #1d488b);
   --primary-foreground: #ffffff;
   --secondary: var(--festival-turquoise, #8edbd0);
-  --secondary-foreground: var(--festival-blue, #284883);
+  --secondary-foreground: var(--festival-blue, #1d488b);
   --muted: #f0ede6;
-  --muted-foreground: var(--festival-secondary, #60708b);
+  --muted-foreground: var(--festival-secondary, #65758a);
   --accent: var(--festival-coral, #f4ad98);
-  --accent-foreground: var(--festival-blue, #284883);
-  --border: var(--festival-border, #c9cdd0);
-  --input: var(--festival-border, #c9cdd0);
+  --accent-foreground: var(--festival-blue, #1d488b);
+  --border: var(--festival-border, #c7cdd0);
+  --input: var(--festival-border, #c7cdd0);
   --ring: #ffffff;
   --radius: 0.625rem;
 }
@@ -43,11 +43,15 @@ html {
 }
 
 body {
+  --mint-width: clamp(34px, 9.5vw, 104px);
+  --mint-top: clamp(28px, 7vw, 76px);
+  position: relative;
+  isolation: isolate;
   min-width: 320px;
   margin: 0;
   overflow-x: clip;
   background: var(--festival-background, #faf7f0);
-  color: var(--festival-blue, #284883);
+  color: var(--festival-blue, #1d488b);
   font-family: 'DejaVu Sans', system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.5;
@@ -77,200 +81,223 @@ a {
   padding: 10px 14px;
   border-radius: 10px;
   background: #ffffff;
-  color: var(--festival-blue, #284883);
+  color: var(--festival-blue, #1d488b);
   font-weight: 700;
   transform: translateY(-180%);
 }
 
 .skip-link:focus {
   transform: translateY(0);
-  outline: 3px solid var(--festival-blue, #284883);
+  outline: 3px solid var(--festival-blue, #1d488b);
   outline-offset: 2px;
 }
 
-.site-header {
-  position: relative;
-  isolation: isolate;
-  min-height: 116px;
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Flächen wie im Flyer (rdf-flyer/assets/flaechen.svg) */
+.page-shapes {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: 0;
+  pointer-events: none;
 }
 
 .coral-shape {
   position: absolute;
-  z-index: -1;
-  top: -120px;
-  left: -80px;
-  width: min(82vw, 720px);
-  height: 235px;
-  border-radius: 64px;
-  background: var(--festival-coral, #f4ad98);
-  transform: rotate(-8deg);
-  transform-origin: center;
+  top: 0;
+  left: 0;
+  width: min(66vw, 720px);
+  height: auto;
+  fill: var(--festival-coral, #f4ad98);
+}
+
+.mint-shape {
+  position: absolute;
+  top: var(--mint-top);
+  right: 0;
+  width: var(--mint-width);
+  height: auto;
+  fill: var(--festival-turquoise, #8edbd0);
+}
+
+.site-header {
+  position: relative;
 }
 
 .header-inner {
-  padding-top: 28px;
+  padding-top: clamp(22px, 5vw, 44px);
 }
 
-.save-the-date {
+.eyebrow {
+  display: inline-flex;
   margin: 0;
-  font-size: 0.875rem;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.eyebrow-main {
+  font-size: clamp(0.875rem, 2.6vw, 1.125rem);
   font-weight: 700;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.24em;
+  line-height: 1.2;
+}
+
+.eyebrow-translation {
+  font-size: clamp(0.5625rem, 1.5vw, 0.6875rem);
+  letter-spacing: 0.14em;
+  line-height: 1.2;
 }
 
 .header-rule {
   display: block;
-  width: 104px;
-  height: 4px;
-  margin-top: 10px;
+  width: clamp(72px, 15vw, 132px);
+  height: 3px;
+  margin-top: 8px;
   border-radius: 999px;
-  background: var(--festival-blue, #284883);
+  background: var(--festival-blue, #1d488b);
 }
 
 .festival-page {
-  padding-bottom: 64px;
+  padding-bottom: 48px;
 }
 
 .festival-hero {
-  position: relative;
-  isolation: isolate;
-  padding-top: 138px;
-}
-
-.hero-art {
-  position: absolute;
-  z-index: 0;
-  top: -12px;
-  right: -16px;
-  width: 190px;
-  height: 158px;
-}
-
-.turquoise-shape {
-  position: absolute;
-  inset: 16px -60px -22px 32px;
-  border-radius: 50px;
-  background: var(--festival-turquoise, #8edbd0);
-  transform: rotate(12deg);
-}
-
-.upper-butterfly {
-  position: absolute;
-  top: -14px;
-  left: 4px;
-  width: 72px;
-  height: auto;
-}
-
-.dancing-couple {
-  position: absolute;
-  right: 4px;
-  bottom: -8px;
-  width: 78px;
-  height: auto;
-}
-
-.hero-copy {
-  position: relative;
-  z-index: 1;
+  padding-top: clamp(56px, 14vw, 150px);
 }
 
 .festival-title {
   display: flex;
   margin: 0;
+  padding-right: calc(var(--mint-width) - 8px);
   flex-direction: column;
   align-items: flex-start;
-  color: var(--festival-blue, #284883);
-  font-size: clamp(2rem, 10.2vw, 2.75rem);
+  color: var(--festival-blue, #1d488b);
   font-weight: 700;
   line-height: 1.08;
-  letter-spacing: -0.035em;
 }
 
 .festival-title-kicker {
-  margin-bottom: 12px;
-  font-size: clamp(1.25rem, 6vw, 1.75rem);
+  margin-bottom: 0.15em;
+  font-size: clamp(1.25rem, 5.4vw, 2.75rem);
   font-weight: 400;
-  letter-spacing: 0.08em;
-  line-height: 1.15;
+  letter-spacing: 0.02em;
 }
 
-.festival-title-line {
+.festival-title-main {
+  font-size: clamp(1.625rem, 7.6vw, 4.75rem);
+  letter-spacing: -0.01em;
+}
+
+/* Datum zwischen den Tanzpaaren, darunter HAMBURG, auf der Mittelachse */
+.date-stage {
+  display: grid;
+  max-width: 1040px;
+  margin-inline: auto;
+  margin-top: clamp(16px, 3.5vw, 40px);
+  grid-template-columns: var(--couple-width) minmax(0, 1fr) var(--couple-width);
+  align-items: center;
+  gap: clamp(4px, 2vw, 32px);
+  --couple-width: clamp(46px, 16vw, 190px);
+}
+
+.dancing-couple {
+  width: 100%;
+  height: auto;
+}
+
+.date-stage-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(14px, 4.5vw, 56px);
+  text-align: center;
+}
+
+.festival-date,
+.festival-city {
+  margin: 0;
+}
+
+.festival-date {
+  color: var(--festival-blue, #1d488b);
+  font-size: clamp(1.125rem, 6.2vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
   white-space: nowrap;
 }
 
 .festival-city {
-  margin: clamp(24px, 4vw, 48px) 0 0;
+  padding-left: 0.22em;
   color: var(--festival-teal, #167b7b);
-  font-size: clamp(1.75rem, 8.7vw, 3rem);
+  font-size: clamp(1.375rem, 6.2vw, 3.5rem);
   font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: 0.16em;
+  line-height: 1.1;
+  letter-spacing: 0.22em;
 }
 
+/* Info-Box */
 .event-card {
-  position: relative;
-  isolation: isolate;
-  margin-top: clamp(24px, 4vw, 48px);
-  overflow: hidden;
+  display: flex;
+  margin-top: clamp(20px, 4vw, 48px);
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
   border-radius: 20px;
   background: var(--festival-teal, #167b7b);
   color: var(--festival-on-teal, #ffffff);
 }
 
-.event-card-copy {
-  position: relative;
-  z-index: 1;
-  padding: 24px;
-}
-
-.event-date,
 .event-venue,
 .event-address,
 .event-status {
   margin: 0;
 }
 
-.event-date {
-  max-width: 18ch;
-  font-size: clamp(1.625rem, 7.2vw, 2.75rem);
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: 0.04em;
-}
-
 .event-venue {
-  margin-top: 14px;
-  font-size: clamp(1.125rem, 4.8vw, 1.5rem);
+  font-size: clamp(1.25rem, 3.6vw, 2rem);
   font-weight: 700;
+  line-height: 1.2;
 }
 
 .event-address {
-  margin-top: 4px;
-  font-size: 1rem;
+  margin-top: 6px;
+  font-size: clamp(1rem, 2.6vw, 1.25rem);
 }
 
 .event-status {
-  margin-top: 8px;
-  font-size: 0.875rem;
-  letter-spacing: 0.08em;
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 .calendar-link {
   display: inline-flex;
   min-height: 48px;
-  margin-top: 24px;
   align-items: center;
   justify-content: center;
+  align-self: flex-start;
   gap: 10px;
   padding: 11px 18px;
   border: 2px solid transparent;
   border-radius: 10px;
   background: var(--festival-background, #faf7f0);
-  color: var(--festival-blue, #284883);
+  color: var(--festival-blue, #1d488b);
   font-weight: 700;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .calendar-link:hover {
@@ -280,23 +307,12 @@ a {
 .calendar-link:focus-visible {
   outline: 3px solid #ffffff;
   outline-offset: 4px;
-  box-shadow: 0 0 0 7px var(--festival-blue, #284883);
-}
-
-.card-butterfly {
-  position: absolute;
-  z-index: 0;
-  right: 18px;
-  bottom: 20px;
-  width: 54px;
-  height: auto;
-  opacity: 0.78;
+  box-shadow: 0 0 0 7px var(--festival-blue, #1d488b);
 }
 
 .skyline {
-  display: block;
-  width: 100%;
-  margin-top: 14px;
+  max-width: 1000px;
+  margin: clamp(20px, 4vw, 44px) auto 0;
 }
 
 .skyline img {
@@ -304,15 +320,9 @@ a {
   height: auto;
 }
 
+/* Logo-Kacheln */
 .organizations {
-  margin-top: 40px;
-}
-
-.section-title {
-  margin: 0 0 20px;
-  font-size: clamp(1.5rem, 5.8vw, 2.25rem);
-  font-weight: 700;
-  line-height: 1.2;
+  margin-top: clamp(24px, 4.5vw, 52px);
 }
 
 .organization-grid {
@@ -322,56 +332,60 @@ a {
 
 .organization-card {
   display: grid;
-  min-height: 178px;
-  grid-template-columns: 92px minmax(0, 1fr);
+  grid-template-columns: 72px minmax(0, 1fr);
   align-items: center;
-  gap: 20px;
-  padding: 24px;
-  border: 2px solid var(--festival-border, #c9cdd0);
+  gap: 16px;
+  padding: 18px 20px;
   border-radius: 24px;
 }
 
 .organization-card-ecta {
-  border-color: var(--festival-ecta-border, #617699);
-  background: var(--festival-blue, #284883);
+  background: var(--festival-blue, #1d488b);
   color: #ffffff;
 }
 
 .organization-card-butterflies {
+  border: 1px solid var(--festival-border, #c7cdd0);
   background: var(--festival-background, #faf7f0);
-  color: var(--festival-blue, #284883);
+  color: var(--festival-blue, #1d488b);
 }
 
 .organization-logo {
-  width: 92px;
-  max-height: 104px;
+  width: 72px;
+  max-height: 80px;
   object-fit: contain;
 }
 
 .organization-copy p {
   margin: 0;
-  font-size: clamp(0.95rem, 3.7vw, 1.125rem);
+  font-size: clamp(0.95rem, 3.4vw, 1.125rem);
   font-weight: 700;
-  line-height: 1.35;
+  line-height: 1.3;
+}
+
+.organization-card-butterflies .organization-copy p:first-child {
+  font-size: clamp(1.25rem, 4.4vw, 1.5rem);
+  line-height: 1.2;
 }
 
 .organization-copy .organization-meta {
-  margin-top: 6px;
+  margin-top: 4px;
   color: var(--festival-ecta-secondary, #b8c9e6);
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   font-weight: 400;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.06em;
 }
 
 .organization-card-butterflies .organization-meta {
-  color: var(--festival-secondary, #60708b);
+  color: var(--festival-secondary, #65758a);
+  letter-spacing: 0.14em;
 }
 
 .site-footer {
-  margin-top: 48px;
+  margin-top: 40px;
   padding-top: 24px;
-  border-top: 1px solid var(--festival-border, #c9cdd0);
-  color: var(--festival-secondary, #60708b);
+  border-top: 1px solid var(--festival-border, #c7cdd0);
+  color: var(--festival-secondary, #65758a);
   font-size: 0.875rem;
 }
 
@@ -384,23 +398,19 @@ a {
     width: min(100% - 48px, 1200px);
   }
 
-  .event-card-copy {
-    padding: 32px;
+  .event-card {
+    padding: 28px 32px;
   }
 
   .organization-card {
-    grid-template-columns: 108px minmax(0, 1fr);
-    padding: 28px;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 20px;
+    padding: 20px 24px;
   }
 
   .organization-logo {
-    width: 108px;
-  }
-
-  .card-butterfly {
-    right: 30px;
-    bottom: 26px;
-    width: 64px;
+    width: 88px;
+    max-height: 96px;
   }
 }
 
@@ -409,10 +419,14 @@ a {
     width: 100%;
   }
 
-  .card-butterfly {
-    position: static;
-    width: 44px;
-    margin: 12px 0 -8px auto;
+  .organization-card {
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 14px;
+    padding: 16px 18px;
+  }
+
+  .organization-logo {
+    width: 60px;
   }
 }
 
@@ -421,108 +435,27 @@ a {
     width: min(100% - 64px, 1200px);
   }
 
-  .site-header {
-    min-height: 152px;
-  }
-
-  .coral-shape {
-    top: -150px;
-    left: -110px;
-    width: min(70vw, 820px);
-    height: 320px;
-  }
-
-  .header-inner {
-    padding-top: 42px;
-  }
-
-  .save-the-date {
-    font-size: 1rem;
-  }
-
-  .festival-hero {
-    display: grid;
-    min-height: 420px;
-    grid-template-columns: minmax(0, 2fr) minmax(230px, 1fr);
+  .event-card {
+    flex-direction: row;
     align-items: center;
-    gap: 40px;
-    padding-top: 12px;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 32px 40px;
   }
 
-  .hero-copy {
-    grid-column: 1;
-    grid-row: 1;
+  .calendar-link {
+    align-self: center;
   }
 
-  .hero-art {
-    position: relative;
-    z-index: -1;
-    top: auto;
-    right: auto;
-    grid-column: 2;
-    grid-row: 1;
-    width: 100%;
-    height: 360px;
-  }
-
-  .turquoise-shape {
-    inset: -30px -150px -40px 14px;
-    border-radius: 96px;
-  }
-
-  .upper-butterfly {
-    top: -64px;
-    left: -10px;
-    width: 92px;
-  }
-
-  .dancing-couple {
-    right: 12%;
-    bottom: 18px;
-    width: 140px;
-  }
-
-  .festival-title {
-    font-size: clamp(3.25rem, 7vw, 5.5rem);
-  }
-
-  .festival-title-kicker {
-    margin-bottom: 16px;
-    font-size: clamp(1.5rem, 2.5vw, 2rem);
-  }
-
-  .festival-city {
-    font-size: clamp(2.25rem, 4vw, 3rem);
-  }
-
-  .event-card-copy {
-    min-height: 280px;
-    padding: 36px 40px;
-  }
-
-  .event-date {
-    max-width: none;
-  }
-
-  .organizations {
-    margin-top: 56px;
+  /* Ab Tablet steht der Titel wie im Flyer in einer Zeile neben der Mint-Form. */
+  .festival-title-main {
+    font-size: min(4.75rem, calc((100vw - 80px - var(--mint-width)) / 14));
+    white-space: nowrap;
   }
 
   .organization-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
-  }
-
-  .organization-card {
-    min-height: 206px;
-    grid-template-columns: 112px minmax(0, 1fr);
-    gap: 24px;
-    padding: 28px;
-  }
-
-  .organization-logo {
-    width: 112px;
-    max-height: 122px;
   }
 
   .organization-copy p {
@@ -533,27 +466,6 @@ a {
 @media (min-width: 1024px) {
   .site-container {
     width: min(100% - 80px, 1200px);
-  }
-
-  .site-header {
-    min-height: 168px;
-  }
-
-  .festival-hero {
-    min-height: 500px;
-    grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
-  }
-
-  .upper-butterfly {
-    width: 112px;
-  }
-
-  .dancing-couple {
-    width: 176px;
-  }
-
-  .event-card-copy {
-    padding: 40px;
   }
 }
 

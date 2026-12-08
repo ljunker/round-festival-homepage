@@ -1,4 +1,4 @@
-/* oxlint-disable next/no-img-element -- Local, dimensioned SVG/PNG assets preserve the supplied artwork and responsive picture source. */
+/* oxlint-disable next/no-img-element -- Local, dimensioned SVG/PNG assets preserve the supplied artwork. */
 import { CalendarDays } from 'lucide-react';
 
 import content from '../generated/content.public.json';
@@ -12,78 +12,122 @@ export default function Home() {
         Zum Hauptinhalt
       </a>
 
+      <div className="page-shapes" aria-hidden="true">
+        <svg
+          className="coral-shape"
+          viewBox="-3 -3 98.3 32.2"
+          preserveAspectRatio="xMinYMin meet"
+          focusable="false"
+        >
+          <path d="M -3,-3 H 92.71 L 94.98,10.92 C 95.83,14.79 94.27,17.15 90.30,18.00 L -3,29.20 Z" />
+        </svg>
+        <svg
+          className="mint-shape"
+          viewBox="136.5 10.22 14.5 77.55"
+          preserveAspectRatio="xMaxYMin meet"
+          focusable="false"
+        >
+          <path d="M 151,10.22 C 147.53,11.45 145.26,14.61 144.12,19.72 L 137.74,38.85 C 136.80,41.88 136.89,45.19 138.03,48.78 L 146.11,78.83 C 147.24,83.46 148.85,86.44 151,87.77 Z" />
+        </svg>
+      </div>
+
       <header className="site-header" aria-label="Festival-Kopfbereich">
-        <div className="coral-shape" aria-hidden="true" />
         <div className="site-container header-inner">
-          <p className="save-the-date">{event.eyebrow}</p>
+          <p className="eyebrow">
+            <span className="eyebrow-main">{event.eyebrow}</span>
+            <span className="eyebrow-translation" lang="en">
+              {event.eyebrowTranslation}
+            </span>
+          </p>
           <span className="header-rule" aria-hidden="true" />
         </div>
       </header>
 
-      <main id="main-content" className="site-container festival-page" tabIndex={-1}>
+      <main
+        id="main-content"
+        className="site-container festival-page"
+        tabIndex={-1}
+      >
         <section className="festival-hero" aria-labelledby="festival-title">
-          <div className="hero-art" aria-hidden="true">
-            <div className="turquoise-shape" />
-            <img
-              className="upper-butterfly"
-              src="/assets/butterfly-multicolor.svg"
-              alt=""
-              width="202"
-              height="147"
-            />
-            <img
-              className="dancing-couple"
-              src="/assets/dancing-couple.svg"
-              alt=""
-              width="232"
-              height="289"
-            />
-          </div>
+          <h1
+            id="festival-title"
+            className="festival-title"
+            aria-label={event.name}
+          >
+            <span className="festival-title-kicker">{event.titleLines[0]}</span>
+            <span className="festival-title-main">
+              {event.titleLines.slice(1).join(' ')}
+            </span>
+          </h1>
 
-          <div className="hero-copy">
-            <h1 id="festival-title" className="festival-title" aria-label={event.name}>
-              <span className="festival-title-kicker">{event.titleLines[0]}</span>
-              <span className="festival-title-line">{event.titleLines[1]}</span>
-              <span className="festival-title-line">{event.titleLines[2]}</span>
-            </h1>
-            <p className="festival-city">{event.cityLabel}</p>
-          </div>
-        </section>
-
-        <section id="termin" className="event-card" aria-labelledby="event-date">
-          <div className="event-card-copy">
-            <h2 id="event-date" className="event-date">
-              {event.dateLabel}
-            </h2>
-            <p className="event-venue">{event.location.name}</p>
-            <p className="event-address">{event.location.displayAddress}</p>
-            <p className="event-status">{event.statusText}</p>
+          <div className="date-stage">
             <img
-              className="card-butterfly"
-              src="/assets/butterfly-subtle.svg"
+              className="dancing-couple dancing-couple-left"
+              src="/assets/tanzpaar-links.svg"
               alt=""
               aria-hidden="true"
-              width="136"
-              height="107"
+              width="1545"
+              height="1791"
             />
-            <a
-              className="calendar-link"
-              href={`/${actions.calendar.downloadName}`}
-              download={actions.calendar.downloadName}
-            >
-              <CalendarDays aria-hidden="true" size={20} strokeWidth={2} />
-              {actions.calendar.label}
-            </a>
+            <div className="date-stage-copy">
+              <p className="festival-date">
+                <time
+                  dateTime={`${event.startDate}/${event.endDateInclusive}`}
+                  aria-label={event.dateLabelAccessible}
+                >
+                  {event.dateLabel}
+                </time>
+              </p>
+              <p className="festival-city">{event.cityLabel}</p>
+            </div>
+            <img
+              className="dancing-couple dancing-couple-right"
+              src="/assets/tanzpaar-rechts.svg"
+              alt=""
+              aria-hidden="true"
+              width="1545"
+              height="1791"
+            />
           </div>
         </section>
 
-        <picture className="skyline">
-          <source media="(max-width: 479px)" srcSet="/assets/skyline-compact.svg" />
-          <img src="/assets/skyline.svg" alt="" width="1512" height="304" />
-        </picture>
+        <section
+          id="termin"
+          className="event-card"
+          aria-labelledby="event-venue"
+        >
+          <div className="event-card-copy">
+            <h2 id="event-venue" className="event-venue">
+              {event.location.name}
+            </h2>
+            <p className="event-address">{event.location.displayAddress}</p>
+            <p className="event-status">{event.statusText}</p>
+          </div>
+          <a
+            className="calendar-link"
+            href={`/${actions.calendar.downloadName}`}
+            download={actions.calendar.downloadName}
+          >
+            <CalendarDays aria-hidden="true" size={20} strokeWidth={2} />
+            {actions.calendar.label}
+          </a>
+        </section>
 
-        <section id="organisationen" className="organizations" aria-labelledby="organizations-title">
-          <h2 id="organizations-title" className="section-title">
+        <div className="skyline">
+          <img
+            src="/assets/skyline-hamburg-lineart.svg"
+            alt=""
+            width="640"
+            height="152"
+          />
+        </div>
+
+        <section
+          id="organisationen"
+          className="organizations"
+          aria-labelledby="organizations-title"
+        >
+          <h2 id="organizations-title" className="visually-hidden">
             {organizationsTitle}
           </h2>
 
@@ -105,7 +149,11 @@ export default function Home() {
                   {organization.lines.map((line, index) => (
                     <p
                       key={line}
-                      className={index === organization.lines.length - 1 ? 'organization-meta' : undefined}
+                      className={
+                        index === organization.lines.length - 1
+                          ? 'organization-meta'
+                          : undefined
+                      }
                     >
                       {line}
                     </p>

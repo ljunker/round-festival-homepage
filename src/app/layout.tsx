@@ -39,9 +39,12 @@ const theme = {
   '--festival-border': tokens.colors.borderSubtle,
   '--festival-ecta-border': tokens.colors.ectaBorder,
   '--festival-ecta-secondary': tokens.colors.ectaSecondary,
+  '--festival-wave': tokens.colors.wave,
 } as CSSProperties;
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang={publicContent.locale}>
       <body style={theme}>{children}</body>
