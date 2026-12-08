@@ -1,7 +1,7 @@
 # ECTA Round Dance Festival 2027 – Homepage
 
 Statische Website für das ECTA Round Dance Festival 2027 in Hamburg, erreichbar unter
-<https://round-festival.kryptikk.de>. Das Design folgt dem Einladungs-Flyer
+<https://rdf2027.ecta.de>. Das Design folgt dem Einladungs-Flyer
 (Repo `rdf-flyer`, `Round-Dance-Festival-2027_Flyer-Entwurf.pdf`, Seite 1).
 
 ## Aufbau
