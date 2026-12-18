@@ -35,11 +35,34 @@ export function subpageMetadata(page: SubpageContent): Metadata {
   };
 }
 
+export type Bilingual = { de: string; en: string };
+
+/* Deutscher Text, darunter die englische Fassung (für Gäste aus dem Ausland). */
+export function BilingualText({
+  text,
+  className = 'info-text',
+}: {
+  text: Bilingual;
+  className?: string;
+}) {
+  return (
+    <div className={className}>
+      <p>{text.de}</p>
+      <p className="info-en" lang="en">
+        {text.en}
+      </p>
+    </div>
+  );
+}
+
 type SubpageProps = {
   eyebrow: string;
   eyebrowTranslation: string;
   title: string;
   titleTranslation: string;
+  /* Zeigt „Informationen folgen“, solange die Seite noch keinen Inhalt hat. */
+  pending?: boolean;
+  intro?: Bilingual;
   children?: React.ReactNode;
 };
 
@@ -49,6 +72,8 @@ export function Subpage({
   eyebrowTranslation,
   title,
   titleTranslation,
+  pending = true,
+  intro,
   children,
 }: SubpageProps) {
   return (
@@ -72,19 +97,36 @@ export function Subpage({
         className="site-container festival-page subpage"
         tabIndex={-1}
       >
+        <p className="back-link-row back-link-row-top">
+          <a className="back-link" href="/">
+            ← {subpages.backLinkLabel}
+          </a>
+        </p>
+
         <section className="info-section" aria-labelledby="subpage-title">
           <p className="info-section-label">
             {eyebrow}
-            <span lang="en">/{eyebrowTranslation}</span>
+            <span lang="en" className="info-en-line">
+              {eyebrowTranslation}
+            </span>
           </p>
           <h1 id="subpage-title" className="info-section-title">
             {title}
-            <span lang="en">/{titleTranslation}</span>
+            <span lang="en" className="info-en-line info-title-en">
+              {titleTranslation}
+            </span>
           </h1>
-          <p className="info-pending">
-            {subpages.pendingText}
-            <span lang="en"> · {subpages.pendingTextTranslation}</span>
-          </p>
+          {pending && (
+            <p className="info-pending">
+              {subpages.pendingText}
+              <span lang="en" className="info-en-line">
+                {subpages.pendingTextTranslation}
+              </span>
+            </p>
+          )}
+          {intro && (
+            <BilingualText text={intro} className="info-text info-intro" />
+          )}
         </section>
 
         {children}
