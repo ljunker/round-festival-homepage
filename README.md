@@ -12,7 +12,8 @@ Statische Website für das ECTA Round Dance Festival 2027 in Hamburg, erreichbar
 | `src/design-tokens.json` | Farben, Schrift, Abstände |
 | `src/app/` | Startseite (`page.tsx`), Layout und CSS |
 | `src/app/accommodation/`, `src/app/directions/` | Unterseiten `/accommodation` (Unterkunft) und `/directions` (Anreise), wie auf der Infoseite des Flyers verlinkt, außerdem von der Startseite (Info-Box). Inhalte zweisprachig (DE/EN) in `content.de.json` unter `subpages`; Recherchequellen und Stand unter `editorial.researchSources`. Angaben (Fahrpläne, Hotels) vor dem Festival erneut prüfen |
-| `src/app/_components/` | gemeinsame Bausteine (Flächen, Kopfbereich, Unterseiten-Vorlage) |
+| `src/app/_components/` | gemeinsame Bausteine (Flächen, Kopfbereich, Unterseiten-Vorlage, ÖPNV-Zeitleiste in `transit.tsx`) |
+| `src/app/_components/ui/` | [shadcn/ui](https://ui.shadcn.com)-Komponenten (Card, Badge, Tabs, Table, Button, Separator), eingebunden über Tailwind CSS v4 ohne Preflight; das bisherige CSS liegt in der Ebene `site` (siehe Anfang von `globals.css`). Neue Komponenten: `npx shadcn@latest add <name>` im Ordner `src`, danach den Import von `cn` auf `../../_lib/utils` prüfen |
 | `src/public/` | Grafiken, Schriften, `og.png` (Vorschaubild für Links), Favicon |
 | `deploy/nginx/` | nginx-Konfiguration des Servers |
 

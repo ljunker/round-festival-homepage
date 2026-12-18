@@ -30,19 +30,32 @@ function isBilingual(value) {
 
 test('directions page content is complete and bilingual', () => {
   const page = source.public.subpages.directions;
-  assert.ok(isBilingual(page.intro));
-  assert.ok(isBilingual(page.note));
-  assert.ok(isBilingual(page.navLabel));
-  assert.ok(page.sections.length > 0);
-  for (const section of page.sections) {
-    assert.ok(isBilingual(section.heading), section.id);
-    assert.ok(section.items.length > 0, section.id);
-    for (const item of section.items) assert.ok(isBilingual(item), section.id);
+  for (const text of [page.intro, page.note, page.navLabel, page.tickets, page.routesHeading]) {
+    assert.ok(isBilingual(text));
   }
   for (const link of page.mapLinks) {
     assert.ok(isBilingual(link.label));
     assert.match(link.href, /^https:\/\//);
   }
+  assert.ok(page.routes.length > 0);
+  for (const route of page.routes) {
+    assert.ok(isBilingual(route.tab), route.id);
+    assert.ok(route.options.length > 0, route.id);
+    for (const option of route.options) {
+      assert.ok(isBilingual(option.title), route.id);
+      assert.ok(option.steps.length > 0, route.id);
+      for (const step of option.steps) {
+        assert.ok(step.to, route.id);
+        assert.ok(step.minutes === null || Number.isInteger(step.minutes), route.id);
+      }
+    }
+  }
+  const { timetable, night } = page;
+  assert.equal(timetable.days.length, 3);
+  for (const row of timetable.rows) {
+    assert.equal(row.every.length, timetable.days.length, row.line);
+  }
+  for (const item of night.items) assert.ok(isBilingual(item));
 });
 
 test('accommodation list has complete hotel entries without prices', () => {

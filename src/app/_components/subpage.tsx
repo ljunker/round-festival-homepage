@@ -97,6 +97,12 @@ export function Subpage({
         className="site-container festival-page subpage"
         tabIndex={-1}
       >
+        <p className="back-link-row back-link-row-top">
+          <a className="back-link" href="/">
+            ← {subpages.backLinkLabel}
+          </a>
+        </p>
+
         <section className="info-section" aria-labelledby="subpage-title">
           <p className="info-section-label">
             {eyebrow}

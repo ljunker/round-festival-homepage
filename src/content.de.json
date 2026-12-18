@@ -259,10 +259,6 @@
         "titleTranslation": "Directions",
         "venueHeading": "VERANSTALTUNGSORT",
         "venueHeadingTranslation": "VENUE",
-        "intro": {
-          "de": "Die Sporthalle Wegenkamp liegt im Hamburger Westen im Stadtteil Stellingen, östlich der A7. Am besten erreichbar ist sie mit dem Bus: Die Haltestelle „Wegenkamp“ liegt rund 6 Gehminuten von der Halle entfernt.",
-          "en": "The Sporthalle Wegenkamp is in the west of Hamburg, in the Stellingen district, just east of the A7 motorway. The easiest way to get there is by bus: the “Wegenkamp” stop is about a 6-minute walk from the hall."
-        },
         "mapLinksHeading": "KARTE",
         "mapLinksHeadingTranslation": "MAP",
         "mapLinks": [
@@ -288,112 +284,425 @@
             "href": "https://www.hvv.de/de/fahrplaene/fahrplanauskunft"
           }
         ],
-        "sections": [
+        "navLabel": {
+          "de": "Anreise",
+          "en": "Getting there"
+        },
+        "intro": {
+          "de": "Am schnellsten mit dem Bus: Haltestelle „Wegenkamp“, 6 Min. zu Fuß.",
+          "en": "Quickest by bus: “Wegenkamp” stop, a 6-minute walk."
+        },
+        "glance": [
           {
-            "id": "public-transport",
-            "heading": {
-              "de": "Mit Bus und Bahn",
-              "en": "By public transport"
+            "value": "6",
+            "unit": {
+              "de": "Min.",
+              "en": "min"
             },
-            "items": [
-              {
-                "de": "Bus 281 hält an der Haltestelle „Wegenkamp“, rund 6 Minuten zu Fuß von der Halle. Er fährt unter anderem ab U Hagenbecks Tierpark (U2) und Eidelstedter Platz, montags bis samstags tagsüber alle 10 Minuten, sonntags alle 20 Minuten.",
-                "en": "Bus 281 stops at “Wegenkamp”, about a 6-minute walk from the hall. It runs from U Hagenbecks Tierpark (U2) and Eidelstedter Platz, among others: every 10 minutes during the day from Monday to Saturday, every 20 minutes on Sundays."
-              },
-              {
-                "de": "Mit der U2 bis Hagenbecks Tierpark (ab Hauptbahnhof etwa 15 Minuten), dort in den Bus 281 Richtung S Krupunder umsteigen und nach 2 Stationen (etwa 7 Minuten) an „Wegenkamp“ aussteigen.",
-                "en": "Take the U2 underground to Hagenbecks Tierpark (about 15 minutes from Hamburg Hauptbahnhof), change to bus 281 towards S Krupunder and get off after 2 stops (about 7 minutes) at “Wegenkamp”."
-              },
-              {
-                "de": "MetroBus 4 sowie die Busse 183 und 292 halten an „Wördemanns Weg“. Von dort sind es rund 15 Minuten zu Fuß zur Halle.",
-                "en": "MetroBus 4 and buses 183 and 292 stop at “Wördemanns Weg”. From there it is about a 15-minute walk to the hall."
-              }
-            ]
+            "label": {
+              "de": "zu Fuß ab „Wegenkamp“",
+              "en": "walk from “Wegenkamp”"
+            }
           },
+          {
+            "value": "40",
+            "unit": {
+              "de": "Min.",
+              "en": "min"
+            },
+            "label": {
+              "de": "ab Hauptbahnhof",
+              "en": "from Hauptbahnhof"
+            }
+          },
+          {
+            "value": "50",
+            "unit": {
+              "de": "Min.",
+              "en": "min"
+            },
+            "label": {
+              "de": "ab Flughafen",
+              "en": "from the airport"
+            }
+          }
+        ],
+        "routesHeading": {
+          "de": "Verbindungen",
+          "en": "Connections"
+        },
+        "routes": [
           {
             "id": "airport",
-            "heading": {
-              "de": "Vom Flughafen",
-              "en": "From the airport"
+            "tab": {
+              "de": "Flughafen",
+              "en": "Airport"
             },
-            "items": [
+            "icon": "plane",
+            "options": [
               {
-                "de": "Bus 292 Richtung Eidelstedter Platz fährt ab der Haltestelle „S Hamburg Airport“ ohne Umstieg bis „Wördemanns Weg“ (etwa 35–40 Minuten, tagsüber alle 20 Minuten). Wer nicht laufen möchte, steigt an U Hagenbecks Tierpark in den Bus 281 bis „Wegenkamp“ um.",
-                "en": "Bus 292 towards Eidelstedter Platz runs from the “S Hamburg Airport” stop to “Wördemanns Weg” without changing (about 35–40 minutes, every 20 minutes during the day). To shorten the walk, change at U Hagenbecks Tierpark to bus 281 and get off at “Wegenkamp”."
+                "title": {
+                  "de": "Kürzester Fußweg",
+                  "en": "Shortest walk"
+                },
+                "total": "50",
+                "steps": [
+                  {
+                    "mode": "bus",
+                    "line": "292",
+                    "from": "S Hamburg Airport",
+                    "to": "U Hagenbecks Tierpark",
+                    "direction": "Eidelstedter Platz",
+                    "minutes": 31
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281",
+                    "from": "U Hagenbecks Tierpark",
+                    "to": "Wegenkamp",
+                    "direction": "S Krupunder",
+                    "minutes": 7
+                  },
+                  {
+                    "mode": "walk",
+                    "to": "Sporthalle Wegenkamp",
+                    "minutes": 6
+                  }
+                ]
               },
               {
-                "de": "Spätabends fährt die 292 nicht mehr bis Stellingen. Dann mit der S1 zum Hauptbahnhof und weiter mit der U2 und dem Bus 281 (siehe oben).",
-                "en": "Late in the evening, bus 292 no longer runs as far as Stellingen. Instead, take the S1 to Hamburg Hauptbahnhof and continue by U2 and bus 281 (see above)."
+                "title": {
+                  "de": "Ohne Umstieg",
+                  "en": "No change"
+                },
+                "total": "55",
+                "steps": [
+                  {
+                    "mode": "bus",
+                    "line": "292",
+                    "from": "S Hamburg Airport",
+                    "to": "Wördemanns Weg",
+                    "direction": "Eidelstedter Platz",
+                    "minutes": 38
+                  },
+                  {
+                    "mode": "walk",
+                    "to": "Sporthalle Wegenkamp",
+                    "minutes": 15
+                  }
+                ]
+              }
+            ],
+            "hint": {
+              "de": "Bus 292 fährt ab ca. 20:40 Uhr nicht mehr bis Stellingen (dann S1 → Hauptbahnhof). Zurück zum Flughafen: letzte 292 ab „Wördemanns Weg“ um 21:10 Uhr.",
+              "en": "From approx. 8:40 pm bus 292 no longer runs to Stellingen (take S1 → Hauptbahnhof instead). Back to the airport: last bus 292 from “Wördemanns Weg” at 9:10 pm."
+            }
+          },
+          {
+            "id": "hbf",
+            "tab": {
+              "de": "Hauptbahnhof / ZOB",
+              "en": "Hauptbahnhof / ZOB"
+            },
+            "icon": "train",
+            "options": [
+              {
+                "title": {
+                  "de": "Schnellste Verbindung",
+                  "en": "Fastest"
+                },
+                "total": "40",
+                "steps": [
+                  {
+                    "mode": "ubahn",
+                    "line": "U2",
+                    "from": "Hauptbahnhof Nord",
+                    "to": "Hagenbecks Tierpark",
+                    "direction": "Niendorf Nord",
+                    "minutes": 15
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281",
+                    "from": "U Hagenbecks Tierpark",
+                    "to": "Wegenkamp",
+                    "direction": "S Krupunder",
+                    "minutes": 7
+                  },
+                  {
+                    "mode": "walk",
+                    "to": "Sporthalle Wegenkamp",
+                    "minutes": 6
+                  }
+                ]
               },
               {
-                "de": "Mit dem Taxi sind es etwa 7,5 km (rund 15–20 Minuten).",
-                "en": "By taxi it is about 7.5 km (around 15–20 minutes)."
+                "title": {
+                  "de": "Ohne Umstieg",
+                  "en": "No change"
+                },
+                "total": "60",
+                "steps": [
+                  {
+                    "mode": "metrobus",
+                    "line": "4",
+                    "from": "Hauptbahnhof/ZOB",
+                    "to": "Wördemanns Weg",
+                    "direction": "Wildacker",
+                    "minutes": 45
+                  },
+                  {
+                    "mode": "walk",
+                    "to": "Sporthalle Wegenkamp",
+                    "minutes": 15
+                  }
+                ]
               }
             ]
           },
           {
-            "id": "rail",
-            "heading": {
-              "de": "Mit Fernbahn und Fernbus",
-              "en": "By long-distance train and coach"
+            "id": "dammtor-altona",
+            "tab": {
+              "de": "Dammtor / Altona",
+              "en": "Dammtor / Altona"
             },
-            "items": [
+            "icon": "train",
+            "options": [
               {
-                "de": "Hamburg Hauptbahnhof und ZOB (Fernbusse): mit der U2 bis Hagenbecks Tierpark, dann Bus 281 bis „Wegenkamp“ – insgesamt etwa 35–40 Minuten.",
-                "en": "Hamburg Hauptbahnhof and ZOB (coach station): take the U2 to Hagenbecks Tierpark, then bus 281 to “Wegenkamp”, about 35–40 minutes in total."
+                "title": {
+                  "de": "Ab Dammtor",
+                  "en": "From Dammtor"
+                },
+                "total": "45",
+                "steps": [
+                  {
+                    "mode": "metrobus",
+                    "line": "4",
+                    "from": "Bf. Dammtor",
+                    "to": "Wördemanns Weg",
+                    "direction": "Wildacker",
+                    "minutes": 30
+                  },
+                  {
+                    "mode": "walk",
+                    "to": "Sporthalle Wegenkamp",
+                    "minutes": 15
+                  }
+                ]
               },
               {
-                "de": "Hamburg Dammtor: MetroBus 4 Richtung Wildacker fährt ohne Umstieg bis „Wördemanns Weg“.",
-                "en": "Hamburg Dammtor: MetroBus 4 towards Wildacker runs to “Wördemanns Weg” without changing."
-              },
-              {
-                "de": "Hamburg-Altona: Bus 183 Richtung Schnelsen (Kalvslohtwiete) fährt ohne Umstieg bis „Wördemanns Weg“.",
-                "en": "Hamburg-Altona: bus 183 towards Schnelsen (Kalvslohtwiete) runs to “Wördemanns Weg” without changing."
+                "title": {
+                  "de": "Ab Altona",
+                  "en": "From Altona"
+                },
+                "total": "40",
+                "steps": [
+                  {
+                    "mode": "bus",
+                    "line": "183",
+                    "from": "Bf. Altona",
+                    "to": "Wördemanns Weg",
+                    "direction": "Schnelsen (Kalvslohtwiete)",
+                    "minutes": 22
+                  },
+                  {
+                    "mode": "walk",
+                    "to": "Sporthalle Wegenkamp",
+                    "minutes": 15
+                  }
+                ]
               }
             ]
           },
           {
             "id": "car",
-            "heading": {
-              "de": "Mit dem Auto",
-              "en": "By car"
+            "tab": {
+              "de": "Auto",
+              "en": "Car"
             },
-            "items": [
+            "icon": "car",
+            "options": [
               {
-                "de": "Über die A7 bis zur Anschlussstelle Hamburg-Stellingen, dann über Kieler Straße, Nienredder, Wördemanns Weg und Jütländer Allee zum Wegenkamp (etwa 1,6 km). Navigationsziel: Wegenkamp 7, 22527 Hamburg.",
-                "en": "Take the A7 motorway to the Hamburg-Stellingen exit, then follow Kieler Straße, Nienredder, Wördemanns Weg and Jütländer Allee to Wegenkamp (about 1.6 km). Sat-nav address: Wegenkamp 7, 22527 Hamburg."
+                "title": {
+                  "de": "Über die A7",
+                  "en": "Via the A7"
+                },
+                "total": null,
+                "steps": [
+                  {
+                    "mode": "car",
+                    "from": "A7",
+                    "to": "Anschlussstelle Hamburg-Stellingen",
+                    "minutes": null
+                  },
+                  {
+                    "mode": "car",
+                    "to": "Kieler Straße → Rahlskamp → Nienredder",
+                    "minutes": null
+                  },
+                  {
+                    "mode": "car",
+                    "to": "Wördemanns Weg → Jütländer Allee → Wegenkamp",
+                    "minutes": 4
+                  }
+                ]
+              }
+            ],
+            "facts": [
+              {
+                "label": {
+                  "de": "Navi",
+                  "en": "Sat-nav"
+                },
+                "value": {
+                  "de": "Wegenkamp 7, 22527 Hamburg",
+                  "en": "Wegenkamp 7, 22527 Hamburg"
+                }
               },
               {
-                "de": "Bei Veranstaltungen im Volksparkstadion und in der Barclays Arena ist rund um Stellingen viel Verkehr, und auf der A7 im Hamburger Westen wird gebaut. Bitte vor der Abfahrt die Verkehrslage prüfen.",
-                "en": "Events at the Volksparkstadion and the Barclays Arena cause heavy traffic around Stellingen, and there are roadworks on the A7 in the west of Hamburg. Please check the traffic situation before setting off."
-              },
-              {
-                "de": "Informationen zu Parkmöglichkeiten an der Halle folgen.",
-                "en": "Information on parking at the hall will follow."
+                "label": {
+                  "de": "Parken",
+                  "en": "Parking"
+                },
+                "value": {
+                  "de": "Infos folgen",
+                  "en": "To be announced"
+                }
               }
-            ]
-          },
-          {
-            "id": "tickets",
-            "heading": {
-              "de": "Fahrkarten",
-              "en": "Tickets"
-            },
-            "items": [
-              {
-                "de": "Bus und Bahn gehören zum Hamburger Verkehrsverbund (hvv). Fahrkarten gibt es an den Automaten und in der App „hvv switch“; das Deutschlandticket gilt.",
-                "en": "Buses and trains are part of the Hamburg transport association (hvv). Tickets are available from ticket machines and in the “hvv switch” app; the Deutschlandticket is valid."
-              }
-            ]
+            ],
+            "hint": {
+              "de": "Stau möglich bei Events an Volksparkstadion und Barclays Arena sowie durch A7-Baustellen.",
+              "en": "Expect traffic during events at Volksparkstadion and Barclays Arena and due to A7 roadworks."
+            }
           }
         ],
-        "note": {
-          "de": "Angaben ohne Gewähr, Stand der Fahrpläne: Dezember 2026. Bitte vor der Fahrt die aktuelle Verbindung in der hvv-Fahrplanauskunft prüfen.",
-          "en": "All information without guarantee, based on timetables as of December 2026. Please check your connection in the hvv journey planner before travelling."
+        "timetable": {
+          "heading": {
+            "de": "Takt am Festival-Wochenende",
+            "en": "Frequency on the festival weekend"
+          },
+          "caption": {
+            "de": "Minuten zwischen zwei Fahrten, tagsüber",
+            "en": "Minutes between departures, daytime"
+          },
+          "days": [
+            {
+              "de": "Fr 21.5.",
+              "en": "Fri 21 May"
+            },
+            {
+              "de": "Sa 22.5.",
+              "en": "Sat 22 May"
+            },
+            {
+              "de": "So 23.5.",
+              "en": "Sun 23 May"
+            }
+          ],
+          "rows": [
+            {
+              "mode": "bus",
+              "line": "281",
+              "route": "Wegenkamp ↔ U Hagenbecks Tierpark",
+              "every": [
+                10,
+                10,
+                20
+              ]
+            },
+            {
+              "mode": "bus",
+              "line": "292",
+              "route": "Wördemanns Weg ↔ S Hamburg Airport",
+              "every": [
+                20,
+                20,
+                20
+              ]
+            },
+            {
+              "mode": "metrobus",
+              "line": "4",
+              "route": "Wördemanns Weg ↔ Hauptbahnhof/ZOB",
+              "every": [
+                10,
+                10,
+                10
+              ]
+            },
+            {
+              "mode": "bus",
+              "line": "183",
+              "route": "Wördemanns Weg ↔ Bf. Altona",
+              "every": [
+                20,
+                20,
+                20
+              ]
+            }
+          ]
         },
-        "navLabel": {
-          "de": "Anreise",
-          "en": "Getting there"
+        "night": {
+          "heading": {
+            "de": "Nach dem Tanzabend",
+            "en": "After the evening dance"
+          },
+          "items": [
+            {
+              "de": "Bus 281 ab „Wegenkamp“: bis 23:59 Uhr alle 20 Min.",
+              "en": "Bus 281 from “Wegenkamp”: every 20 min until 11:59 pm"
+            },
+            {
+              "de": "Fr/Sa-Nacht: Bus 281 stündlich (0:39–4:39 Uhr)",
+              "en": "Fri/Sat nights: bus 281 hourly (0:39–4:39 am)"
+            },
+            {
+              "de": "Fr/Sa-Nacht: MetroBus 4 ab „Wördemanns Weg“ alle 20 Min.",
+              "en": "Fri/Sat nights: MetroBus 4 from “Wördemanns Weg” every 20 min"
+            },
+            {
+              "de": "Fr/Sa-Nacht: U2 durchgehend",
+              "en": "Fri/Sat nights: U2 runs all night"
+            }
+          ]
+        },
+        "tickets": {
+          "de": "hvv-Tickets am Automaten oder in der App „hvv switch“ · Deutschlandticket gilt",
+          "en": "hvv tickets from machines or the “hvv switch” app · Deutschlandticket valid"
+        },
+        "note": {
+          "de": "Ohne Gewähr · hvv-Fahrpläne, Stand Dezember 2026 · vor der Fahrt in der hvv-Auskunft prüfen",
+          "en": "No guarantee · hvv timetables as of December 2026 · check the hvv journey planner before travelling"
+        },
+        "ui": {
+          "towards": {
+            "de": "Richtung",
+            "en": "towards"
+          },
+          "walk": {
+            "de": "Fußweg",
+            "en": "Walk"
+          },
+          "drive": {
+            "de": "Fahrt",
+            "en": "Drive"
+          },
+          "minutes": {
+            "de": "Min.",
+            "en": "min"
+          },
+          "line": {
+            "de": "Linie",
+            "en": "Line"
+          },
+          "route": {
+            "de": "Strecke",
+            "en": "Route"
+          },
+          "night": {
+            "de": "Nachts",
+            "en": "At night"
+          }
         }
       },
       "navLabel": "Infos zum Festival"
