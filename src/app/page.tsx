@@ -1,10 +1,12 @@
 /* oxlint-disable next/no-img-element -- Local, dimensioned SVG/PNG assets preserve the supplied artwork. */
+/* oxlint-disable next/no-html-link-for-pages -- Statischer Export: einfache Links statt next/link (dessen Prefetch dort fehlschlägt). */
 import { CalendarDays } from 'lucide-react';
 
 import content from '../generated/content.public.json';
 import { PageShapes, SiteHeader, SkipLink } from './_components/site-chrome';
 
-const { event, actions, organizations, organizationsTitle } = content;
+const { event, actions, organizations, organizationsTitle, subpages } = content;
+const infoPages = [subpages.directions, subpages.accommodation];
 
 export default function Home() {
   return (
@@ -75,6 +77,14 @@ export default function Home() {
             </h2>
             <p className="event-address">{event.location.displayAddress}</p>
             <p className="event-status">{event.statusText}</p>
+            <nav className="event-links" aria-label={subpages.navLabel}>
+              {infoPages.map((info) => (
+                <a key={info.path} className="event-link" href={info.path}>
+                  {info.navLabel.de}
+                  <span lang="en">/{info.navLabel.en}</span>
+                </a>
+              ))}
+            </nav>
           </div>
           <a
             className="calendar-link"

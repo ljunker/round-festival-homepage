@@ -11,7 +11,7 @@ Statische Website für das ECTA Round Dance Festival 2027 in Hamburg, erreichbar
 | `src/content.de.json` | alle Texte und Termindaten (Quelle). Daraus werden `src/generated/content.public.json` und die Kalenderdatei `.ics` erzeugt |
 | `src/design-tokens.json` | Farben, Schrift, Abstände |
 | `src/app/` | Startseite (`page.tsx`), Layout und CSS |
-| `src/app/accommodation/`, `src/app/directions/` | Unterseiten `/accommodation` (Unterkunft) und `/directions` (Anreise), wie auf der Infoseite des Flyers verlinkt. Noch ohne Inhalt und noch nirgends verlinkt |
+| `src/app/accommodation/`, `src/app/directions/` | Unterseiten `/accommodation` (Unterkunft) und `/directions` (Anreise), wie auf der Infoseite des Flyers verlinkt, außerdem von der Startseite (Info-Box). Inhalte zweisprachig (DE/EN) in `content.de.json` unter `subpages`; Recherchequellen und Stand unter `editorial.researchSources`. Angaben (Fahrpläne, Hotels) vor dem Festival erneut prüfen |
 | `src/app/_components/` | gemeinsame Bausteine (Flächen, Kopfbereich, Unterseiten-Vorlage) |
 | `src/public/` | Grafiken, Schriften, `og.png` (Vorschaubild für Links), Favicon |
 | `deploy/nginx/` | nginx-Konfiguration des Servers |

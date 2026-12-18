@@ -287,6 +287,38 @@ a {
   text-transform: uppercase;
 }
 
+.event-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-top: 14px;
+}
+
+.event-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.event-link span {
+  font-weight: 400;
+}
+
+.event-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.event-link:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
 .calendar-link {
   display: inline-flex;
   min-height: 48px;
@@ -426,7 +458,7 @@ a {
 }
 
 .info-section {
-  max-width: 560px;
+  max-width: 640px;
 }
 
 .info-section + .info-section {
@@ -458,6 +490,128 @@ a {
 
 .info-pending {
   color: var(--festival-secondary, #65758a);
+}
+
+.info-section-wide {
+  max-width: 760px;
+}
+
+h2.info-section-label {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.info-text p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.info-text .info-en,
+.info-en {
+  color: var(--festival-secondary, #65758a);
+}
+
+.info-text .info-en {
+  margin-top: 4px;
+}
+
+.info-intro {
+  margin-top: 20px;
+  font-size: clamp(1rem, 2.4vw, 1.125rem);
+}
+
+.info-list,
+.link-list,
+.hotel-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.info-list li + li {
+  margin-top: 18px;
+}
+
+.link-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin-top: 10px;
+}
+
+.info-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+
+.info-link span {
+  margin-left: 0.25em;
+  color: var(--festival-secondary, #65758a);
+  font-weight: 400;
+}
+
+.info-link:focus-visible,
+.hotel-name a:focus-visible {
+  outline: 3px solid var(--festival-blue, #1d488b);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.info-note {
+  font-size: 0.875rem;
+}
+
+.info-more {
+  margin: 12px 0 0;
+}
+
+.hotel-list {
+  display: grid;
+  gap: 16px;
+}
+
+.hotel-item {
+  padding: 18px 20px;
+  border: 1px solid var(--festival-border, #c7cdd0);
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.hotel-name {
+  margin: 0;
+  font-size: clamp(1.0625rem, 2.6vw, 1.25rem);
+  line-height: 1.3;
+}
+
+.hotel-name a {
+  text-underline-offset: 4px;
+}
+
+.hotel-address,
+.hotel-distance {
+  margin: 6px 0 0;
+}
+
+.hotel-distance {
+  font-weight: 700;
+}
+
+.hotel-distance .info-en {
+  font-weight: 400;
+}
+
+.hotel-note {
+  margin-top: 8px;
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 768px) {
+  .hotel-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .back-link-row {

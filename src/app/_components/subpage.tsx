@@ -35,11 +35,34 @@ export function subpageMetadata(page: SubpageContent): Metadata {
   };
 }
 
+export type Bilingual = { de: string; en: string };
+
+/* Deutscher Text, darunter die englische Fassung (für Gäste aus dem Ausland). */
+export function BilingualText({
+  text,
+  className = 'info-text',
+}: {
+  text: Bilingual;
+  className?: string;
+}) {
+  return (
+    <div className={className}>
+      <p>{text.de}</p>
+      <p className="info-en" lang="en">
+        {text.en}
+      </p>
+    </div>
+  );
+}
+
 type SubpageProps = {
   eyebrow: string;
   eyebrowTranslation: string;
   title: string;
   titleTranslation: string;
+  /* Zeigt „Informationen folgen“, solange die Seite noch keinen Inhalt hat. */
+  pending?: boolean;
+  intro?: Bilingual;
   children?: React.ReactNode;
 };
 
@@ -49,6 +72,8 @@ export function Subpage({
   eyebrowTranslation,
   title,
   titleTranslation,
+  pending = true,
+  intro,
   children,
 }: SubpageProps) {
   return (
@@ -81,10 +106,15 @@ export function Subpage({
             {title}
             <span lang="en">/{titleTranslation}</span>
           </h1>
-          <p className="info-pending">
-            {subpages.pendingText}
-            <span lang="en"> · {subpages.pendingTextTranslation}</span>
-          </p>
+          {pending && (
+            <p className="info-pending">
+              {subpages.pendingText}
+              <span lang="en"> · {subpages.pendingTextTranslation}</span>
+            </p>
+          )}
+          {intro && (
+            <BilingualText text={intro} className="info-text info-intro" />
+          )}
         </section>
 
         {children}

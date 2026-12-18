@@ -35,7 +35,7 @@
       "city": "Hamburg",
       "district": "Stellingen",
       "displayAddress": "Wegenkamp 7 · 22527 Hamburg-Stellingen",
-      "mapHref": null
+      "mapHref": "https://www.openstreetmap.org/way/26778202"
     },
     "statusText": "Weitere Informationen folgen"
   },
@@ -85,23 +85,316 @@
     "accommodation": {
       "path": "/accommodation",
       "metaTitle": "Unterkunft · ECTA Round Dance Festival 2027",
-      "metaDescription": "Hotelliste für das ECTA Round Dance Festival vom 21. bis 23. Mai 2027 in Hamburg. Weitere Informationen folgen.",
+      "metaDescription": "Hotels und Unterkünfte in der Nähe der Sporthalle Wegenkamp in Hamburg-Stellingen für das ECTA Round Dance Festival vom 21. bis 23. Mai 2027.",
       "eyebrow": "UNTERKUNFT",
       "eyebrowTranslation": "ACCOMMODATION",
       "title": "Hotelliste",
-      "titleTranslation": "Hotel list"
+      "titleTranslation": "Hotel list",
+      "intro": {
+        "de": "Diese Unterkünfte liegen in der Nähe der Sporthalle Wegenkamp. Gebucht wird direkt beim jeweiligen Haus. Wir empfehlen, früh zu buchen.",
+        "en": "These hotels are close to the Sporthalle Wegenkamp. Please book directly with the hotel. We recommend booking early."
+      },
+      "groups": [
+        {
+          "id": "walking",
+          "heading": {
+            "de": "Zu Fuß erreichbar",
+            "en": "Within walking distance"
+          },
+          "hotels": [
+            {
+              "name": "sylc. Apartmenthotel",
+              "street": "Kronsaalsweg 88",
+              "postalCode": "22525",
+              "district": "Stellingen",
+              "href": "https://www.sylc.de/",
+              "distance": {
+                "de": "ca. 1,2 km · 15 Min. zu Fuß",
+                "en": "approx. 1.2 km · 15 min walk"
+              },
+              "note": {
+                "de": "Apartments mit Küchenzeile.",
+                "en": "Apartments with kitchenette."
+              }
+            },
+            {
+              "name": "Arcade Hostel Hamburg",
+              "street": "Kieler Straße 385",
+              "postalCode": "22525",
+              "district": "Stellingen",
+              "href": "https://www.arcade-hostel-hamburg.de/",
+              "distance": {
+                "de": "ca. 1,6 km · 22 Min. zu Fuß",
+                "en": "approx. 1.6 km · 22 min walk"
+              },
+              "note": {
+                "de": "Einfache, günstige Zimmer.",
+                "en": "Simple, budget rooms."
+              }
+            },
+            {
+              "name": "Park-Hotel Hagenbeck",
+              "street": "Hagenbeckstraße 150",
+              "postalCode": "22527",
+              "district": "Stellingen",
+              "href": "https://parkhotel-hagenbeck.de/",
+              "distance": {
+                "de": "ca. 1,9 km · 25 Min. zu Fuß",
+                "en": "approx. 1.9 km · 25 min walk"
+              },
+              "note": {
+                "de": "Direkt an U Hagenbecks Tierpark; mit Bus 281 bis „Wegenkamp“.",
+                "en": "Right by U Hagenbecks Tierpark; bus 281 to “Wegenkamp”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "short-ride",
+          "heading": {
+            "de": "Kurze Fahrt",
+            "en": "A short ride away"
+          },
+          "hotels": [
+            {
+              "name": "New Living Home",
+              "street": "Julius-Vosseler-Straße 40",
+              "postalCode": "22527",
+              "district": "Lokstedt",
+              "href": "https://www.new-living-home.de/",
+              "distance": {
+                "de": "ca. 2,3 km · 6 Min. mit dem Auto",
+                "en": "approx. 2.3 km · 6 min by car"
+              },
+              "note": {
+                "de": "Nahe U Hagenbecks Tierpark; mit Bus 281 ab „Schillingsbekweg“ bis „Wegenkamp“.",
+                "en": "Near U Hagenbecks Tierpark; bus 281 from “Schillingsbekweg” to “Wegenkamp”."
+              }
+            },
+            {
+              "name": "Hotel Engel",
+              "street": "Niendorfer Straße 55",
+              "postalCode": "22529",
+              "district": "Lokstedt",
+              "href": "https://www.hotel-engel-hamburg.de/",
+              "distance": {
+                "de": "ca. 2,6 km · 6 Min. mit dem Auto",
+                "en": "approx. 2.6 km · 6 min by car"
+              },
+              "note": {
+                "de": "Mit Bus 281 ab „Behrmannplatz“ bis „Wegenkamp“.",
+                "en": "Bus 281 from “Behrmannplatz” to “Wegenkamp”."
+              }
+            },
+            {
+              "name": "Zleep Hotel Hamburg Volkspark",
+              "street": "Farnhornstieg 8",
+              "postalCode": "22525",
+              "district": "Eidelstedt",
+              "href": "https://hrewards.com/de/zleep-hotel-hamburg-volkspark",
+              "distance": {
+                "de": "ca. 2,9 km · 6 Min. mit dem Auto",
+                "en": "approx. 2.9 km · 6 min by car"
+              },
+              "note": {
+                "de": "Nahe Barclays Arena und Volksparkstadion.",
+                "en": "Near the Barclays Arena and the Volksparkstadion."
+              }
+            },
+            {
+              "name": "Motel One Hamburg-Altona",
+              "street": "Kieler Straße 171",
+              "postalCode": "22525",
+              "district": "Stellingen",
+              "href": "https://www.motel-one.com/de/hotels/hamburg/hotel-hamburg-altona/",
+              "distance": {
+                "de": "ca. 3,7 km · 7 Min. mit dem Auto",
+                "en": "approx. 3.7 km · 7 min by car"
+              },
+              "note": {
+                "de": "MetroBus 4 hält in der Nähe und fährt ohne Umstieg bis „Wördemanns Weg“.",
+                "en": "MetroBus 4 stops nearby and runs to “Wördemanns Weg” without changing."
+              }
+            },
+            {
+              "name": "Hotel Business & More",
+              "street": "Frohmestraße 110–114",
+              "postalCode": "22459",
+              "district": "Schnelsen",
+              "href": "https://www.bm-hotel.com/",
+              "distance": {
+                "de": "ca. 4,7 km · 11 Min. mit dem Auto",
+                "en": "approx. 4.7 km · 11 min by car"
+              },
+              "note": {
+                "de": "Kostenlose Parkplätze am Hotel.",
+                "en": "Free parking at the hotel."
+              }
+            }
+          ]
+        }
+      ],
+      "note": {
+        "de": "Die Liste ist eine unverbindliche Auswahl ohne Gewähr (Stand: Dezember 2026). Entfernungen gemessen bis zur Halle. Zur Innenstadt: Hotels am Hauptbahnhof, am Dammtor und in Altona sind über U2, MetroBus 4 und Bus 183 gut angebunden (siehe Anreise).",
+        "en": "This list is a non-binding selection without guarantee (as of December 2026). Distances are measured to the hall. Staying in the city centre: hotels near Hauptbahnhof, Dammtor and Altona have good connections via U2, MetroBus 4 and bus 183 (see Directions)."
+      },
+      "directionsLinkLabel": {
+        "de": "Zur Anreise",
+        "en": "Directions"
+      },
+      "navLabel": {
+        "de": "Unterkunft",
+        "en": "Accommodation"
+      }
     },
     "directions": {
       "path": "/directions",
       "metaTitle": "Anreise · ECTA Round Dance Festival 2027",
-      "metaDescription": "Wegbeschreibung zur Sporthalle Wegenkamp in Hamburg-Stellingen für das ECTA Round Dance Festival 2027. Weitere Informationen folgen.",
+      "metaDescription": "Anreise zur Sporthalle Wegenkamp in Hamburg-Stellingen: mit Bus und Bahn, vom Flughafen, von den Fernbahnhöfen und mit dem Auto.",
       "eyebrow": "ANREISE",
       "eyebrowTranslation": "GETTING THERE",
       "title": "Wegbeschreibung",
       "titleTranslation": "Directions",
       "venueHeading": "VERANSTALTUNGSORT",
-      "venueHeadingTranslation": "VENUE"
-    }
+      "venueHeadingTranslation": "VENUE",
+      "intro": {
+        "de": "Die Sporthalle Wegenkamp liegt im Hamburger Westen im Stadtteil Stellingen, östlich der A7. Am besten erreichbar ist sie mit dem Bus: Die Haltestelle „Wegenkamp“ liegt rund 6 Gehminuten von der Halle entfernt.",
+        "en": "The Sporthalle Wegenkamp is in the west of Hamburg, in the Stellingen district, just east of the A7 motorway. The easiest way to get there is by bus: the “Wegenkamp” stop is about a 6-minute walk from the hall."
+      },
+      "mapLinksHeading": "KARTE",
+      "mapLinksHeadingTranslation": "MAP",
+      "mapLinks": [
+        {
+          "label": {
+            "de": "Auf OpenStreetMap ansehen",
+            "en": "View on OpenStreetMap"
+          },
+          "href": "https://www.openstreetmap.org/way/26778202"
+        },
+        {
+          "label": {
+            "de": "In Google Maps öffnen",
+            "en": "Open in Google Maps"
+          },
+          "href": "https://www.google.com/maps/search/?api=1&query=Sporthalle%20Wegenkamp%2C%20Wegenkamp%207%2C%2022527%20Hamburg"
+        },
+        {
+          "label": {
+            "de": "hvv-Fahrplanauskunft",
+            "en": "hvv journey planner"
+          },
+          "href": "https://www.hvv.de/de/fahrplaene/fahrplanauskunft"
+        }
+      ],
+      "sections": [
+        {
+          "id": "public-transport",
+          "heading": {
+            "de": "Mit Bus und Bahn",
+            "en": "By public transport"
+          },
+          "items": [
+            {
+              "de": "Bus 281 hält an der Haltestelle „Wegenkamp“, rund 6 Minuten zu Fuß von der Halle. Er fährt unter anderem ab U Hagenbecks Tierpark (U2) und Eidelstedter Platz, montags bis samstags tagsüber alle 10 Minuten, sonntags alle 20 Minuten.",
+              "en": "Bus 281 stops at “Wegenkamp”, about a 6-minute walk from the hall. It runs from U Hagenbecks Tierpark (U2) and Eidelstedter Platz, among others: every 10 minutes during the day from Monday to Saturday, every 20 minutes on Sundays."
+            },
+            {
+              "de": "Mit der U2 bis Hagenbecks Tierpark (ab Hauptbahnhof etwa 15 Minuten), dort in den Bus 281 Richtung S Krupunder umsteigen und nach 2 Stationen (etwa 7 Minuten) an „Wegenkamp“ aussteigen.",
+              "en": "Take the U2 underground to Hagenbecks Tierpark (about 15 minutes from Hamburg Hauptbahnhof), change to bus 281 towards S Krupunder and get off after 2 stops (about 7 minutes) at “Wegenkamp”."
+            },
+            {
+              "de": "MetroBus 4 sowie die Busse 183 und 292 halten an „Wördemanns Weg“. Von dort sind es rund 15 Minuten zu Fuß zur Halle.",
+              "en": "MetroBus 4 and buses 183 and 292 stop at “Wördemanns Weg”. From there it is about a 15-minute walk to the hall."
+            }
+          ]
+        },
+        {
+          "id": "airport",
+          "heading": {
+            "de": "Vom Flughafen",
+            "en": "From the airport"
+          },
+          "items": [
+            {
+              "de": "Bus 292 Richtung Eidelstedter Platz fährt ab der Haltestelle „S Hamburg Airport“ ohne Umstieg bis „Wördemanns Weg“ (etwa 35–40 Minuten, tagsüber alle 20 Minuten). Wer nicht laufen möchte, steigt an U Hagenbecks Tierpark in den Bus 281 bis „Wegenkamp“ um.",
+              "en": "Bus 292 towards Eidelstedter Platz runs from the “S Hamburg Airport” stop to “Wördemanns Weg” without changing (about 35–40 minutes, every 20 minutes during the day). To shorten the walk, change at U Hagenbecks Tierpark to bus 281 and get off at “Wegenkamp”."
+            },
+            {
+              "de": "Spätabends fährt die 292 nicht mehr bis Stellingen. Dann mit der S1 zum Hauptbahnhof und weiter mit der U2 und dem Bus 281 (siehe oben).",
+              "en": "Late in the evening, bus 292 no longer runs as far as Stellingen. Instead, take the S1 to Hamburg Hauptbahnhof and continue by U2 and bus 281 (see above)."
+            },
+            {
+              "de": "Mit dem Taxi sind es etwa 7,5 km (rund 15–20 Minuten).",
+              "en": "By taxi it is about 7.5 km (around 15–20 minutes)."
+            }
+          ]
+        },
+        {
+          "id": "rail",
+          "heading": {
+            "de": "Mit Fernbahn und Fernbus",
+            "en": "By long-distance train and coach"
+          },
+          "items": [
+            {
+              "de": "Hamburg Hauptbahnhof und ZOB (Fernbusse): mit der U2 bis Hagenbecks Tierpark, dann Bus 281 bis „Wegenkamp“ – insgesamt etwa 35–40 Minuten.",
+              "en": "Hamburg Hauptbahnhof and ZOB (coach station): take the U2 to Hagenbecks Tierpark, then bus 281 to “Wegenkamp”, about 35–40 minutes in total."
+            },
+            {
+              "de": "Hamburg Dammtor: MetroBus 4 Richtung Wildacker fährt ohne Umstieg bis „Wördemanns Weg“.",
+              "en": "Hamburg Dammtor: MetroBus 4 towards Wildacker runs to “Wördemanns Weg” without changing."
+            },
+            {
+              "de": "Hamburg-Altona: Bus 183 Richtung Schnelsen (Kalvslohtwiete) fährt ohne Umstieg bis „Wördemanns Weg“.",
+              "en": "Hamburg-Altona: bus 183 towards Schnelsen (Kalvslohtwiete) runs to “Wördemanns Weg” without changing."
+            }
+          ]
+        },
+        {
+          "id": "car",
+          "heading": {
+            "de": "Mit dem Auto",
+            "en": "By car"
+          },
+          "items": [
+            {
+              "de": "Über die A7 bis zur Anschlussstelle Hamburg-Stellingen, dann über Kieler Straße, Nienredder, Wördemanns Weg und Jütländer Allee zum Wegenkamp (etwa 1,6 km). Navigationsziel: Wegenkamp 7, 22527 Hamburg.",
+              "en": "Take the A7 motorway to the Hamburg-Stellingen exit, then follow Kieler Straße, Nienredder, Wördemanns Weg and Jütländer Allee to Wegenkamp (about 1.6 km). Sat-nav address: Wegenkamp 7, 22527 Hamburg."
+            },
+            {
+              "de": "Bei Veranstaltungen im Volksparkstadion und in der Barclays Arena ist rund um Stellingen viel Verkehr, und auf der A7 im Hamburger Westen wird gebaut. Bitte vor der Abfahrt die Verkehrslage prüfen.",
+              "en": "Events at the Volksparkstadion and the Barclays Arena cause heavy traffic around Stellingen, and there are roadworks on the A7 in the west of Hamburg. Please check the traffic situation before setting off."
+            },
+            {
+              "de": "Informationen zu Parkmöglichkeiten an der Halle folgen.",
+              "en": "Information on parking at the hall will follow."
+            }
+          ]
+        },
+        {
+          "id": "tickets",
+          "heading": {
+            "de": "Fahrkarten",
+            "en": "Tickets"
+          },
+          "items": [
+            {
+              "de": "Bus und Bahn gehören zum Hamburger Verkehrsverbund (hvv). Fahrkarten gibt es an den Automaten und in der App „hvv switch“; das Deutschlandticket gilt.",
+              "en": "Buses and trains are part of the Hamburg transport association (hvv). Tickets are available from ticket machines and in the “hvv switch” app; the Deutschlandticket is valid."
+            }
+          ]
+        }
+      ],
+      "note": {
+        "de": "Angaben ohne Gewähr, Stand der Fahrpläne: Dezember 2026. Bitte vor der Fahrt die aktuelle Verbindung in der hvv-Fahrplanauskunft prüfen.",
+        "en": "All information without guarantee, based on timetables as of December 2026. Please check your connection in the hvv journey planner before travelling."
+      },
+      "navLabel": {
+        "de": "Anreise",
+        "en": "Getting there"
+      }
+    },
+    "navLabel": "Infos zum Festival"
   },
   "program": [],
   "registration": null,
