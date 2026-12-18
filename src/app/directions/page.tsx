@@ -58,7 +58,7 @@ function SectionHeading({
       {de}
       <span
         lang="en"
-        className="block text-sm font-normal text-muted-foreground sm:ml-2 sm:inline sm:text-base"
+        className="block text-sm font-normal text-muted-foreground md:text-base"
       >
         {en}
       </span>
@@ -79,11 +79,13 @@ export default function DirectionsPage() {
       <div className="mt-8 grid gap-4 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
         <Card className="gap-4">
           <CardHeader>
-            <p className="m-0 flex items-center gap-2 text-xs font-bold tracking-widest text-muted-foreground uppercase">
+            <p className="m-0 flex items-start gap-2 text-xs font-bold tracking-widest text-muted-foreground uppercase">
               <MapPin aria-hidden="true" className="size-4" />
-              {page.venueHeading}
-              <span lang="en" className="font-normal">
-                / {page.venueHeadingTranslation}
+              <span>
+                {page.venueHeading}
+                <span lang="en" className="block font-normal">
+                  {page.venueHeadingTranslation}
+                </span>
               </span>
             </p>
             <CardTitle className="text-2xl">{location.name}</CardTitle>
@@ -188,12 +190,20 @@ export default function DirectionsPage() {
                       className="rounded-xl border bg-card px-4 py-3"
                     >
                       <dt className="text-xs font-bold tracking-widest text-muted-foreground uppercase">
-                        {fact.label.de}{' '}
-                        <span lang="en" className="font-normal">
-                          / {fact.label.en}
+                        {fact.label.de}
+                        <span lang="en" className="block font-normal">
+                          {fact.label.en}
                         </span>
                       </dt>
-                      <dd className="m-0 mt-1 font-bold">{fact.value.de}</dd>
+                      <dd className="m-0 mt-1 font-bold">
+                        {fact.value.de}
+                        <span
+                          lang="en"
+                          className="block text-sm font-normal text-muted-foreground"
+                        >
+                          {fact.value.en}
+                        </span>
+                      </dd>
                     </div>
                   ))}
                 </dl>
@@ -228,8 +238,10 @@ export default function DirectionsPage() {
             <CardContent className="px-2 sm:px-4">
               <Table>
                 <TableCaption className="mb-2">
-                  {page.timetable.caption.de} ·{' '}
-                  <span lang="en">{page.timetable.caption.en}</span>
+                  {page.timetable.caption.de}
+                  <span lang="en" className="block">
+                    {page.timetable.caption.en}
+                  </span>
                 </TableCaption>
                 <TableHeader>
                   <TableRow>
@@ -305,13 +317,19 @@ export default function DirectionsPage() {
         <p className="m-0 flex items-start gap-2">
           <Ticket aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
           <span>
-            {page.tickets.de} · <span lang="en">{page.tickets.en}</span>
+            {page.tickets.de}
+            <span lang="en" className="block">
+              {page.tickets.en}
+            </span>
           </span>
         </p>
         <p className="m-0 flex items-start gap-2">
           <Info aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
           <span>
-            {page.note.de} · <span lang="en">{page.note.en}</span>
+            {page.note.de}
+            <span lang="en" className="block">
+              {page.note.en}
+            </span>
           </span>
         </p>
       </div>

@@ -4,12 +4,23 @@ import { cn } from '../_lib/utils';
 
 export type Mode = 'bus' | 'metrobus' | 'ubahn' | 'sbahn' | 'walk' | 'car';
 
-const badgeStyles: Record<string, string> = {
-  bus: 'bg-[#e2001a] text-white rounded-sm',
-  metrobus: 'bg-[#e2001a] text-white rounded-sm',
-  ubahn: 'bg-[#e2001a] text-white rounded-[3px]',
-  sbahn: 'bg-[#009252] text-white rounded-full',
+/* Linienfarben angelehnt an die Haltestellenschilder im hvv. */
+const lineColors: Record<string, { bg: string; fg: string }> = {
+  U1: { bg: '#0072bc', fg: '#ffffff' },
+  U2: { bg: '#e2021b', fg: '#ffffff' },
+  U3: { bg: '#ffdd00', fg: '#1d1d1b' },
+  U4: { bg: '#0098a1', fg: '#ffffff' },
+  S1: { bg: '#009252', fg: '#ffffff' },
 };
+
+export function lineColor(mode: string, line?: string) {
+  if (line && lineColors[line]) return lineColors[line];
+  if (mode === 'sbahn') return { bg: '#009252', fg: '#ffffff' };
+  if (mode === 'ubahn') return { bg: '#1d488b', fg: '#ffffff' };
+  if (mode === 'bus' || mode === 'metrobus')
+    return { bg: '#e2001a', fg: '#ffffff' };
+  return { bg: '#65758a', fg: '#ffffff' };
+}
 
 /* Liniennummer im Stil der Haltestellenschilder. */
 export function LineBadge({
@@ -25,9 +36,13 @@ export function LineBadge({
     <span
       className={cn(
         'inline-flex h-6 min-w-9 items-center justify-center px-1.5 text-xs leading-none font-bold tabular-nums',
-        badgeStyles[mode] ?? 'bg-primary text-primary-foreground rounded-sm',
+        mode === 'sbahn' ? 'rounded-full' : 'rounded-sm',
         className,
       )}
+      style={{
+        backgroundColor: lineColor(mode, line).bg,
+        color: lineColor(mode, line).fg,
+      }}
     >
       {mode === 'metrobus' ? `M${line}` : line}
     </span>
@@ -61,6 +76,7 @@ export type JourneyStep = {
   to: string;
   direction?: string;
   minutes: number | null;
+  alt?: Bilingual;
 };
 
 /* Fahrtverlauf als senkrechte Zeitleiste: Linie, Richtung, Ziel und Fahrzeit je Abschnitt. */
@@ -81,6 +97,7 @@ export function Journey({
       {steps.map((step, index) => {
         const last = index === steps.length - 1;
         const isTransit = Boolean(step.line);
+        const color = lineColor(step.mode, step.line).bg;
         return (
           <li
             key={index}
@@ -92,18 +109,19 @@ export function Journey({
                 className={cn(
                   'absolute top-8 bottom-0 left-4 -translate-x-1/2',
                   isTransit
-                    ? 'w-1 rounded-full bg-[#e2001a]/25'
+                    ? 'w-1 rounded-full opacity-30'
                     : 'border-l-2 border-dotted border-muted-foreground/50',
                 )}
+                style={isTransit ? { backgroundColor: color } : undefined}
               />
             )}
             <span
               className={cn(
                 'relative z-10 flex size-8 items-center justify-center rounded-full border-2 bg-card',
-                isTransit
-                  ? 'border-[#e2001a] text-[#e2001a]'
-                  : 'border-muted-foreground/40 text-muted-foreground',
+                !isTransit &&
+                  'border-muted-foreground/40 text-muted-foreground',
               )}
+              style={isTransit ? { borderColor: color, color } : undefined}
             >
               <ModeIcon mode={step.mode} />
             </span>
@@ -129,17 +147,22 @@ export function Journey({
               <p className="m-0 mt-1 text-[0.9375rem] leading-snug">
                 {step.from && (
                   <>
-                    <span className="text-muted-foreground">{step.from}</span>
-                    <span
-                      aria-hidden="true"
-                      className="px-1.5 text-muted-foreground"
-                    >
+                    <span className="text-muted-foreground">{step.from}</span>{' '}
+                    <span aria-hidden="true" className="text-muted-foreground">
                       →
-                    </span>
+                    </span>{' '}
                   </>
                 )}
                 <span className="font-bold">{step.to}</span>
               </p>
+              {step.alt && (
+                <p className="m-0 mt-1 text-xs text-muted-foreground">
+                  {step.alt.de}
+                  <span lang="en" className="block">
+                    {step.alt.en}
+                  </span>
+                </p>
+              )}
             </div>
             {step.minutes !== null && (
               <span className="pt-1 text-sm whitespace-nowrap text-muted-foreground tabular-nums">

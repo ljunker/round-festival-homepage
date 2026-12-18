@@ -534,6 +534,26 @@
     color: var(--festival-secondary, #65758a);
   }
 
+  .info-en-line {
+    display: block;
+    font-weight: 400;
+  }
+
+  .info-title-en {
+    margin-top: 2px;
+    color: var(--festival-secondary, #65758a);
+    font-size: 0.6em;
+  }
+
+  .info-section-label .info-en-line {
+    margin-top: 2px;
+    font-size: 0.75rem;
+  }
+
+  .info-link .info-en-line {
+    margin-left: 0;
+  }
+
   .info-section-wide {
     max-width: 760px;
   }

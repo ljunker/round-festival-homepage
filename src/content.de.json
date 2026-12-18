@@ -289,12 +289,12 @@
           "en": "Getting there"
         },
         "intro": {
-          "de": "Am schnellsten mit dem Bus: Haltestelle „Wegenkamp“, 6 Min. zu Fuß.",
-          "en": "Quickest by bus: “Wegenkamp” stop, a 6-minute walk."
+          "de": "Am besten mit Bus 281 bis „Wegenkamp“, dann 8 Min. zu Fuß.",
+          "en": "Best by bus 281 to “Wegenkamp”, then an 8-minute walk."
         },
         "glance": [
           {
-            "value": "6",
+            "value": "8",
             "unit": {
               "de": "Min.",
               "en": "min"
@@ -305,7 +305,7 @@
             }
           },
           {
-            "value": "40",
+            "value": "35",
             "unit": {
               "de": "Min.",
               "en": "min"
@@ -316,7 +316,7 @@
             }
           },
           {
-            "value": "50",
+            "value": "45",
             "unit": {
               "de": "Min.",
               "en": "min"
@@ -342,18 +342,64 @@
             "options": [
               {
                 "title": {
-                  "de": "Kürzester Fußweg",
-                  "en": "Shortest walk"
+                  "de": "Häufig",
+                  "en": "Frequent"
                 },
                 "total": "50",
                 "steps": [
                   {
+                    "mode": "sbahn",
+                    "line": "S1",
+                    "from": "Hamburg Airport",
+                    "to": "Ohlsdorf",
+                    "direction": "Wedel / Blankenese",
+                    "minutes": 3
+                  },
+                  {
+                    "mode": "ubahn",
+                    "line": "U1",
+                    "from": "Ohlsdorf",
+                    "to": "Lattenkamp (Sporthalle)",
+                    "direction": "Ohlstedt / Großhansdorf",
+                    "minutes": 7
+                  },
+                  {
                     "mode": "bus",
-                    "line": "292",
+                    "line": "281",
+                    "from": "U Lattenkamp",
+                    "to": "Wegenkamp",
+                    "direction": "S Krupunder / Eidelstedter Platz",
+                    "minutes": 20
+                  },
+                  {
+                    "mode": "walk",
+                    "to": "Sporthalle Wegenkamp",
+                    "minutes": 8
+                  }
+                ]
+              },
+              {
+                "title": {
+                  "de": "Am schnellsten · stündlich (:05)",
+                  "en": "Fastest · hourly (:05)"
+                },
+                "total": "45",
+                "steps": [
+                  {
+                    "mode": "bus",
+                    "line": "X95",
                     "from": "S Hamburg Airport",
-                    "to": "U Hagenbecks Tierpark",
-                    "direction": "Eidelstedter Platz",
-                    "minutes": 31
+                    "to": "U Niendorf Nord",
+                    "direction": "Pinneberg / Elmshorn",
+                    "minutes": 11
+                  },
+                  {
+                    "mode": "ubahn",
+                    "line": "U2",
+                    "from": "Niendorf Nord",
+                    "to": "Hagenbecks Tierpark",
+                    "direction": "Mümmelmannsberg",
+                    "minutes": 9
                   },
                   {
                     "mode": "bus",
@@ -361,21 +407,21 @@
                     "from": "U Hagenbecks Tierpark",
                     "to": "Wegenkamp",
                     "direction": "S Krupunder",
-                    "minutes": 7
+                    "minutes": 6
                   },
                   {
                     "mode": "walk",
                     "to": "Sporthalle Wegenkamp",
-                    "minutes": 6
+                    "minutes": 8
                   }
                 ]
               },
               {
                 "title": {
-                  "de": "Ohne Umstieg",
-                  "en": "No change"
+                  "de": "Wenig Umsteigen · bis ca. 20:40",
+                  "en": "Fewer changes · until approx. 8:40 pm"
                 },
-                "total": "55",
+                "total": "60",
                 "steps": [
                   {
                     "mode": "bus",
@@ -383,20 +429,55 @@
                     "from": "S Hamburg Airport",
                     "to": "Wördemanns Weg",
                     "direction": "Eidelstedter Platz",
-                    "minutes": 38
+                    "minutes": 46
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281",
+                    "from": "Wördemanns Weg",
+                    "to": "Wegenkamp",
+                    "direction": "UK Eppendorf / U Lattenkamp",
+                    "minutes": 3
                   },
                   {
                     "mode": "walk",
                     "to": "Sporthalle Wegenkamp",
-                    "minutes": 15
+                    "minutes": 7
+                  }
+                ]
+              },
+              {
+                "title": {
+                  "de": "Zurück zum Flughafen",
+                  "en": "Back to the airport"
+                },
+                "total": "55",
+                "steps": [
+                  {
+                    "mode": "walk",
+                    "from": "Sporthalle Wegenkamp",
+                    "to": "Wegenkamp",
+                    "minutes": 7
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281",
+                    "from": "Wegenkamp",
+                    "to": "Oddernskamp",
+                    "direction": "UK Eppendorf / U Lattenkamp",
+                    "minutes": 8
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "292",
+                    "from": "Oddernskamp",
+                    "to": "S Hamburg Airport",
+                    "direction": "U Ochsenzoll",
+                    "minutes": 33
                   }
                 ]
               }
-            ],
-            "hint": {
-              "de": "Bus 292 fährt ab ca. 20:40 Uhr nicht mehr bis Stellingen (dann S1 → Hauptbahnhof). Zurück zum Flughafen: letzte 292 ab „Wördemanns Weg“ um 21:10 Uhr.",
-              "en": "From approx. 8:40 pm bus 292 no longer runs to Stellingen (take S1 → Hauptbahnhof instead). Back to the airport: last bus 292 from “Wördemanns Weg” at 9:10 pm."
-            }
+            ]
           },
           {
             "id": "hbf",
@@ -408,17 +489,17 @@
             "options": [
               {
                 "title": {
-                  "de": "Schnellste Verbindung",
-                  "en": "Fastest"
+                  "de": "Hinweg",
+                  "en": "Getting there"
                 },
-                "total": "40",
+                "total": "35",
                 "steps": [
                   {
                     "mode": "ubahn",
                     "line": "U2",
                     "from": "Hauptbahnhof Nord",
                     "to": "Hagenbecks Tierpark",
-                    "direction": "Niendorf Nord",
+                    "direction": "Niendorf Nord / Niendorf Markt",
                     "minutes": 15
                   },
                   {
@@ -427,36 +508,61 @@
                     "from": "U Hagenbecks Tierpark",
                     "to": "Wegenkamp",
                     "direction": "S Krupunder",
-                    "minutes": 7
+                    "minutes": 6,
+                    "alt": {
+                      "de": "oder Bus 181 bis „Jütländer Allee“, dann 11 Min. zu Fuß",
+                      "en": "or bus 181 to “Jütländer Allee”, then an 11-min walk"
+                    }
                   },
                   {
                     "mode": "walk",
                     "to": "Sporthalle Wegenkamp",
-                    "minutes": 6
+                    "minutes": 8
                   }
                 ]
               },
               {
                 "title": {
-                  "de": "Ohne Umstieg",
-                  "en": "No change"
+                  "de": "Rückweg · auch nachts",
+                  "en": "Return · also at night"
                 },
-                "total": "60",
+                "total": "35",
                 "steps": [
                   {
-                    "mode": "metrobus",
-                    "line": "4",
-                    "from": "Hauptbahnhof/ZOB",
-                    "to": "Wördemanns Weg",
-                    "direction": "Wildacker",
-                    "minutes": 45
+                    "mode": "walk",
+                    "from": "Sporthalle Wegenkamp",
+                    "to": "Wegenkamp",
+                    "minutes": 7
                   },
                   {
-                    "mode": "walk",
-                    "to": "Sporthalle Wegenkamp",
+                    "mode": "bus",
+                    "line": "281",
+                    "from": "Wegenkamp",
+                    "to": "U Hagenbecks Tierpark",
+                    "direction": "U Hagenbecks Tierpark / U Lattenkamp",
+                    "minutes": 5
+                  },
+                  {
+                    "mode": "ubahn",
+                    "line": "U2",
+                    "from": "Hagenbecks Tierpark",
+                    "to": "Hauptbahnhof Nord",
+                    "direction": "Mümmelmannsberg",
                     "minutes": 15
                   }
                 ]
+              }
+            ],
+            "facts": [
+              {
+                "label": {
+                  "de": "Ab ZOB",
+                  "en": "From ZOB"
+                },
+                "value": {
+                  "de": "10 Min. zu Fuß zur U2 (Hauptbahnhof Nord)",
+                  "en": "10-min walk to the U2 (Hauptbahnhof Nord)"
+                }
               }
             ]
           },
@@ -473,20 +579,28 @@
                   "de": "Ab Dammtor",
                   "en": "From Dammtor"
                 },
-                "total": "45",
+                "total": "40",
                 "steps": [
                   {
                     "mode": "metrobus",
-                    "line": "4",
+                    "line": "5",
                     "from": "Bf. Dammtor",
-                    "to": "Wördemanns Weg",
-                    "direction": "Wildacker",
-                    "minutes": 30
+                    "to": "Gärtnerstraße",
+                    "direction": "U Niendorf Markt / Nedderfeld",
+                    "minutes": 10
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281",
+                    "from": "Gärtnerstraße",
+                    "to": "Wegenkamp",
+                    "direction": "S Krupunder",
+                    "minutes": 20
                   },
                   {
                     "mode": "walk",
                     "to": "Sporthalle Wegenkamp",
-                    "minutes": 15
+                    "minutes": 9
                   }
                 ]
               },
@@ -495,7 +609,7 @@
                   "de": "Ab Altona",
                   "en": "From Altona"
                 },
-                "total": "40",
+                "total": "45",
                 "steps": [
                   {
                     "mode": "bus",
@@ -503,12 +617,24 @@
                     "from": "Bf. Altona",
                     "to": "Wördemanns Weg",
                     "direction": "Schnelsen (Kalvslohtwiete)",
-                    "minutes": 22
+                    "minutes": 25
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281",
+                    "from": "Wördemanns Weg",
+                    "to": "Wegenkamp",
+                    "direction": "UK Eppendorf / U Lattenkamp",
+                    "minutes": 3,
+                    "alt": {
+                      "de": "oder 18 Min. zu Fuß",
+                      "en": "or an 18-min walk"
+                    }
                   },
                   {
                     "mode": "walk",
                     "to": "Sporthalle Wegenkamp",
-                    "minutes": 15
+                    "minutes": 7
                   }
                 ]
               }
@@ -605,9 +731,19 @@
               "line": "281",
               "route": "Wegenkamp ↔ U Hagenbecks Tierpark",
               "every": [
-                10,
-                10,
-                20
+                "10",
+                "10",
+                "20"
+              ]
+            },
+            {
+              "mode": "bus",
+              "line": "181",
+              "route": "Jütländer Allee ↔ U Hagenbecks Tierpark",
+              "every": [
+                "10–20",
+                "20",
+                "20"
               ]
             },
             {
@@ -615,19 +751,19 @@
               "line": "292",
               "route": "Wördemanns Weg ↔ S Hamburg Airport",
               "every": [
-                20,
-                20,
-                20
+                "20",
+                "20",
+                "20"
               ]
             },
             {
-              "mode": "metrobus",
-              "line": "4",
-              "route": "Wördemanns Weg ↔ Hauptbahnhof/ZOB",
+              "mode": "bus",
+              "line": "X95",
+              "route": "U Niendorf Nord ↔ S Hamburg Airport",
               "every": [
-                10,
-                10,
-                10
+                "30–60",
+                "60",
+                "60"
               ]
             },
             {
@@ -635,9 +771,9 @@
               "line": "183",
               "route": "Wördemanns Weg ↔ Bf. Altona",
               "every": [
-                20,
-                20,
-                20
+                "20",
+                "20",
+                "20"
               ]
             }
           ]
@@ -649,20 +785,20 @@
           },
           "items": [
             {
-              "de": "Bus 281 ab „Wegenkamp“: bis 23:59 Uhr alle 20 Min.",
-              "en": "Bus 281 from “Wegenkamp”: every 20 min until 11:59 pm"
+              "de": "Bus 281 ab „Wegenkamp“ bis 23:59 alle 20 Min.",
+              "en": "Bus 281 from “Wegenkamp” every 20 min until 11:59 pm"
             },
             {
-              "de": "Fr/Sa-Nacht: Bus 281 stündlich (0:39–4:39 Uhr)",
-              "en": "Fri/Sat nights: bus 281 hourly (0:39–4:39 am)"
-            },
-            {
-              "de": "Fr/Sa-Nacht: MetroBus 4 ab „Wördemanns Weg“ alle 20 Min.",
-              "en": "Fri/Sat nights: MetroBus 4 from “Wördemanns Weg” every 20 min"
+              "de": "Fr/Sa-Nacht: 281 stündlich um :39, Anschluss U2 → Hauptbahnhof",
+              "en": "Fri/Sat nights: 281 hourly at :39, connecting U2 → Hauptbahnhof"
             },
             {
               "de": "Fr/Sa-Nacht: U2 durchgehend",
               "en": "Fri/Sat nights: U2 runs all night"
+            },
+            {
+              "de": "Altona: 281 bis „Wördemanns Weg“, dann 183 (bis ca. 0:25)",
+              "en": "Altona: 281 to “Wördemanns Weg”, then 183 (until approx. 0:25 am)"
             }
           ]
         },
@@ -671,8 +807,8 @@
           "en": "hvv tickets from machines or the “hvv switch” app · Deutschlandticket valid"
         },
         "note": {
-          "de": "Ohne Gewähr · hvv-Fahrpläne, Stand Dezember 2026 · vor der Fahrt in der hvv-Auskunft prüfen",
-          "en": "No guarantee · hvv timetables as of December 2026 · check the hvv journey planner before travelling"
+          "de": "Ohne Gewähr · Verbindungen laut hvv-Auskunft, Stand Dezember 2026 · vor der Fahrt prüfen",
+          "en": "No guarantee · connections per hvv journey planner as of December 2026 · check before travelling"
         },
         "ui": {
           "towards": {
@@ -702,6 +838,10 @@
           "night": {
             "de": "Nachts",
             "en": "At night"
+          },
+          "or": {
+            "de": "oder",
+            "en": "or"
           }
         }
       },

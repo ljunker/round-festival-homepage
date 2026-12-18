@@ -31,7 +31,9 @@ export default function AccommodationPage() {
         >
           <h2 id={`${group.id}-title`} className="info-section-label">
             {group.heading.de}
-            <span lang="en">/{group.heading.en}</span>
+            <span lang="en" className="info-en-line">
+              {group.heading.en}
+            </span>
           </h2>
           <ul className="hotel-list">
             {group.hotels.map((hotel) => (
@@ -46,9 +48,8 @@ export default function AccommodationPage() {
                 </p>
                 <p className="hotel-distance">
                   {hotel.distance.de}
-                  <span className="info-en" lang="en">
-                    {' '}
-                    · {hotel.distance.en}
+                  <span className="info-en info-en-line" lang="en">
+                    {hotel.distance.en}
                   </span>
                 </p>
                 <BilingualText
@@ -66,7 +67,9 @@ export default function AccommodationPage() {
         <p className="info-more">
           <a className="info-link" href={directions.path}>
             → {page.directionsLinkLabel.de}
-            <span lang="en"> · {page.directionsLinkLabel.en}</span>
+            <span lang="en" className="info-en-line">
+              {page.directionsLinkLabel.en}
+            </span>
           </a>
         </p>
       </section>
