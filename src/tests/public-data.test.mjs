@@ -30,7 +30,13 @@ function isBilingual(value) {
 
 test('directions page content is complete and bilingual', () => {
   const page = source.public.subpages.directions;
-  for (const text of [page.intro, page.note, page.navLabel, page.tickets, page.routesHeading]) {
+  for (const text of [
+    page.intro,
+    page.note,
+    page.navLabel,
+    page.tickets,
+    page.routesHeading,
+  ]) {
     assert.ok(isBilingual(text));
   }
   for (const link of page.mapLinks) {
@@ -46,7 +52,10 @@ test('directions page content is complete and bilingual', () => {
       assert.ok(option.steps.length > 0, route.id);
       for (const step of option.steps) {
         assert.ok(step.to, route.id);
-        assert.ok(step.minutes === null || Number.isInteger(step.minutes), route.id);
+        assert.ok(
+          step.minutes === null || Number.isInteger(step.minutes),
+          route.id,
+        );
       }
     }
   }
@@ -72,8 +81,20 @@ test('accommodation list has complete hotel entries without prices', () => {
     assert.ok(hotel.name && hotel.street && hotel.district, hotel.name);
     assert.match(hotel.postalCode, /^2\d{4}$/, hotel.name);
     assert.match(hotel.href, /^https:\/\//, hotel.name);
-    assert.ok(isBilingual(hotel.distance), hotel.name);
-    assert.ok(isBilingual(hotel.note), hotel.name);
+    assert.ok(typeof hotel.km === 'number' && hotel.km > 0, hotel.name);
+    assert.ok(
+      Number.isInteger(hotel.walkMinutes) ||
+        Number.isInteger(hotel.driveMinutes),
+      hotel.name,
+    );
+    if (hotel.transit) {
+      assert.ok(Number.isInteger(hotel.transit.minutes), hotel.name);
+      assert.ok(
+        hotel.transit.from && hotel.transit.lines.length > 0,
+        hotel.name,
+      );
+    }
+    if (hotel.note) assert.ok(isBilingual(hotel.note), hotel.name);
   }
   assert.doesNotMatch(JSON.stringify(page), /€|EUR\b|\bPreis|\bprice/i);
 });

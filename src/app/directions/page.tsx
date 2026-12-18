@@ -141,7 +141,7 @@ export default function DirectionsPage() {
                 <TabsTrigger
                   key={route.id}
                   value={route.id}
-                  className="h-9 px-3 text-sm"
+                  className="h-9 px-3 text-sm focus-visible:z-10"
                 >
                   {route.tab.de}
                 </TabsTrigger>
@@ -197,12 +197,14 @@ export default function DirectionsPage() {
                       </dt>
                       <dd className="m-0 mt-1 font-bold">
                         {fact.value.de}
-                        <span
-                          lang="en"
-                          className="block text-sm font-normal text-muted-foreground"
-                        >
-                          {fact.value.en}
-                        </span>
+                        {fact.value.en !== fact.value.de && (
+                          <span
+                            lang="en"
+                            className="block text-sm font-normal text-muted-foreground"
+                          >
+                            {fact.value.en}
+                          </span>
+                        )}
                       </dd>
                     </div>
                   ))}

@@ -91,8 +91,8 @@
       "title": "Hotelliste",
       "titleTranslation": "Hotel list",
       "intro": {
-        "de": "Diese Unterkünfte liegen in der Nähe der Sporthalle Wegenkamp. Gebucht wird direkt beim jeweiligen Haus. Wir empfehlen, früh zu buchen.",
-        "en": "These hotels are close to the Sporthalle Wegenkamp. Please book directly with the hotel. We recommend booking early."
+        "de": "Unterkünfte nahe der Halle, sortiert nach Entfernung. Bitte direkt beim Haus buchen – am besten früh.",
+        "en": "Places to stay near the hall, sorted by distance. Please book directly with the hotel – ideally early."
       },
       "groups": [
         {
@@ -108,13 +108,22 @@
               "postalCode": "22525",
               "district": "Stellingen",
               "href": "https://www.sylc.de/",
-              "distance": {
-                "de": "ca. 1,2 km · 15 Min. zu Fuß",
-                "en": "approx. 1.2 km · 15 min walk"
+              "km": 1.2,
+              "walkMinutes": 15,
+              "driveMinutes": null,
+              "transit": {
+                "minutes": 17,
+                "from": "Wördemanns Weg",
+                "lines": [
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               },
               "note": {
-                "de": "Apartments mit Küchenzeile.",
-                "en": "Apartments with kitchenette."
+                "de": "Apartments mit Küchenzeile",
+                "en": "Apartments with kitchenette"
               }
             },
             {
@@ -123,13 +132,26 @@
               "postalCode": "22525",
               "district": "Stellingen",
               "href": "https://www.arcade-hostel-hamburg.de/",
-              "distance": {
-                "de": "ca. 1,6 km · 22 Min. zu Fuß",
-                "en": "approx. 1.6 km · 22 min walk"
+              "km": 1.6,
+              "walkMinutes": 22,
+              "driveMinutes": null,
+              "transit": {
+                "minutes": 22,
+                "from": "Volksparkstraße",
+                "lines": [
+                  {
+                    "mode": "bus",
+                    "line": "183"
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               },
               "note": {
-                "de": "Einfache, günstige Zimmer.",
-                "en": "Simple, budget rooms."
+                "de": "Hostel · einfache Zimmer",
+                "en": "Hostel · simple rooms"
               }
             },
             {
@@ -138,13 +160,22 @@
               "postalCode": "22527",
               "district": "Stellingen",
               "href": "https://parkhotel-hagenbeck.de/",
-              "distance": {
-                "de": "ca. 1,9 km · 25 Min. zu Fuß",
-                "en": "approx. 1.9 km · 25 min walk"
+              "km": 1.9,
+              "walkMinutes": 25,
+              "driveMinutes": null,
+              "transit": {
+                "minutes": 21,
+                "from": "U Hagenbecks Tierpark",
+                "lines": [
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               },
               "note": {
-                "de": "Direkt an U Hagenbecks Tierpark; mit Bus 281 bis „Wegenkamp“.",
-                "en": "Right by U Hagenbecks Tierpark; bus 281 to “Wegenkamp”."
+                "de": "Direkt an der U2",
+                "en": "Right by the U2"
               }
             }
           ]
@@ -162,13 +193,18 @@
               "postalCode": "22527",
               "district": "Lokstedt",
               "href": "https://www.new-living-home.de/",
-              "distance": {
-                "de": "ca. 2,3 km · 6 Min. mit dem Auto",
-                "en": "approx. 2.3 km · 6 min by car"
-              },
-              "note": {
-                "de": "Nahe U Hagenbecks Tierpark; mit Bus 281 ab „Schillingsbekweg“ bis „Wegenkamp“.",
-                "en": "Near U Hagenbecks Tierpark; bus 281 from “Schillingsbekweg” to “Wegenkamp”."
+              "km": 2.3,
+              "walkMinutes": null,
+              "driveMinutes": 6,
+              "transit": {
+                "minutes": 20,
+                "from": "U Hagenbecks Tierpark",
+                "lines": [
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               }
             },
             {
@@ -177,13 +213,22 @@
               "postalCode": "22529",
               "district": "Lokstedt",
               "href": "https://www.hotel-engel-hamburg.de/",
-              "distance": {
-                "de": "ca. 2,6 km · 6 Min. mit dem Auto",
-                "en": "approx. 2.6 km · 6 min by car"
-              },
-              "note": {
-                "de": "Mit Bus 281 ab „Behrmannplatz“ bis „Wegenkamp“.",
-                "en": "Bus 281 from “Behrmannplatz” to “Wegenkamp”."
+              "km": 2.6,
+              "walkMinutes": null,
+              "driveMinutes": 6,
+              "transit": {
+                "minutes": 27,
+                "from": "Hinter der Lieth",
+                "lines": [
+                  {
+                    "mode": "bus",
+                    "line": "391"
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               }
             },
             {
@@ -192,13 +237,26 @@
               "postalCode": "22525",
               "district": "Eidelstedt",
               "href": "https://hrewards.com/de/zleep-hotel-hamburg-volkspark",
-              "distance": {
-                "de": "ca. 2,9 km · 6 Min. mit dem Auto",
-                "en": "approx. 2.9 km · 6 min by car"
+              "km": 2.9,
+              "walkMinutes": null,
+              "driveMinutes": 6,
+              "transit": {
+                "minutes": 33,
+                "from": "Hellgrundweg (Arenen)",
+                "lines": [
+                  {
+                    "mode": "bus",
+                    "line": "22"
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               },
               "note": {
-                "de": "Nahe Barclays Arena und Volksparkstadion.",
-                "en": "Near the Barclays Arena and the Volksparkstadion."
+                "de": "Nahe Volksparkstadion und Barclays Arena",
+                "en": "Near Volksparkstadion and Barclays Arena"
               }
             },
             {
@@ -207,13 +265,22 @@
               "postalCode": "22525",
               "district": "Stellingen",
               "href": "https://www.motel-one.com/de/hotels/hamburg/hotel-hamburg-altona/",
-              "distance": {
-                "de": "ca. 3,7 km · 7 Min. mit dem Auto",
-                "en": "approx. 3.7 km · 7 min by car"
-              },
-              "note": {
-                "de": "MetroBus 4 hält in der Nähe und fährt ohne Umstieg bis „Wördemanns Weg“.",
-                "en": "MetroBus 4 stops nearby and runs to “Wördemanns Weg” without changing."
+              "km": 3.7,
+              "walkMinutes": null,
+              "driveMinutes": 7,
+              "transit": {
+                "minutes": 27,
+                "from": "Armbruststraße",
+                "lines": [
+                  {
+                    "mode": "bus",
+                    "line": "183"
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               }
             },
             {
@@ -222,21 +289,34 @@
               "postalCode": "22459",
               "district": "Schnelsen",
               "href": "https://www.bm-hotel.com/",
-              "distance": {
-                "de": "ca. 4,7 km · 11 Min. mit dem Auto",
-                "en": "approx. 4.7 km · 11 min by car"
+              "km": 4.7,
+              "walkMinutes": null,
+              "driveMinutes": 11,
+              "transit": {
+                "minutes": 42,
+                "from": "Sellhopsweg (Albertinen-Haus)",
+                "lines": [
+                  {
+                    "mode": "metrobus",
+                    "line": "5"
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
               },
               "note": {
-                "de": "Kostenlose Parkplätze am Hotel.",
-                "en": "Free parking at the hotel."
+                "de": "Kostenlose Parkplätze",
+                "en": "Free parking"
               }
             }
           ]
         }
       ],
       "note": {
-        "de": "Die Liste ist eine unverbindliche Auswahl ohne Gewähr (Stand: Dezember 2026). Entfernungen gemessen bis zur Halle. Zur Innenstadt: Hotels am Hauptbahnhof, am Dammtor und in Altona sind über U2, MetroBus 4 und Bus 183 gut angebunden (siehe Anreise).",
-        "en": "This list is a non-binding selection without guarantee (as of December 2026). Distances are measured to the hall. Staying in the city centre: hotels near Hauptbahnhof, Dammtor and Altona have good connections via U2, MetroBus 4 and bus 183 (see Directions)."
+        "de": "Unverbindliche Auswahl ohne Gewähr · Stand Dezember 2026 · ÖPNV-Zeiten laut hvv-Auskunft",
+        "en": "Non-binding selection without guarantee · as of December 2026 · public transport times from the hvv journey planner"
       },
       "directionsLinkLabel": {
         "de": "Zur Anreise",
@@ -245,6 +325,32 @@
       "navLabel": {
         "de": "Unterkunft",
         "en": "Accommodation"
+      },
+      "cityTip": {
+        "de": "Lieber in der Innenstadt? Vom Hauptbahnhof (U2 + Bus 281), Dammtor (MetroBus 5 + Bus 281) und Altona (Bus 183 + Bus 281) ist man in 35 bis 45 Min. an der Halle.",
+        "en": "Prefer the city centre? From Hauptbahnhof (U2 + bus 281), Dammtor (MetroBus 5 + bus 281) and Altona (bus 183 + bus 281) it takes 35 to 45 min to the hall."
+      },
+      "ui": {
+        "km": {
+          "de": "km",
+          "en": "km"
+        },
+        "walk": {
+          "de": "zu Fuß",
+          "en": "on foot"
+        },
+        "drive": {
+          "de": "mit dem Auto",
+          "en": "by car"
+        },
+        "transit": {
+          "de": "ÖPNV ab",
+          "en": "Public transport from"
+        },
+        "minutes": {
+          "de": "Min.",
+          "en": "min"
+        }
       }
     },
     "directions": {
@@ -330,153 +436,6 @@
         "en": "Connections"
       },
       "routes": [
-        {
-          "id": "airport",
-          "tab": {
-            "de": "Flughafen",
-            "en": "Airport"
-          },
-          "icon": "plane",
-          "options": [
-            {
-              "title": {
-                "de": "Häufig",
-                "en": "Frequent"
-              },
-              "total": "50",
-              "steps": [
-                {
-                  "mode": "sbahn",
-                  "line": "S1",
-                  "from": "Hamburg Airport",
-                  "to": "Ohlsdorf",
-                  "direction": "Wedel / Blankenese",
-                  "minutes": 3
-                },
-                {
-                  "mode": "ubahn",
-                  "line": "U1",
-                  "from": "Ohlsdorf",
-                  "to": "Lattenkamp (Sporthalle)",
-                  "direction": "Ohlstedt / Großhansdorf",
-                  "minutes": 7
-                },
-                {
-                  "mode": "bus",
-                  "line": "281",
-                  "from": "U Lattenkamp",
-                  "to": "Wegenkamp",
-                  "direction": "S Krupunder / Eidelstedter Platz",
-                  "minutes": 20
-                },
-                {
-                  "mode": "walk",
-                  "to": "Sporthalle Wegenkamp",
-                  "minutes": 8
-                }
-              ]
-            },
-            {
-              "title": {
-                "de": "Am schnellsten · stündlich (:05)",
-                "en": "Fastest · hourly (:05)"
-              },
-              "total": "45",
-              "steps": [
-                {
-                  "mode": "bus",
-                  "line": "X95",
-                  "from": "S Hamburg Airport",
-                  "to": "U Niendorf Nord",
-                  "direction": "Pinneberg / Elmshorn",
-                  "minutes": 11
-                },
-                {
-                  "mode": "ubahn",
-                  "line": "U2",
-                  "from": "Niendorf Nord",
-                  "to": "Hagenbecks Tierpark",
-                  "direction": "Mümmelmannsberg",
-                  "minutes": 9
-                },
-                {
-                  "mode": "bus",
-                  "line": "281",
-                  "from": "U Hagenbecks Tierpark",
-                  "to": "Wegenkamp",
-                  "direction": "S Krupunder",
-                  "minutes": 6
-                },
-                {
-                  "mode": "walk",
-                  "to": "Sporthalle Wegenkamp",
-                  "minutes": 8
-                }
-              ]
-            },
-            {
-              "title": {
-                "de": "Wenig Umsteigen · bis ca. 20:40",
-                "en": "Fewer changes · until approx. 8:40 pm"
-              },
-              "total": "60",
-              "steps": [
-                {
-                  "mode": "bus",
-                  "line": "292",
-                  "from": "S Hamburg Airport",
-                  "to": "Wördemanns Weg",
-                  "direction": "Eidelstedter Platz",
-                  "minutes": 46
-                },
-                {
-                  "mode": "bus",
-                  "line": "281",
-                  "from": "Wördemanns Weg",
-                  "to": "Wegenkamp",
-                  "direction": "UK Eppendorf / U Lattenkamp",
-                  "minutes": 3
-                },
-                {
-                  "mode": "walk",
-                  "to": "Sporthalle Wegenkamp",
-                  "minutes": 7
-                }
-              ]
-            },
-            {
-              "title": {
-                "de": "Zurück zum Flughafen",
-                "en": "Back to the airport"
-              },
-              "total": "55",
-              "steps": [
-                {
-                  "mode": "walk",
-                  "from": "Sporthalle Wegenkamp",
-                  "to": "Wegenkamp",
-                  "minutes": 7
-                },
-                {
-                  "mode": "bus",
-                  "line": "281",
-                  "from": "Wegenkamp",
-                  "to": "Oddernskamp",
-                  "direction": "UK Eppendorf / U Lattenkamp",
-                  "minutes": 8
-                },
-                {
-                  "mode": "bus",
-                  "line": "292",
-                  "from": "Oddernskamp",
-                  "to": "S Hamburg Airport",
-                  "direction": "U Ochsenzoll",
-                  "minutes": 33
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "hbf",
           "tab": {
@@ -639,6 +598,153 @@
           ]
         },
         {
+          "id": "airport",
+          "tab": {
+            "de": "Flughafen",
+            "en": "Airport"
+          },
+          "icon": "plane",
+          "options": [
+            {
+              "title": {
+                "de": "Häufig",
+                "en": "Frequent"
+              },
+              "total": "50",
+              "steps": [
+                {
+                  "mode": "sbahn",
+                  "line": "S1",
+                  "from": "Hamburg Airport",
+                  "to": "Ohlsdorf",
+                  "direction": "Wedel / Blankenese",
+                  "minutes": 3
+                },
+                {
+                  "mode": "ubahn",
+                  "line": "U1",
+                  "from": "Ohlsdorf",
+                  "to": "Lattenkamp (Sporthalle)",
+                  "direction": "Ohlstedt / Großhansdorf",
+                  "minutes": 7
+                },
+                {
+                  "mode": "bus",
+                  "line": "281",
+                  "from": "U Lattenkamp",
+                  "to": "Wegenkamp",
+                  "direction": "S Krupunder / Eidelstedter Platz",
+                  "minutes": 20
+                },
+                {
+                  "mode": "walk",
+                  "to": "Sporthalle Wegenkamp",
+                  "minutes": 8
+                }
+              ]
+            },
+            {
+              "title": {
+                "de": "Am schnellsten · stündlich (:05)",
+                "en": "Fastest · hourly (:05)"
+              },
+              "total": "45",
+              "steps": [
+                {
+                  "mode": "bus",
+                  "line": "X95",
+                  "from": "S Hamburg Airport",
+                  "to": "U Niendorf Nord",
+                  "direction": "Pinneberg / Elmshorn",
+                  "minutes": 11
+                },
+                {
+                  "mode": "ubahn",
+                  "line": "U2",
+                  "from": "Niendorf Nord",
+                  "to": "Hagenbecks Tierpark",
+                  "direction": "Mümmelmannsberg",
+                  "minutes": 9
+                },
+                {
+                  "mode": "bus",
+                  "line": "281",
+                  "from": "U Hagenbecks Tierpark",
+                  "to": "Wegenkamp",
+                  "direction": "S Krupunder",
+                  "minutes": 6
+                },
+                {
+                  "mode": "walk",
+                  "to": "Sporthalle Wegenkamp",
+                  "minutes": 8
+                }
+              ]
+            },
+            {
+              "title": {
+                "de": "Wenig Umsteigen · bis ca. 20:40",
+                "en": "Fewer changes · until approx. 8:40 pm"
+              },
+              "total": "60",
+              "steps": [
+                {
+                  "mode": "bus",
+                  "line": "292",
+                  "from": "S Hamburg Airport",
+                  "to": "Wördemanns Weg",
+                  "direction": "Eidelstedter Platz",
+                  "minutes": 46
+                },
+                {
+                  "mode": "bus",
+                  "line": "281",
+                  "from": "Wördemanns Weg",
+                  "to": "Wegenkamp",
+                  "direction": "UK Eppendorf / U Lattenkamp",
+                  "minutes": 3
+                },
+                {
+                  "mode": "walk",
+                  "to": "Sporthalle Wegenkamp",
+                  "minutes": 7
+                }
+              ]
+            },
+            {
+              "title": {
+                "de": "Zurück zum Flughafen",
+                "en": "Back to the airport"
+              },
+              "total": "55",
+              "steps": [
+                {
+                  "mode": "walk",
+                  "from": "Sporthalle Wegenkamp",
+                  "to": "Wegenkamp",
+                  "minutes": 7
+                },
+                {
+                  "mode": "bus",
+                  "line": "281",
+                  "from": "Wegenkamp",
+                  "to": "Oddernskamp",
+                  "direction": "UK Eppendorf / U Lattenkamp",
+                  "minutes": 8
+                },
+                {
+                  "mode": "bus",
+                  "line": "292",
+                  "from": "Oddernskamp",
+                  "to": "S Hamburg Airport",
+                  "direction": "U Ochsenzoll",
+                  "minutes": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "car",
           "tab": {
             "de": "Auto",
@@ -648,26 +754,151 @@
           "options": [
             {
               "title": {
-                "de": "Über die A7",
-                "en": "Via the A7"
+                "de": "Aus Norden · Kiel, Flensburg",
+                "en": "From the north · Kiel, Flensburg"
               },
               "total": null,
               "steps": [
                 {
                   "mode": "car",
-                  "from": "A7",
-                  "to": "Anschlussstelle Hamburg-Stellingen",
+                  "turn": "exit",
+                  "to": "Hamburg-Stellingen",
+                  "minutes": null,
+                  "alt": {
+                    "de": "Schilder B 4 / B 5",
+                    "en": "signs B 4 / B 5"
+                  }
+                },
+                {
+                  "mode": "car",
+                  "turn": "keep-left",
+                  "to": "Richtung Eidelstedt",
+                  "minutes": null,
+                  "alt": {
+                    "de": "Schilder Quickborn, Pinneberg, Eidelstedt",
+                    "en": "signs Quickborn, Pinneberg, Eidelstedt"
+                  }
+                },
+                {
+                  "mode": "car",
+                  "turn": "straight",
+                  "to": "Kieler Straße",
                   "minutes": null
                 },
                 {
                   "mode": "car",
-                  "to": "Kieler Straße → Rahlskamp → Nienredder",
+                  "turn": "right",
+                  "to": "Rahlskamp",
                   "minutes": null
                 },
                 {
                   "mode": "car",
-                  "to": "Wördemanns Weg → Jütländer Allee → Wegenkamp",
-                  "minutes": 4
+                  "turn": "left",
+                  "to": "Nienredder",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "right",
+                  "to": "Wördemanns Weg",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "left",
+                  "to": "Jütländer Allee",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "left",
+                  "to": "Wegenkamp",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "arrive",
+                  "to": "Sporthalle Wegenkamp",
+                  "minutes": null,
+                  "alt": {
+                    "de": "nach ca. 300 m links",
+                    "en": "on the left after approx. 300 m"
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "de": "Aus Süden · Hannover, Bremen, Elbtunnel",
+                "en": "From the south · Hanover, Bremen, Elbe Tunnel"
+              },
+              "total": null,
+              "steps": [
+                {
+                  "mode": "car",
+                  "turn": "exit",
+                  "to": "Hamburg-Stellingen",
+                  "minutes": null,
+                  "alt": {
+                    "de": "Schilder B 4 / B 5",
+                    "en": "signs B 4 / B 5"
+                  }
+                },
+                {
+                  "mode": "car",
+                  "turn": "keep-left",
+                  "to": "Richtung Eidelstedt",
+                  "minutes": null,
+                  "alt": {
+                    "de": "Schilder Quickborn, Pinneberg, Eidelstedt",
+                    "en": "signs Quickborn, Pinneberg, Eidelstedt"
+                  }
+                },
+                {
+                  "mode": "car",
+                  "turn": "left",
+                  "to": "Kieler Straße",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "right",
+                  "to": "Rahlskamp",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "left",
+                  "to": "Nienredder",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "right",
+                  "to": "Wördemanns Weg",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "left",
+                  "to": "Jütländer Allee",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "left",
+                  "to": "Wegenkamp",
+                  "minutes": null
+                },
+                {
+                  "mode": "car",
+                  "turn": "arrive",
+                  "to": "Sporthalle Wegenkamp",
+                  "minutes": null,
+                  "alt": {
+                    "de": "nach ca. 300 m links",
+                    "en": "on the left after approx. 300 m"
+                  }
                 }
               ]
             }
@@ -840,6 +1071,32 @@
         "or": {
           "de": "oder",
           "en": "or"
+        },
+        "turns": {
+          "exit": {
+            "de": "Ausfahrt",
+            "en": "Exit"
+          },
+          "keep-left": {
+            "de": "Links halten",
+            "en": "Keep left"
+          },
+          "straight": {
+            "de": "Geradeaus",
+            "en": "Straight on"
+          },
+          "left": {
+            "de": "Links",
+            "en": "Left"
+          },
+          "right": {
+            "de": "Rechts",
+            "en": "Right"
+          },
+          "arrive": {
+            "de": "Ziel",
+            "en": "Destination"
+          }
         }
       }
     },

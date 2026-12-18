@@ -497,6 +497,7 @@
 
   .subpage button {
     font: inherit;
+    background-color: transparent;
   }
 
   .info-section {

@@ -1,4 +1,15 @@
-import { Bus, Car, Footprints, TrainFront } from 'lucide-react';
+import {
+  ArrowUp,
+  ArrowUpLeft,
+  ArrowUpRight,
+  Bus,
+  Car,
+  CornerUpLeft,
+  CornerUpRight,
+  Flag,
+  Footprints,
+  TrainFront,
+} from 'lucide-react';
 
 import { cn } from '../_lib/utils';
 
@@ -77,7 +88,22 @@ export type JourneyStep = {
   direction?: string;
   minutes: number | null;
   alt?: Bilingual;
+  turn?: string;
 };
+
+const turnIcons = {
+  exit: ArrowUpRight,
+  'keep-left': ArrowUpLeft,
+  straight: ArrowUp,
+  left: CornerUpLeft,
+  right: CornerUpRight,
+  arrive: Flag,
+} as const;
+
+function TurnIcon({ turn }: { turn: string }) {
+  const Icon = turnIcons[turn as keyof typeof turnIcons] ?? Car;
+  return <Icon aria-hidden="true" className="size-4" />;
+}
 
 /* Fahrtverlauf als senkrechte Zeitleiste: Linie, Richtung, Ziel und Fahrzeit je Abschnitt. */
 export function Journey({
@@ -90,6 +116,7 @@ export function Journey({
     walk: Bilingual;
     drive: Bilingual;
     minutes: Bilingual;
+    turns?: Record<string, Bilingual>;
   };
 }) {
   return (
@@ -98,6 +125,7 @@ export function Journey({
         const last = index === steps.length - 1;
         const isTransit = Boolean(step.line);
         const color = lineColor(step.mode, step.line).bg;
+        const turnLabel = step.turn ? ui.turns?.[step.turn] : undefined;
         return (
           <li
             key={index}
@@ -123,7 +151,11 @@ export function Journey({
               )}
               style={isTransit ? { borderColor: color, color } : undefined}
             >
-              <ModeIcon mode={step.mode} />
+              {step.turn ? (
+                <TurnIcon turn={step.turn} />
+              ) : (
+                <ModeIcon mode={step.mode} />
+              )}
             </span>
             <div className="min-w-0 pt-0.5">
               <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
@@ -131,10 +163,19 @@ export function Journey({
                   <LineBadge mode={step.mode} line={step.line} />
                 ) : (
                   <span className="text-xs font-bold tracking-wider text-muted-foreground uppercase">
-                    {step.mode === 'walk' ? ui.walk.de : ui.drive.de}
+                    {turnLabel
+                      ? turnLabel.de
+                      : step.mode === 'walk'
+                        ? ui.walk.de
+                        : ui.drive.de}
                     <span lang="en" className="font-normal">
                       {' '}
-                      / {step.mode === 'walk' ? ui.walk.en : ui.drive.en}
+                      /{' '}
+                      {turnLabel
+                        ? turnLabel.en
+                        : step.mode === 'walk'
+                          ? ui.walk.en
+                          : ui.drive.en}
                     </span>
                   </span>
                 )}
