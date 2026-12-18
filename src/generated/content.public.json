@@ -788,26 +788,22 @@
                 {
                   "mode": "car",
                   "turn": "right",
-                  "to": "Rahlskamp",
-                  "minutes": null
-                },
-                {
-                  "mode": "car",
-                  "turn": "left",
-                  "to": "Nienredder",
-                  "minutes": null
-                },
-                {
-                  "mode": "car",
-                  "turn": "right",
                   "to": "Wördemanns Weg",
-                  "minutes": null
+                  "minutes": null,
+                  "alt": {
+                    "de": "nach ca. 800 m",
+                    "en": "after approx. 800 m"
+                  }
                 },
                 {
                   "mode": "car",
                   "turn": "left",
                   "to": "Jütländer Allee",
-                  "minutes": null
+                  "minutes": null,
+                  "alt": {
+                    "de": "nach ca. 650 m",
+                    "en": "after approx. 650 m"
+                  }
                 },
                 {
                   "mode": "car",
@@ -863,26 +859,22 @@
                 {
                   "mode": "car",
                   "turn": "right",
-                  "to": "Rahlskamp",
-                  "minutes": null
-                },
-                {
-                  "mode": "car",
-                  "turn": "left",
-                  "to": "Nienredder",
-                  "minutes": null
-                },
-                {
-                  "mode": "car",
-                  "turn": "right",
                   "to": "Wördemanns Weg",
-                  "minutes": null
+                  "minutes": null,
+                  "alt": {
+                    "de": "nach ca. 800 m",
+                    "en": "after approx. 800 m"
+                  }
                 },
                 {
                   "mode": "car",
                   "turn": "left",
                   "to": "Jütländer Allee",
-                  "minutes": null
+                  "minutes": null,
+                  "alt": {
+                    "de": "nach ca. 650 m",
+                    "en": "after approx. 650 m"
+                  }
                 },
                 {
                   "mode": "car",
