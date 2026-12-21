@@ -1,12 +1,18 @@
+# Zugang für make deploy: hier eintragen
+SSH_USER := USER
+SERVER   := SERVER
+
 NPM := npm --prefix src
 
 .DEFAULT_GOAL := help
-.PHONY: help show pull install test lint build dev
+.PHONY: help show see pull install test lint build dev deploy
 
 help: ## Zeigt diese Hilfe
 	@grep -E '^[a-z]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-8s %s\n", $$1, $$2}'
 
 show: pull install test lint build dev ## Pull, Install, Test, Lint, Build und Dev-Server
+
+see: install test lint build dev ## Wie show, aber ohne git pull
 
 pull: ## Holt den aktuellen Stand (nur Fast-Forward)
 	git pull --ff-only
@@ -27,3 +33,6 @@ build: install ## Baut die Seite
 
 dev: install ## Startet den Dev-Server
 	$(NPM) run dev
+
+deploy: build ## Baut die Seite und lädt sie auf den Server
+	rsync -avz --delete src/dist/client/ $(SSH_USER)@$(SERVER):~/round-html/

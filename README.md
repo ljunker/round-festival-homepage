@@ -46,6 +46,19 @@ npm run build
 `npm run build` erzeugt die fertige statische Seite in `src/dist/client/`. Vorher laufen
 automatisch `generate:data` und `generate:ics`.
 
+### Makefile
+
+Für die üblichen Schritte gibt es eine Vorlage `Makefile.example`. Einmalig als `Makefile`
+kopieren und oben darin `SSH_USER` und `SERVER` auf den eigenen SSH-Zugang setzen:
+
+```bash
+cp Makefile.example Makefile
+```
+
+Das `Makefile` ist in `.gitignore` eingetragen und wird nicht eingecheckt. `make` ohne Ziel
+zeigt alle Befehle, zum Beispiel `make see` (Install, Test, Lint, Build, Dev-Server) oder
+`make deploy` (bauen und nach `~/round-html/` auf dem Server hochladen).
+
 ## Auf dem Server deployen
 
 Der Server liefert die Seite mit nginx aus dem Verzeichnis `/var/www/round/html` aus
