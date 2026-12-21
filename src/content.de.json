@@ -338,6 +338,34 @@
                   "de": "Kostenlose Parkplätze",
                   "en": "Free parking"
                 }
+              },
+              {
+                "name": "B&B Hotel Hamburg-Altona",
+                "street": "Stresemannstraße 318",
+                "postalCode": "22761",
+                "district": "Bahrenfeld",
+                "href": "https://www.hotel-bb.com/de/hotel/hamburg-altona",
+                "km": 6.2,
+                "walkMinutes": null,
+                "driveMinutes": 10,
+                "transit": {
+                  "minutes": 43,
+                  "from": "Schützenstraße (Mitte)",
+                  "lines": [
+                    {
+                      "mode": "metrobus",
+                      "line": "3"
+                    },
+                    {
+                      "mode": "bus",
+                      "line": "183"
+                    },
+                    {
+                      "mode": "bus",
+                      "line": "281"
+                    }
+                  ]
+                }
               }
             ]
           }
@@ -1145,16 +1173,16 @@
       "Serialize only the public branch; never show editorial notes as website copy."
     ],
     "researchSources": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-21",
       "venueOsm": "https://www.openstreetmap.org/way/26778202",
       "timetables": "hvv Linienfahrpläne 281, 292, 183, 115, U2, S1, S3, S5 (https://www.hvv.de/de/linienfahrplan), gültig ab 13./14.12.2026",
       "stopsAndRoutes": "OpenStreetMap (Haltestellen, Linienverläufe), Fuß-/Autowege via routing.openstreetmap.de",
-      "hotels": "jeweilige Hotel-Websites (Adresse und Betrieb geprüft am 2026-12-18)",
+      "hotels": "jeweilige Hotel-Websites (Adresse und Betrieb geprüft am 2026-12-18, B&B Hotel Hamburg-Altona am 2026-12-21)",
       "openQuestions": [
         "Parkplätze an der Halle",
         "Eingang der Halle bestätigen"
       ],
-      "journeys": "hvv-Fahrplanauskunft (https://geofox.hvv.de/web/de/connections), Abfragen vom 2026-12-18: Flughafen, Hauptbahnhof/ZOB, Dammtor, Altona und alle Hotels → Wegenkamp 7",
+      "journeys": "hvv-Fahrplanauskunft (https://geofox.hvv.de/web/de/connections), Abfragen vom 2026-12-18: Flughafen, Hauptbahnhof/ZOB, Dammtor, Altona und alle Hotels → Wegenkamp 7; B&B Hotel Hamburg-Altona → Wegenkamp 7 am 2026-12-21 (Sa 22.05.2027, 09:00)",
       "carTurns": "Abbiegefolge ab A7-Anschlussstelle Hamburg-Stellingen aus routing.openstreetmap.de (beide Fahrtrichtungen)"
     }
   }
