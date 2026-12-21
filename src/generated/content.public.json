@@ -336,6 +336,34 @@
                 "de": "Kostenlose Parkplätze",
                 "en": "Free parking"
               }
+            },
+            {
+              "name": "B&B Hotel Hamburg-Altona",
+              "street": "Stresemannstraße 318",
+              "postalCode": "22761",
+              "district": "Bahrenfeld",
+              "href": "https://www.hotel-bb.com/de/hotel/hamburg-altona",
+              "km": 6.2,
+              "walkMinutes": null,
+              "driveMinutes": 10,
+              "transit": {
+                "minutes": 43,
+                "from": "Schützenstraße (Mitte)",
+                "lines": [
+                  {
+                    "mode": "metrobus",
+                    "line": "3"
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "183"
+                  },
+                  {
+                    "mode": "bus",
+                    "line": "281"
+                  }
+                ]
+              }
             }
           ]
         }
