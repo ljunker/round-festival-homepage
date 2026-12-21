@@ -168,7 +168,6 @@ export function ProgrammePage({ lang }: { lang: Lang }) {
       title={t(page.title, lang)}
       intro={
         <>
-          <p className="lead">{t(page.intro, lang)}</p>
           {flyer.published && flyer.href && (
             <p className="programme-pdf">
               <a className="calendar-link" href={flyer.href}>

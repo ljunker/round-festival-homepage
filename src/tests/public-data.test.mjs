@@ -144,7 +144,6 @@ test('programme content is complete, bilingual and free of overlaps', () => {
   const page = source.public.subpages.programme;
   const { flyer } = source.public.actions;
   for (const text of [
-    page.intro,
     page.navLabel,
     page.pdfLabel,
     page.pdfNote,
