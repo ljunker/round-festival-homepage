@@ -4,7 +4,7 @@ import content from '../../generated/content.public.json';
 import { type Lang, type PageKey, href, otherLang, t } from '../_lib/i18n';
 
 const { event, site, subpages } = content;
-const navPages = ['directions', 'accommodation'] as const;
+const navPages = ['programme', 'directions', 'accommodation'] as const;
 
 export function PageShapes({ compact = false }: { compact?: boolean }) {
   return (

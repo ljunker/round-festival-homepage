@@ -2,10 +2,11 @@
 
 export type Lang = 'de' | 'en';
 export type Bilingual = { de: string; en: string };
-export type PageKey = 'home' | 'directions' | 'accommodation';
+export type PageKey = 'home' | 'programme' | 'directions' | 'accommodation';
 
 const paths: Record<PageKey, Record<Lang, string>> = {
   home: { de: '/', en: '/en' },
+  programme: { de: '/programme', en: '/en/programme' },
   directions: { de: '/directions', en: '/en/directions' },
   accommodation: { de: '/accommodation', en: '/en/accommodation' },
 };

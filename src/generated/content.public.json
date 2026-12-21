@@ -66,11 +66,11 @@
     },
     "flyer": {
       "label": {
-        "de": "Flyer herunterladen",
-        "en": "Download flyer"
+        "de": "Programm als PDF",
+        "en": "Programme as PDF"
       },
-      "href": null,
-      "published": false
+      "href": "/ecta-round-dance-festival-2027-programm.pdf",
+      "published": true
     }
   },
   "organizationsTitle": {
@@ -102,6 +102,442 @@
     }
   ],
   "subpages": {
+    "programme": {
+      "path": "/programme",
+      "metaTitle": {
+        "de": "Programm · ECTA Round Dance Festival 2027",
+        "en": "Programme · ECTA Round Dance Festival 2027"
+      },
+      "metaDescription": {
+        "de": "Programm des ECTA Round Dance Festivals vom 21. bis 23. Mai 2027 in Hamburg: Clinics, Workshops und Rounds in zwei Hallen, dazu die Preise an der Tageskasse.",
+        "en": "Programme of the ECTA Round Dance Festival, 21 to 23 May 2027 in Hamburg: clinics, workshops and rounds in two halls, plus ticket prices at the door."
+      },
+      "title": {
+        "de": "Programm",
+        "en": "Programme"
+      },
+      "navLabel": {
+        "de": "Programm",
+        "en": "Programme"
+      },
+      "homeLinkLabel": {
+        "de": "Zum Programm",
+        "en": "See the programme"
+      },
+      "intro": {
+        "de": "Drei Tage Round Dance in zwei Hallen: Halle 1 für Phase II–IV, Halle 2 für Phase IV–VI.",
+        "en": "Three days of round dancing in two halls: Hall 1 for phases II–IV, Hall 2 for phases IV–VI."
+      },
+      "pdfLabel": {
+        "de": "Programm als PDF",
+        "en": "Programme as PDF"
+      },
+      "pdfNote": {
+        "de": "PDF, 190 KB",
+        "en": "PDF, 190 KB"
+      },
+      "halls": [
+        {
+          "id": "hall1",
+          "label": {
+            "de": "Halle 1",
+            "en": "Hall 1"
+          },
+          "phases": "Ph II–IV"
+        },
+        {
+          "id": "hall2",
+          "label": {
+            "de": "Halle 2",
+            "en": "Hall 2"
+          },
+          "phases": "Ph IV–VI"
+        }
+      ],
+      "ui": {
+        "break": {
+          "de": "Pause",
+          "en": "Break"
+        },
+        "closed": {
+          "de": "Halle geschlossen",
+          "en": "Hall closed"
+        },
+        "level": {
+          "de": "Niveau",
+          "en": "Level"
+        },
+        "bothHalls": {
+          "de": "Beide Hallen",
+          "en": "Both halls"
+        }
+      },
+      "levels": [
+        {
+          "id": "beginner",
+          "label": {
+            "de": "Einsteiger",
+            "en": "Beginner"
+          }
+        },
+        {
+          "id": "intermediate",
+          "label": {
+            "de": "Fortgeschrittene",
+            "en": "Intermediate"
+          }
+        },
+        {
+          "id": "expert",
+          "label": {
+            "de": "Experten",
+            "en": "Expert"
+          }
+        },
+        {
+          "id": "ungraded",
+          "label": {
+            "de": "ohne Einstufung",
+            "en": "not graded"
+          }
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-05-21",
+          "dateLabel": "21.05.",
+          "weekday": {
+            "de": "Freitag",
+            "en": "Friday"
+          },
+          "hours": "19:00–21:30",
+          "sessions": [
+            {
+              "hall": "hall1",
+              "start": "19:00",
+              "end": "21:30",
+              "title": "Welcome Session Ph II–IV",
+              "level": "ungraded",
+              "detail": "Andrea & Alexander Fartmann"
+            },
+            {
+              "hall": "hall2",
+              "start": "19:00",
+              "end": "21:30",
+              "kind": "closed",
+              "level": "ungraded"
+            }
+          ]
+        },
+        {
+          "date": "2027-05-22",
+          "dateLabel": "22.05.",
+          "weekday": {
+            "de": "Samstag",
+            "en": "Saturday"
+          },
+          "hours": "09:30–21:30",
+          "sessions": [
+            {
+              "hall": "hall1",
+              "start": "09:30",
+              "end": "11:30",
+              "title": "Clinic-Teach Rumba Ph III–IV",
+              "level": "beginner",
+              "detail": "Johanna & Stefan Burger"
+            },
+            {
+              "hall": "hall2",
+              "start": "09:30",
+              "end": "11:30",
+              "title": "Clinic-Teach Jive Ph V+",
+              "level": "intermediate",
+              "detail": "Christian Schidler & Jan Trinkaus"
+            },
+            {
+              "hall": "hall1",
+              "start": "11:30",
+              "end": "12:15",
+              "title": "New & Modern Music Ph II–IV",
+              "level": "ungraded",
+              "detail": "Gabi Langer"
+            },
+            {
+              "hall": "hall2",
+              "start": "11:30",
+              "end": "12:15",
+              "title": "Rounds Ph IV–VI",
+              "level": "ungraded",
+              "detail": "Daniela Ulbrich"
+            },
+            {
+              "hall": "both",
+              "start": "12:15",
+              "end": "12:45",
+              "kind": "break",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall1",
+              "start": "12:45",
+              "end": "14:15",
+              "title": "Workshop Quickstep Ph III–IV",
+              "level": "intermediate",
+              "detail": "Gabi Langer"
+            },
+            {
+              "hall": "hall2",
+              "start": "12:45",
+              "end": "14:45",
+              "title": "Workshop Bolero Ph V–VI",
+              "level": "expert",
+              "detail": "Andrea Hilpert & Alexander Pohl"
+            },
+            {
+              "hall": "hall1",
+              "start": "14:15",
+              "end": "14:30",
+              "kind": "break",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall1",
+              "start": "14:30",
+              "end": "16:00",
+              "title": "Fun & Easy Dancing Ph II–IV",
+              "level": "ungraded",
+              "detail": "Angela Grote & Arvo Detlefs"
+            },
+            {
+              "hall": "hall2",
+              "start": "14:45",
+              "end": "15:00",
+              "kind": "break",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall2",
+              "start": "15:00",
+              "end": "16:15",
+              "title": "Requests & Recently Taught Dances IV–VI",
+              "level": "ungraded",
+              "detail": "Birgit Haltmayer & Martin Prüfer"
+            },
+            {
+              "hall": "hall1",
+              "start": "16:00",
+              "end": "16:15",
+              "kind": "break",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall1",
+              "start": "16:15",
+              "end": "16:30",
+              "title": "View & Cue Showcase Waltz „Dancer’s Choice“",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall2",
+              "start": "16:15",
+              "end": "16:30",
+              "kind": "break",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall1",
+              "start": "16:30",
+              "end": "17:00",
+              "title": "View & Cue „Dancer’s Choice“ (WZ)",
+              "level": "beginner",
+              "detail": "Angela & Jochen Grob"
+            },
+            {
+              "hall": "hall2",
+              "start": "16:30",
+              "end": "17:00",
+              "title": "View & Cue Paso Doble",
+              "level": "intermediate",
+              "detail": "Andrea Hilpert & Alexander Pohl"
+            },
+            {
+              "hall": "hall1",
+              "start": "17:00",
+              "end": "17:30",
+              "title": "View & Cue Slow Twostep",
+              "level": "beginner",
+              "detail": "Jetta K. Junk"
+            },
+            {
+              "hall": "hall2",
+              "start": "17:00",
+              "end": "17:15",
+              "title": "View & Cue Showcase Waltz „Dancer’s Choice“",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall2",
+              "start": "17:15",
+              "end": "17:45",
+              "title": "View & Cue „Dancer’s Choice“ (WZ)",
+              "level": "expert",
+              "detail": "Martin Prüfer & Marisa Magnier"
+            },
+            {
+              "hall": "hall1",
+              "start": "17:30",
+              "end": "18:30",
+              "title": "Fun Rounds Ph II–IV",
+              "level": "ungraded",
+              "detail": "Angela Grob"
+            },
+            {
+              "hall": "hall2",
+              "start": "17:45",
+              "end": "18:30",
+              "title": "Open Rounds Ph IV–VI",
+              "level": "ungraded",
+              "detail": "Birgit Haltmayer & Martin Prüfer"
+            },
+            {
+              "hall": "both",
+              "start": "18:30",
+              "end": "19:15",
+              "kind": "break",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall1",
+              "start": "19:15",
+              "end": "19:30",
+              "title": "Polonaise",
+              "level": "ungraded",
+              "detail": "RDC"
+            },
+            {
+              "hall": "hall2",
+              "start": "19:15",
+              "end": "21:30",
+              "kind": "closed",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall1",
+              "start": "19:30",
+              "end": "21:30",
+              "title": "Danz op de Deel",
+              "level": "ungraded",
+              "detail": "Angela Grote & Johanna Burger + WS Cuer"
+            }
+          ]
+        },
+        {
+          "date": "2027-05-23",
+          "dateLabel": "23.05.",
+          "weekday": {
+            "de": "Sonntag",
+            "en": "Sunday"
+          },
+          "hours": "09:30–14:30",
+          "sessions": [
+            {
+              "hall": "hall1",
+              "start": "09:30",
+              "end": "10:00",
+              "title": "Workshop Bolero",
+              "level": "ungraded",
+              "detail": "Clinic questions & WS review"
+            },
+            {
+              "hall": "hall2",
+              "start": "09:30",
+              "end": "14:30",
+              "kind": "closed",
+              "level": "ungraded"
+            },
+            {
+              "hall": "hall1",
+              "start": "10:00",
+              "end": "10:30",
+              "title": "Clinic Jive",
+              "level": "ungraded",
+              "detail": "Clinic questions & WS review"
+            },
+            {
+              "hall": "hall1",
+              "start": "10:30",
+              "end": "11:00",
+              "title": "Workshop Quickstep",
+              "level": "ungraded",
+              "detail": "Clinic questions & WS review"
+            },
+            {
+              "hall": "hall1",
+              "start": "11:00",
+              "end": "11:30",
+              "title": "Clinic Rumba",
+              "level": "ungraded",
+              "detail": "Clinic questions & WS review"
+            },
+            {
+              "hall": "hall1",
+              "start": "11:30",
+              "end": "13:00",
+              "title": "Workshop Rumba Ph IV/V",
+              "level": "intermediate",
+              "detail": "Johanna & Stefan Burger"
+            },
+            {
+              "hall": "hall1",
+              "start": "13:00",
+              "end": "14:30",
+              "title": "Farewell Rounds Ph II–IV",
+              "level": "ungraded",
+              "detail": "RDC & Cuers from the floor",
+              "footnote": true
+            }
+          ],
+          "footnote": {
+            "de": "Je nach Teilnehmerzahl kann das Festival am Sonntag auch etwas früher ausklingen.",
+            "en": "Depending on attendance, the festival may also wind down a little earlier on Sunday."
+          }
+        }
+      ],
+      "prices": {
+        "heading": {
+          "de": "Preise",
+          "en": "Prices"
+        },
+        "note": {
+          "de": "Eintritt an der Tageskasse",
+          "en": "Tickets at the door"
+        },
+        "items": [
+          {
+            "label": {
+              "de": "Festival-Pass (alle Tage)",
+              "en": "Festival pass (all days)"
+            },
+            "euros": 28
+          },
+          {
+            "label": {
+              "de": "Tageskarte Samstag",
+              "en": "Day ticket Saturday"
+            },
+            "euros": 22
+          },
+          {
+            "label": {
+              "de": "Festival-Badge",
+              "en": "Festival badge"
+            },
+            "detail": "ECTA Round Dance Festival Badge",
+            "euros": 2
+          }
+        ]
+      }
+    },
     "accommodation": {
       "path": "/accommodation",
       "metaTitle": {
@@ -1140,9 +1576,7 @@
       "en": "Skip to main content"
     }
   },
-  "program": [],
   "registration": null,
-  "prices": [],
   "instructors": [],
   "faq": []
 }

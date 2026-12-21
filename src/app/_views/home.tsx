@@ -10,7 +10,7 @@ import {
 import { type Lang, href, t } from '../_lib/i18n';
 
 const { event, actions, organizations, organizationsTitle, subpages } = content;
-const infoPages = ['directions', 'accommodation'] as const;
+const infoPages = ['programme', 'directions', 'accommodation'] as const;
 
 export function HomePage({ lang }: { lang: Lang }) {
   return (
