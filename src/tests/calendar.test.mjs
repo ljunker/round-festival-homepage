@@ -4,7 +4,10 @@ import test from 'node:test';
 
 const sourceUrl = new URL('../content.de.json', import.meta.url);
 const content = JSON.parse(await readFile(sourceUrl, 'utf8')).public;
-const calendarUrl = new URL(`../public/${content.actions.calendar.downloadName}`, import.meta.url);
+const calendarUrl = new URL(
+  `../public/${content.actions.calendar.downloadName}`,
+  import.meta.url,
+);
 const calendar = await readFile(calendarUrl, 'utf8');
 
 test('calendar export contains the three inclusive festival days', () => {
@@ -16,6 +19,9 @@ test('calendar export contains the three inclusive festival days', () => {
 test('calendar export uses stable public event data', () => {
   assert.match(calendar, new RegExp(`UID:${content.event.id}\\r\\n`));
   assert.match(calendar, /SUMMARY:ECTA Round Dance Festival 2027\r\n/);
-  assert.match(calendar, /LOCATION:Sporthalle Wegenkamp\\, Wegenkamp 7 · 22527 Hamburg-Stellingen/);
+  assert.match(
+    calendar,
+    /LOCATION:Sporthalle Wegenkamp\\, Wegenkamp 7\\, 22527 Hamburg-Stellingen/,
+  );
   assert.doesNotMatch(calendar, /Wegenkamp 5/);
 });

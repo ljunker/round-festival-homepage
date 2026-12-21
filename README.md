@@ -1,8 +1,13 @@
 # ECTA Round Dance Festival 2027 – Homepage
 
 Statische Website für das ECTA Round Dance Festival 2027 in Hamburg, erreichbar unter
-<https://rdf2027.ecta.de>. Das Design folgt dem Einladungs-Flyer
-(Repo `rdf-flyer`, `Round-Dance-Festival-2027_Flyer-Entwurf.pdf`, Seite 1).
+<https://rdf2027.ecta.de>. Farben, Flächen, Tanzpaare und Skyline kommen aus dem Einladungs-Flyer
+(Repo `rdf-flyer`, `Round-Dance-Festival-2027_Flyer-Entwurf.pdf`, Seite 1). Die Website nutzt eigene
+Schriften (Archivo für Überschriften, Source Sans 3 für Text) und einen weißen Grund; der Flyer bleibt
+bei DejaVu Sans. Bewusst schlicht: keine Karten, Chips oder Deko-Icons (siehe `notes` in
+`src/design-tokens.json`).
+
+Deutsch liegt unter `/`, Englisch unter `/en` (Umschalter oben rechts).
 
 ## Aufbau
 
@@ -10,12 +15,13 @@ Statische Website für das ECTA Round Dance Festival 2027 in Hamburg, erreichbar
 |---|---|
 | `src/content.de.json` | alle Texte und Termindaten (Quelle). Daraus werden `src/generated/content.public.json` und die Kalenderdatei `.ics` erzeugt |
 | `src/design-tokens.json` | Farben, Schrift, Abstände |
-| `src/app/` | Startseite (`page.tsx`), Layout und CSS |
-| `src/app/accommodation/`, `src/app/directions/` | Unterseiten `/accommodation` (Unterkunft) und `/directions` (Anreise), wie auf der Infoseite des Flyers verlinkt, außerdem von der Startseite (Info-Box). Inhalte zweisprachig (DE/EN) in `content.de.json` unter `subpages`; Recherchequellen und Stand unter `editorial.researchSources`. Angaben (Fahrpläne, Hotels) vor dem Festival erneut prüfen |
+| `src/app/(de)/`, `src/app/(en)/en/` | Routen: je Sprache ein eigenes Root-Layout (für `<html lang>`), die Seiten selbst rufen nur die Ansichten auf. Startseite `/` bzw. `/en`, Anreise `/directions` bzw. `/en/directions`, Unterkunft `/accommodation` bzw. `/en/accommodation` |
+| `src/app/_views/` | die drei Seiten (`home.tsx`, `directions.tsx`, `accommodation.tsx`), jeweils mit `lang`. Texte zweisprachig (`{ de, en }`) in `content.de.json`; Recherchequellen und Stand unter `editorial.researchSources`. Angaben (Fahrpläne, Hotels) vor dem Festival erneut prüfen |
 | `.claude/skills/hvv-fahrten/` | Skill zum Neuberechnen der ÖPNV-Verbindungen über die hvv-Fahrplanauskunft (Skript `scripts/hvv-verbindungen.cjs`, braucht Playwright) und zum Einpflegen in `content.de.json` |
-| `src/app/_components/` | gemeinsame Bausteine (Flächen, Kopfbereich, Unterseiten-Vorlage, ÖPNV-Zeitleiste in `transit.tsx`) |
-| `src/app/_components/ui/` | [shadcn/ui](https://ui.shadcn.com)-Komponenten (Card, Badge, Tabs, Table, Button, Separator), eingebunden über Tailwind CSS v4 ohne Preflight; das bisherige CSS liegt in der Ebene `site` (siehe Anfang von `globals.css`). Neue Komponenten: `npx shadcn@latest add <name>` im Ordner `src`, danach den Import von `cn` auf `../../_lib/utils` prüfen |
-| `src/public/` | Grafiken, Schriften, `og.png` (Vorschaubild für Links), Favicon |
+| `src/app/_components/` | gemeinsame Bausteine (HTML-Gerüst, Flächen, Kopf- und Fußzeile mit Sprachwechsel, Unterseiten-Rahmen, Tabs in `tabs.tsx`, Liniennummern und kleine Fahrpläne als Zeitleiste in `transit.tsx`) |
+| `src/app/_lib/` | Sprachhilfen (`i18n.ts`: Pfade je Sprache, `t()`) und Metadaten je Seite (`metadata.ts`) |
+| `src/app/globals.css` | das gesamte CSS (ohne Framework) |
+| `src/public/` | Grafiken, Schriften (woff2 mit OFL-Lizenztexten), `og.png` (Vorschaubild für Links), Favicon |
 | `deploy/nginx/` | nginx-Konfiguration des Servers |
 
 ## Lokal entwickeln

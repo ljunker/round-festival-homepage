@@ -1,46 +1,38 @@
 {
   "schemaVersion": "1.0",
   "sourceFlyerSpec": "Einladung 2026-12-06",
-  "homepageSpec": "1.0",
+  "homepageSpec": "2.0",
   "dimensionUnit": "CSS px",
   "colors": {
-    "background": "#FAF7F0",
+    "background": "#FFFFFF",
     "primaryBlue": "#1D488B",
     "coral": "#F4AD98",
     "turquoise": "#8EDBD0",
     "teal": "#167B7B",
     "onTeal": "#FFFFFF",
     "white": "#FFFFFF",
-    "secondaryText": "#65758A",
+    "secondaryText": "#4F5F73",
     "borderSubtle": "#C7CDD0",
-    "ectaBorder": "#617699",
-    "ectaSecondary": "#B8C9E6",
-    "wave": "#1DA3A3"
+    "wave": "#1DA3A3",
+    "primaryBlueDark": "#0F2F61"
   },
   "typography": {
-    "family": "DejaVu Sans",
+    "headingFamily": "Archivo",
+    "headingWidth": "78–85 %",
+    "headingWeights": [
+      700,
+      800
+    ],
+    "bodyFamily": "Source Sans 3",
+    "bodyWeights": [
+      400,
+      700
+    ],
     "fallback": "system-ui, sans-serif",
-    "weights": {
-      "regular": 400,
-      "bold": 700
-    },
-    "bodyMin": 16,
-    "bodyLineHeight": 1.5,
-    "titleRanges": {
-      "mobile": [
-        26,
-        36
-      ],
-      "tablet": [
-        44,
-        60
-      ],
-      "desktop": [
-        60,
-        76
-      ]
-    },
-    "titleLineHeight": 1.08,
+    "files": "public/fonts (woff2, variabel, OFL)",
+    "bodyMin": 18,
+    "bodyLineHeight": 1.55,
+    "titleLineHeight": 0.95,
     "cityTrackingEm": [
       0.2,
       0.24
@@ -58,9 +50,7 @@
     96
   ],
   "radii": {
-    "infoCard": 20,
-    "organizationCard": 24,
-    "button": 10
+    "default": 4
   },
   "layout": {
     "containerMax": 1200,
@@ -86,8 +76,9 @@
   },
   "notes": [
     "Ranges are starting values; text fit and zoom take precedence.",
-    "Colors follow the invitation flyer (single navy #1D488B, info box #167B7B with white text).",
-    "HAMBURG uses teal #167B7B instead of the flyer's lighter teal for readable contrast on cream.",
+    "Colors follow the invitation flyer (navy #1D488B, coral and mint shapes, info box #167B7B with white text). The web uses a white ground instead of the flyer's cream.",
+    "The web uses Archivo (headings) and Source Sans 3 (text); the printed flyer keeps DejaVu Sans.",
+    "One corner radius for everything; no cards, chips or decorative icons. Letter-spaced capitals only for HAMBURG.",
     "wave is decorative only (skyline waves) and never used for text."
   ]
 }

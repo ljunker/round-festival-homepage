@@ -43,10 +43,9 @@ Nur die Quelle bearbeiten; `src/generated/content.public.json` wird erzeugt. All
 
 | Feld | Inhalt |
 |---|---|
-| `glance[]` | Kacheln oben: Gehzeit ab Haltestelle, Minuten ab Hauptbahnhof und Flughafen (gerundet auf 5) |
-| `intro` | Ein Satz mit der empfohlenen Verbindung |
-| `routes[]` | Tabs in fester Reihenfolge: `hbf`, `dammtor-altona`, `airport`, `car`. Der erste Tab ist beim Laden aktiv. |
-| `routes[].options[]` | `title` (z. B. „Am schnellsten · stündlich (:05)“), `total` (≈ Minuten, auf 5 gerundet, `null` beim Auto), `steps[]` |
+| `intro` | Empfohlene Verbindung plus Gehzeit ab Haltestelle und Minuten ab Hauptbahnhof und Flughafen (gerundet auf 5), als ganze Sätze |
+| `routes[]` | Tabs in fester Reihenfolge: `hbf`, `dammtor-altona`, `airport`, `car`, Beschriftung in `tab`. Der erste Tab ist beim Laden aktiv. |
+| `routes[].options[]` | `title` (z. B. „Am schnellsten, stündlich (:05)“; die Seite hängt „etwa N Min.“ an), `total` (≈ Minuten, auf 5 gerundet, `null` beim Auto), `steps[]` |
 | `steps[]` | `{ mode, line?, from?, to, direction?, minutes, alt? }`. `mode`: `sbahn`, `ubahn`, `bus`, `metrobus`, `walk` (beim Auto: `car` plus `turn`). `line` ohne „M“ (MetroBus 5 → `"5"`). `direction` = Endhaltestelle laut hvv. `alt` für eine Alternative („oder Bus 181 bis „Jütländer Allee“ …“). |
 | `timetable.rows[]` | Takt je Linie für Fr/Sa/So: `{ mode, line, route, every: ["10", "10", "20"] }` (drei Einträge, passend zu `timetable.days`) |
 | `night.items[]` | Letzte Fahrten nach dem Tanzabend und Nachtverkehr Fr/Sa |
@@ -68,7 +67,7 @@ Der Text bleibt knapp: keine Prosa-Absätze, Englisch immer als eigene Übersetz
 cd src && npm run generate:data && npm test && npm run lint && npm run build
 ```
 
-Danach `dist/client` statisch ausliefern (z. B. `python3 -m http.server 4321 -d dist/client`) und `/directions.html` sowie `/accommodation.html` mit Playwright am Desktop und am Handy (iPhone 13) ansehen: Linienfarben, keine überlaufenden Zeilen, alle Tabs.
+Danach `dist/client` statisch ausliefern (z. B. `python3 -m http.server 4321 -d dist/client`) und `/directions.html` sowie `/accommodation.html` mit Playwright am Desktop und am Handy (iPhone 13) ansehen: Linienfarben, keine überlaufenden Zeilen, alle Tabs, auch unter `/en/directions.html`.
 
 `src/tsconfig.tsbuildinfo` nach dem Build löschen, falls er entsteht.
 

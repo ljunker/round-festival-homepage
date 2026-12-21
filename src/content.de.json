@@ -4,8 +4,14 @@
     "locale": "de-DE",
     "phase": "save_the_date",
     "site": {
-      "title": "ECTA Round Dance Festival 2027 · Hamburg",
-      "description": "ECTA Round Dance Festival vom 21. bis 23. Mai 2027 in der Sporthalle Wegenkamp in Hamburg-Stellingen. Weitere Informationen folgen.",
+      "title": {
+        "de": "ECTA Round Dance Festival 2027 · Hamburg",
+        "en": "ECTA Round Dance Festival 2027 · Hamburg"
+      },
+      "description": {
+        "de": "ECTA Round Dance Festival vom 21. bis 23. Mai 2027 in der Sporthalle Wegenkamp in Hamburg-Stellingen. Weitere Informationen folgen.",
+        "en": "ECTA Round Dance Festival from 21 to 23 May 2027 at Sporthalle Wegenkamp in Hamburg-Stellingen. More information to follow."
+      },
       "canonicalUrl": "https://round-festival.kryptikk.de",
       "imprintHref": null,
       "privacyHref": null
@@ -13,16 +19,24 @@
     "event": {
       "id": "b1ce9e52-6c31-4d42-a403-c6b57a969017",
       "name": "ECTA Round Dance Festival",
-      "eyebrow": "EINLADUNG",
-      "eyebrowTranslation": "INVITATION",
+      "eyebrow": {
+        "de": "Einladung",
+        "en": "Invitation"
+      },
       "titleLines": [
         "ECTA",
         "ROUND DANCE",
         "FESTIVAL"
       ],
       "cityLabel": "HAMBURG",
-      "dateLabel": "21.–23.05.2027",
-      "dateLabelAccessible": "21. bis 23. Mai 2027",
+      "dateLabel": {
+        "de": "21.–23. Mai 2027",
+        "en": "21–23 May 2027"
+      },
+      "dateLabelAccessible": {
+        "de": "21. bis 23. Mai 2027",
+        "en": "21 to 23 May 2027"
+      },
       "startDate": "2027-05-21",
       "endDateInclusive": "2027-05-23",
       "timeZone": "Europe/Berlin",
@@ -36,65 +50,77 @@
         "postalCode": "22527",
         "city": "Hamburg",
         "district": "Stellingen",
-        "displayAddress": "Wegenkamp 7 · 22527 Hamburg-Stellingen",
+        "displayAddress": "Wegenkamp 7, 22527 Hamburg-Stellingen",
         "mapHref": "https://www.openstreetmap.org/way/26778202"
       },
-      "statusText": "Weitere Informationen folgen"
+      "statusText": {
+        "de": "Weitere Informationen folgen.",
+        "en": "More information to follow."
+      }
     },
     "actions": {
       "calendar": {
-        "label": "Termin vormerken",
+        "label": {
+          "de": "Termin in den Kalender",
+          "en": "Add to calendar"
+        },
         "downloadName": "ecta-round-dance-festival-2027.ics"
       },
       "flyer": {
-        "label": "Flyer herunterladen",
+        "label": {
+          "de": "Flyer herunterladen",
+          "en": "Download flyer"
+        },
         "href": null,
         "published": false
       }
     },
-    "organizationsTitle": "Mit dabei",
+    "organizationsTitle": {
+      "de": "Veranstaltet von",
+      "en": "Organised by"
+    },
     "organizations": [
-      {
-        "id": "ecta",
-        "name": "European Callers and Teachers Association",
-        "lines": [
-          "European Callers and",
-          "Teachers Association",
-          "ROUND DANCE COUNCIL"
-        ],
-        "logo": "assets/ecta-logo.svg",
-        "surfaceToken": "primaryBlue",
-        "href": null
-      },
       {
         "id": "butterflies",
         "name": "Butterflies Round Dance Club Hamburg e. V.",
-        "lines": [
-          "Butterflies",
-          "Round Dance Club",
-          "HAMBURG E. V."
-        ],
         "logo": "assets/butterflies-logo.png",
-        "surfaceToken": "background",
-        "href": null
+        "href": null,
+        "shortName": "Butterflies",
+        "description": {
+          "de": "Round Dance Club Hamburg e. V.",
+          "en": "Round Dance Club Hamburg e. V."
+        }
+      },
+      {
+        "id": "ecta",
+        "name": "European Callers and Teachers Association",
+        "logo": "assets/ecta-logo.svg",
+        "href": null,
+        "shortName": "ECTA",
+        "description": {
+          "de": "European Callers and Teachers Association, Round Dance Council",
+          "en": "European Callers and Teachers Association, Round Dance Council"
+        }
       }
     ],
     "subpages": {
-      "festivalLine": "21.–23.05.2027 · HAMBURG",
-      "pendingText": "Informationen folgen",
-      "pendingTextTranslation": "More information to follow",
-      "backLinkLabel": "Zur Startseite",
       "accommodation": {
         "path": "/accommodation",
-        "metaTitle": "Unterkunft · ECTA Round Dance Festival 2027",
-        "metaDescription": "Hotels und Unterkünfte in der Nähe der Sporthalle Wegenkamp in Hamburg-Stellingen für das ECTA Round Dance Festival vom 21. bis 23. Mai 2027.",
-        "eyebrow": "UNTERKUNFT",
-        "eyebrowTranslation": "ACCOMMODATION",
-        "title": "Hotelliste",
-        "titleTranslation": "Hotel list",
+        "metaTitle": {
+          "de": "Unterkunft · ECTA Round Dance Festival 2027",
+          "en": "Where to stay · ECTA Round Dance Festival 2027"
+        },
+        "metaDescription": {
+          "de": "Hotels und Unterkünfte in der Nähe der Sporthalle Wegenkamp in Hamburg-Stellingen für das ECTA Round Dance Festival vom 21. bis 23. Mai 2027.",
+          "en": "Hotels near Sporthalle Wegenkamp in Hamburg-Stellingen for the ECTA Round Dance Festival, 21 to 23 May 2027."
+        },
+        "title": {
+          "de": "Unterkunft",
+          "en": "Where to stay"
+        },
         "intro": {
-          "de": "Unterkünfte nahe der Halle, sortiert nach Entfernung. Bitte direkt beim Haus buchen – am besten früh.",
-          "en": "Places to stay near the hall, sorted by distance. Please book directly with the hotel – ideally early."
+          "de": "Hotels in der Nähe der Halle, nach Entfernung sortiert. Bitte direkt beim Haus buchen, am besten früh.",
+          "en": "Hotels near the hall, nearest first. Please book directly with the hotel, ideally early."
         },
         "groups": [
           {
@@ -152,8 +178,8 @@
                   ]
                 },
                 "note": {
-                  "de": "Hostel · einfache Zimmer",
-                  "en": "Hostel · simple rooms"
+                  "de": "Hostel, einfache Zimmer",
+                  "en": "Hostel, simple rooms"
                 }
               },
               {
@@ -317,20 +343,20 @@
           }
         ],
         "note": {
-          "de": "Unverbindliche Auswahl ohne Gewähr · Stand Dezember 2026 · ÖPNV-Zeiten laut hvv-Auskunft",
-          "en": "Non-binding selection without guarantee · as of December 2026 · public transport times from the hvv journey planner"
+          "de": "Unverbindliche Auswahl ohne Gewähr, Stand Dezember 2026. Fahrzeiten laut hvv-Auskunft",
+          "en": "Non-binding selection without guarantee, as of December 2026. Travel times from the hvv journey planner"
         },
         "directionsLinkLabel": {
-          "de": "Zur Anreise",
-          "en": "Directions"
+          "de": "Zu allen Verbindungen",
+          "en": "All connections"
         },
         "navLabel": {
           "de": "Unterkunft",
           "en": "Accommodation"
         },
         "cityTip": {
-          "de": "Lieber in der Innenstadt? Vom Hauptbahnhof (U2 + Bus 281), Dammtor (MetroBus 5 + Bus 281) und Altona (Bus 183 + Bus 281) ist man in 35 bis 45 Min. an der Halle.",
-          "en": "Prefer the city centre? From Hauptbahnhof (U2 + bus 281), Dammtor (MetroBus 5 + bus 281) and Altona (bus 183 + bus 281) it takes 35 to 45 min to the hall."
+          "de": "Vom Hauptbahnhof (U2 und Bus 281), vom Dammtor (MetroBus 5 und Bus 281) und von Altona (Bus 183 und Bus 281) seid ihr in 35 bis 45 Minuten an der Halle.",
+          "en": "From Hauptbahnhof (U2 and bus 281), Dammtor (MetroBus 5 and bus 281) and Altona (bus 183 and bus 281) it takes 35 to 45 minutes to the hall."
         },
         "ui": {
           "km": {
@@ -338,35 +364,45 @@
             "en": "km"
           },
           "walk": {
-            "de": "zu Fuß",
-            "en": "on foot"
+            "de": "Min. zu Fuß",
+            "en": "min on foot"
           },
           "drive": {
-            "de": "mit dem Auto",
-            "en": "by car"
+            "de": "Min. mit dem Auto",
+            "en": "min by car"
           },
           "transit": {
-            "de": "ÖPNV ab",
-            "en": "Public transport from"
+            "de": "ab",
+            "en": "from"
           },
-          "minutes": {
-            "de": "Min.",
-            "en": "min"
+          "toHall": {
+            "de": "Min. bis zur Halle",
+            "en": "min to the hall"
           }
+        },
+        "homeLinkLabel": {
+          "de": "Wo ihr übernachten könnt",
+          "en": "Where to stay"
+        },
+        "cityTipHeading": {
+          "de": "Lieber in der Innenstadt?",
+          "en": "Rather stay in the city centre?"
         }
       },
       "directions": {
         "path": "/directions",
-        "metaTitle": "Anreise · ECTA Round Dance Festival 2027",
-        "metaDescription": "Anreise zur Sporthalle Wegenkamp in Hamburg-Stellingen: mit Bus und Bahn, vom Flughafen, von den Fernbahnhöfen und mit dem Auto.",
-        "eyebrow": "ANREISE",
-        "eyebrowTranslation": "GETTING THERE",
-        "title": "Wegbeschreibung",
-        "titleTranslation": "Directions",
-        "venueHeading": "VERANSTALTUNGSORT",
-        "venueHeadingTranslation": "VENUE",
-        "mapLinksHeading": "KARTE",
-        "mapLinksHeadingTranslation": "MAP",
+        "metaTitle": {
+          "de": "Anreise · ECTA Round Dance Festival 2027",
+          "en": "Getting there · ECTA Round Dance Festival 2027"
+        },
+        "metaDescription": {
+          "de": "Anreise zur Sporthalle Wegenkamp in Hamburg-Stellingen: mit Bus und Bahn, vom Flughafen, von den Fernbahnhöfen und mit dem Auto.",
+          "en": "Getting to Sporthalle Wegenkamp in Hamburg-Stellingen by bus and train, from the airport, from the main stations and by car."
+        },
+        "title": {
+          "de": "Anreise",
+          "en": "Getting there"
+        },
         "mapLinks": [
           {
             "label": {
@@ -395,47 +431,8 @@
           "en": "Getting there"
         },
         "intro": {
-          "de": "Am besten mit Bus 281 bis „Wegenkamp“, dann 8 Min. zu Fuß.",
-          "en": "Best by bus 281 to “Wegenkamp”, then an 8-minute walk."
-        },
-        "glance": [
-          {
-            "value": "8",
-            "unit": {
-              "de": "Min.",
-              "en": "min"
-            },
-            "label": {
-              "de": "zu Fuß ab „Wegenkamp“",
-              "en": "walk from “Wegenkamp”"
-            }
-          },
-          {
-            "value": "35",
-            "unit": {
-              "de": "Min.",
-              "en": "min"
-            },
-            "label": {
-              "de": "ab Hauptbahnhof",
-              "en": "from Hauptbahnhof"
-            }
-          },
-          {
-            "value": "45",
-            "unit": {
-              "de": "Min.",
-              "en": "min"
-            },
-            "label": {
-              "de": "ab Flughafen",
-              "en": "from the airport"
-            }
-          }
-        ],
-        "routesHeading": {
-          "de": "Verbindungen",
-          "en": "Connections"
+          "de": "Am besten mit dem Bus 281 bis „Wegenkamp“, dann sind es noch 8 Minuten zu Fuß. Vom Hauptbahnhof seid ihr in etwa 35 Minuten da, vom Flughafen in etwa 45.",
+          "en": "Take bus 281 to “Wegenkamp”, then it is an 8-minute walk. About 35 minutes from Hauptbahnhof, about 45 from the airport."
         },
         "routes": [
           {
@@ -444,7 +441,6 @@
               "de": "Hauptbahnhof / ZOB",
               "en": "Hauptbahnhof / ZOB"
             },
-            "icon": "train",
             "options": [
               {
                 "title": {
@@ -482,8 +478,8 @@
               },
               {
                 "title": {
-                  "de": "Rückweg · auch nachts",
-                  "en": "Return · also at night"
+                  "de": "Rückweg, auch nachts",
+                  "en": "Return, also at night"
                 },
                 "total": "35",
                 "steps": [
@@ -531,7 +527,6 @@
               "de": "Dammtor / Altona",
               "en": "Dammtor / Altona"
             },
-            "icon": "train",
             "options": [
               {
                 "title": {
@@ -605,7 +600,6 @@
               "de": "Flughafen",
               "en": "Airport"
             },
-            "icon": "plane",
             "options": [
               {
                 "title": {
@@ -647,8 +641,8 @@
               },
               {
                 "title": {
-                  "de": "Am schnellsten · stündlich (:05)",
-                  "en": "Fastest · hourly (:05)"
+                  "de": "Am schnellsten, stündlich (:05)",
+                  "en": "Fastest, hourly (:05)"
                 },
                 "total": "45",
                 "steps": [
@@ -685,8 +679,8 @@
               },
               {
                 "title": {
-                  "de": "Wenig Umsteigen · bis ca. 20:40",
-                  "en": "Fewer changes · until approx. 8:40 pm"
+                  "de": "Wenig Umsteigen, bis ca. 20:40",
+                  "en": "Fewer changes, until approx. 8:40 pm"
                 },
                 "total": "60",
                 "steps": [
@@ -752,12 +746,11 @@
               "de": "Auto",
               "en": "Car"
             },
-            "icon": "car",
             "options": [
               {
                 "title": {
-                  "de": "Aus Norden · Kiel, Flensburg",
-                  "en": "From the north · Kiel, Flensburg"
+                  "de": "Aus Norden (Kiel, Flensburg)",
+                  "en": "From the north (Kiel, Flensburg)"
                 },
                 "total": null,
                 "steps": [
@@ -774,7 +767,7 @@
                   {
                     "mode": "car",
                     "turn": "keep-left",
-                    "to": "Richtung Eidelstedt",
+                    "to": "Eidelstedt",
                     "minutes": null,
                     "alt": {
                       "de": "Schilder Quickborn, Pinneberg, Eidelstedt",
@@ -827,8 +820,8 @@
               },
               {
                 "title": {
-                  "de": "Aus Süden · Hannover, Bremen, Elbtunnel",
-                  "en": "From the south · Hanover, Bremen, Elbe Tunnel"
+                  "de": "Aus Süden (Hannover, Bremen, Elbtunnel)",
+                  "en": "From the south (Hanover, Bremen, Elbe Tunnel)"
                 },
                 "total": null,
                 "steps": [
@@ -845,7 +838,7 @@
                   {
                     "mode": "car",
                     "turn": "keep-left",
-                    "to": "Richtung Eidelstedt",
+                    "to": "Eidelstedt",
                     "minutes": null,
                     "alt": {
                       "de": "Schilder Quickborn, Pinneberg, Eidelstedt",
@@ -927,8 +920,8 @@
         ],
         "timetable": {
           "heading": {
-            "de": "Takt am Festival-Wochenende",
-            "en": "Frequency on the festival weekend"
+            "de": "Wie oft fahren die Busse?",
+            "en": "How often do the buses run?"
           },
           "caption": {
             "de": "Minuten zwischen zwei Fahrten, tagsüber",
@@ -1026,25 +1019,17 @@
           ]
         },
         "tickets": {
-          "de": "hvv-Tickets am Automaten oder in der App „hvv switch“ · Deutschlandticket gilt",
-          "en": "hvv tickets from machines or the “hvv switch” app · Deutschlandticket valid"
+          "de": "Tickets gibt es am Automaten oder in der App „hvv switch“, das Deutschlandticket gilt",
+          "en": "Tickets are available from ticket machines or the “hvv switch” app; the Deutschlandticket is valid"
         },
         "note": {
-          "de": "Ohne Gewähr · Verbindungen laut hvv-Auskunft, Stand Dezember 2026 · vor der Fahrt prüfen",
-          "en": "No guarantee · connections per hvv journey planner as of December 2026 · check before travelling"
+          "de": "Alle Angaben ohne Gewähr, laut hvv-Auskunft mit Stand Dezember 2026. Bitte vor der Fahrt prüfen",
+          "en": "All details without guarantee, based on the hvv journey planner as of December 2026. Please check before travelling"
         },
         "ui": {
           "towards": {
             "de": "Richtung",
             "en": "towards"
-          },
-          "walk": {
-            "de": "Fußweg",
-            "en": "Walk"
-          },
-          "drive": {
-            "de": "Fahrt",
-            "en": "Drive"
           },
           "minutes": {
             "de": "Min.",
@@ -1058,22 +1043,14 @@
             "de": "Strecke",
             "en": "Route"
           },
-          "night": {
-            "de": "Nachts",
-            "en": "At night"
-          },
-          "or": {
-            "de": "oder",
-            "en": "or"
-          },
           "turns": {
             "exit": {
               "de": "Ausfahrt",
               "en": "Exit"
             },
             "keep-left": {
-              "de": "Links halten",
-              "en": "Keep left"
+              "de": "Links halten Richtung",
+              "en": "Keep left towards"
             },
             "straight": {
               "de": "Geradeaus",
@@ -1091,10 +1068,47 @@
               "de": "Ziel",
               "en": "Destination"
             }
+          },
+          "about": {
+            "de": "etwa",
+            "en": "about"
+          },
+          "walk": {
+            "de": "Zu Fuß",
+            "en": "Walk"
           }
+        },
+        "homeLinkLabel": {
+          "de": "So kommt ihr hin",
+          "en": "How to get there"
+        },
+        "mapLabel": {
+          "de": "Karte",
+          "en": "Map"
+        },
+        "routesHeading": {
+          "de": "Verbindungen",
+          "en": "Connections"
         }
       },
-      "navLabel": "Infos zum Festival"
+      "navLabel": {
+        "de": "Seiten",
+        "en": "Pages"
+      },
+      "languageSwitch": {
+        "de": {
+          "label": "English",
+          "lang": "en"
+        },
+        "en": {
+          "label": "Deutsch",
+          "lang": "de"
+        }
+      },
+      "skipLink": {
+        "de": "Zum Hauptinhalt",
+        "en": "Skip to main content"
+      }
     },
     "program": [],
     "registration": null,

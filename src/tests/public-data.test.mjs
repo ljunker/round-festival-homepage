@@ -28,6 +28,38 @@ function isBilingual(value) {
   );
 }
 
+test('home page and shared texts exist in German and English', () => {
+  const { event, actions, organizations, organizationsTitle, site, subpages } =
+    source.public;
+  for (const text of [
+    site.title,
+    site.description,
+    event.eyebrow,
+    event.dateLabel,
+    event.dateLabelAccessible,
+    event.statusText,
+    actions.calendar.label,
+    organizationsTitle,
+    subpages.navLabel,
+    subpages.skipLink,
+  ]) {
+    assert.ok(isBilingual(text));
+  }
+  for (const organization of organizations) {
+    assert.ok(isBilingual(organization.description), organization.id);
+  }
+  for (const page of [subpages.directions, subpages.accommodation]) {
+    for (const text of [
+      page.title,
+      page.metaTitle,
+      page.metaDescription,
+      page.homeLinkLabel,
+    ]) {
+      assert.ok(isBilingual(text), page.path);
+    }
+  }
+});
+
 test('directions page content is complete and bilingual', () => {
   const page = source.public.subpages.directions;
   for (const text of [
@@ -35,6 +67,8 @@ test('directions page content is complete and bilingual', () => {
     page.note,
     page.navLabel,
     page.tickets,
+    page.title,
+    page.mapLabel,
     page.routesHeading,
   ]) {
     assert.ok(isBilingual(text));
@@ -72,6 +106,9 @@ test('accommodation list has complete hotel entries without prices', () => {
   assert.ok(isBilingual(page.intro));
   assert.ok(isBilingual(page.note));
   assert.ok(isBilingual(page.navLabel));
+  assert.ok(isBilingual(page.cityTip));
+  assert.ok(isBilingual(page.cityTipHeading));
+  assert.ok(isBilingual(page.directionsLinkLabel));
   const hotels = page.groups.flatMap((group) => {
     assert.ok(isBilingual(group.heading), group.id);
     return group.hotels;
