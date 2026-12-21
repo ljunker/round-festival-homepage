@@ -15,6 +15,11 @@ const theme = {
   '--festival-secondary': tokens.colors.secondaryText,
   '--festival-border': tokens.colors.borderSubtle,
   '--festival-wave': tokens.colors.wave,
+  '--festival-break': tokens.colors.breakBackground,
+  '--level-beginner': tokens.levels.beginner,
+  '--level-intermediate': tokens.levels.intermediate,
+  '--level-expert': tokens.levels.expert,
+  '--level-ungraded': tokens.levels.ungraded,
 } as CSSProperties;
 
 /* Gemeinsames HTML-Gerüst der deutschen und englischen Seiten (je eigenes Root-Layout wegen lang). */

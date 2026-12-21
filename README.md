@@ -7,6 +7,12 @@ Schriften (Archivo für Überschriften, Source Sans 3 für Text) und einen weiß
 bei DejaVu Sans. Bewusst schlicht: keine Karten, Chips oder Deko-Icons (siehe `notes` in
 `src/design-tokens.json`).
 
+Das Programm (`subpages.programme` in `src/content.de.json`) folgt den Programmseiten des Flyers
+`Round-Dance-Festival-2027_Flyer_Programm.pdf`: je Tag zwei Hallen nebeneinander, die Zeilen richten sich nach
+den Anfangs- und Endzeiten, ein Farbbalken zeigt das Niveau (Farben `levels` in `src/design-tokens.json`). Auf
+schmalen Bildschirmen bleiben die Hallen nebeneinander und das Programm lässt sich seitlich scrollen. Bei Änderungen am Programm das PDF in `src/public/`
+mit austauschen.
+
 Deutsch liegt unter `/`, Englisch unter `/en` (Umschalter oben rechts).
 
 ## Aufbau
@@ -15,13 +21,13 @@ Deutsch liegt unter `/`, Englisch unter `/en` (Umschalter oben rechts).
 |---|---|
 | `src/content.de.json` | alle Texte und Termindaten (Quelle). Daraus werden `src/generated/content.public.json` und die Kalenderdatei `.ics` erzeugt |
 | `src/design-tokens.json` | Farben, Schrift, Abstände |
-| `src/app/(de)/`, `src/app/(en)/en/` | Routen: je Sprache ein eigenes Root-Layout (für `<html lang>`), die Seiten selbst rufen nur die Ansichten auf. Startseite `/` bzw. `/en`, Anreise `/directions` bzw. `/en/directions`, Unterkunft `/accommodation` bzw. `/en/accommodation` |
-| `src/app/_views/` | die drei Seiten (`home.tsx`, `directions.tsx`, `accommodation.tsx`), jeweils mit `lang`. Texte zweisprachig (`{ de, en }`) in `content.de.json`; Recherchequellen und Stand unter `editorial.researchSources`. Angaben (Fahrpläne, Hotels) vor dem Festival erneut prüfen |
+| `src/app/(de)/`, `src/app/(en)/en/` | Routen: je Sprache ein eigenes Root-Layout (für `<html lang>`), die Seiten selbst rufen nur die Ansichten auf. Startseite `/` bzw. `/en`, Programm `/programme` bzw. `/en/programme`, Anreise `/directions` bzw. `/en/directions`, Unterkunft `/accommodation` bzw. `/en/accommodation` |
+| `src/app/_views/` | die vier Seiten (`home.tsx`, `programme.tsx`, `directions.tsx`, `accommodation.tsx`), jeweils mit `lang`. Texte zweisprachig (`{ de, en }`) in `content.de.json`; Recherchequellen und Stand unter `editorial.researchSources`. Angaben (Fahrpläne, Hotels) vor dem Festival erneut prüfen |
 | `.claude/skills/hvv-fahrten/` | Skill zum Neuberechnen der ÖPNV-Verbindungen über die hvv-Fahrplanauskunft (Skript `scripts/hvv-verbindungen.cjs`, braucht Playwright) und zum Einpflegen in `content.de.json` |
 | `src/app/_components/` | gemeinsame Bausteine (HTML-Gerüst, Flächen, Kopf- und Fußzeile mit Sprachwechsel, Unterseiten-Rahmen, Tabs in `tabs.tsx`, Liniennummern und kleine Fahrpläne als Zeitleiste in `transit.tsx`) |
 | `src/app/_lib/` | Sprachhilfen (`i18n.ts`: Pfade je Sprache, `t()`) und Metadaten je Seite (`metadata.ts`) |
 | `src/app/globals.css` | das gesamte CSS (ohne Framework) |
-| `src/public/` | Grafiken, Schriften (woff2 mit OFL-Lizenztexten), `og.png` (Vorschaubild für Links), Favicon |
+| `src/public/` | Grafiken, Schriften (woff2 mit OFL-Lizenztexten), `og.png` (Vorschaubild für Links), Favicon, Programm-Flyer als PDF (`ecta-round-dance-festival-2027-programm.pdf`, verlinkt über `actions.flyer`) |
 | `deploy/nginx/` | nginx-Konfiguration des Servers |
 
 ## Lokal entwickeln

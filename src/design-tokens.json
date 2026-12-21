@@ -14,7 +14,8 @@
     "secondaryText": "#4F5F73",
     "borderSubtle": "#C7CDD0",
     "wave": "#1DA3A3",
-    "primaryBlueDark": "#0F2F61"
+    "primaryBlueDark": "#0F2F61",
+    "breakBackground": "#EBF1F9"
   },
   "typography": {
     "headingFamily": "Archivo",
@@ -79,6 +80,13 @@
     "Colors follow the invitation flyer (navy #1D488B, coral and mint shapes, info box #167B7B with white text). The web uses a white ground instead of the flyer's cream.",
     "The web uses Archivo (headings) and Source Sans 3 (text); the printed flyer keeps DejaVu Sans.",
     "One corner radius for everything; no cards, chips or decorative icons. Letter-spaced capitals only for HAMBURG.",
-    "wave is decorative only (skyline waves) and never used for text."
-  ]
+    "wave is decorative only (skyline waves) and never used for text.",
+    "Programme: a thin colour bar per session shows the level (levels, as in the programme flyer); shared breaks use breakBackground. Level colours are used nowhere else."
+  ],
+  "levels": {
+    "beginner": "#4A90D2",
+    "intermediate": "#D33A44",
+    "expert": "#1A1A1A",
+    "ungraded": "#C7CDD0"
+  }
 }
