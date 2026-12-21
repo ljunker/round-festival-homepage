@@ -432,36 +432,28 @@
               "de": "Sonntag",
               "en": "Sunday"
             },
-            "hours": "09:30–14:30",
+            "hours": "10:00–15:00",
             "sessions": [
               {
                 "hall": "hall1",
-                "start": "09:30",
-                "end": "10:00",
+                "start": "10:00",
+                "end": "10:30",
                 "title": "Workshop Bolero",
                 "level": "ungraded",
                 "detail": "Clinic questions & WS review"
               },
               {
                 "hall": "hall2",
-                "start": "09:30",
-                "end": "14:30",
+                "start": "10:00",
+                "end": "15:00",
                 "kind": "closed",
                 "level": "ungraded"
               },
               {
                 "hall": "hall1",
-                "start": "10:00",
-                "end": "10:30",
-                "title": "Clinic Jive",
-                "level": "ungraded",
-                "detail": "Clinic questions & WS review"
-              },
-              {
-                "hall": "hall1",
                 "start": "10:30",
                 "end": "11:00",
-                "title": "Workshop Quickstep",
+                "title": "Clinic Jive",
                 "level": "ungraded",
                 "detail": "Clinic questions & WS review"
               },
@@ -469,22 +461,30 @@
                 "hall": "hall1",
                 "start": "11:00",
                 "end": "11:30",
-                "title": "Clinic Rumba",
+                "title": "Workshop Quickstep",
                 "level": "ungraded",
                 "detail": "Clinic questions & WS review"
               },
               {
                 "hall": "hall1",
                 "start": "11:30",
-                "end": "13:00",
+                "end": "12:00",
+                "title": "Clinic Rumba",
+                "level": "ungraded",
+                "detail": "Clinic questions & WS review"
+              },
+              {
+                "hall": "hall1",
+                "start": "12:00",
+                "end": "13:30",
                 "title": "Workshop Rumba Ph IV/V",
                 "level": "intermediate",
                 "detail": "Johanna & Stefan Burger"
               },
               {
                 "hall": "hall1",
-                "start": "13:00",
-                "end": "14:30",
+                "start": "13:30",
+                "end": "15:00",
                 "title": "Farewell Rounds Ph II–IV",
                 "level": "ungraded",
                 "detail": "RDC & Cuers from the floor",
