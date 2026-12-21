@@ -67,7 +67,6 @@ export function HomePage({ lang }: { lang: Lang }) {
               {event.location.name}
             </h2>
             <p className="event-address">{event.location.displayAddress}</p>
-            <p className="event-status">{t(event.statusText, lang)}</p>
             <p className="event-links">
               {infoPages.map((key) => (
                 <a key={key} href={href(key, lang)}>

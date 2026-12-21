@@ -89,7 +89,7 @@ function SessionItem({
         {session.footnote && <span aria-hidden="true">*</span>}
       </p>
       <p className="session-meta">
-        <span className="session-hall">{hallLabel(session.hall, lang)} · </span>
+        <span className="sr-only">{hallLabel(session.hall, lang)} · </span>
         <time dateTime={timeOf(day.date, session.start)}>{session.start}</time>–
         <time dateTime={timeOf(day.date, session.end)}>{session.end}</time>
         {session.detail && ` · ${session.detail}`}
@@ -126,24 +126,29 @@ function ProgrammeDay({ day, lang }: { day: Day; lang: Lang }) {
           <time dateTime={day.date}>{day.dateLabel}</time>
         </span>
       </h2>
-      <div className="programme-halls" aria-hidden="true">
-        {halls.map((hall) => (
-          <p key={hall.id}>
-            {t(hall.label, lang)} · {hall.phases}
-          </p>
-        ))}
+      {/* Auf schmalen Bildschirmen seitlich scrollbar (Browser machen solche Bereiche selbst per Tastatur erreichbar). */}
+      <div className="programme-scroll">
+        <div className="programme-table">
+          <div className="programme-halls" aria-hidden="true">
+            {halls.map((hall) => (
+              <p key={hall.id}>
+                {t(hall.label, lang)} · {hall.phases}
+              </p>
+            ))}
+          </div>
+          <ol className="programme-grid">
+            {sessions.map((session) => (
+              <SessionItem
+                key={`${session.hall}-${session.start}`}
+                session={session}
+                day={day}
+                rows={rows}
+                lang={lang}
+              />
+            ))}
+          </ol>
+        </div>
       </div>
-      <ol className="programme-grid">
-        {sessions.map((session) => (
-          <SessionItem
-            key={`${session.hall}-${session.start}`}
-            session={session}
-            day={day}
-            rows={rows}
-            lang={lang}
-          />
-        ))}
-      </ol>
       {day.footnote && (
         <p className="programme-footnote">
           <span aria-hidden="true">* </span>

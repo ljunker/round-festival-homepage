@@ -38,7 +38,6 @@ test('home page and shared texts exist in German and English', () => {
     event.eyebrow,
     event.dateLabel,
     event.dateLabelAccessible,
-    event.statusText,
     actions.calendar.label,
     organizationsTitle,
     subpages.navLabel,

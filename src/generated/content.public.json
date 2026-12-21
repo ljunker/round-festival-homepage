@@ -7,8 +7,8 @@
       "en": "ECTA Round Dance Festival 2027 · Hamburg"
     },
     "description": {
-      "de": "ECTA Round Dance Festival vom 21. bis 23. Mai 2027 in der Sporthalle Wegenkamp in Hamburg-Stellingen. Weitere Informationen folgen.",
-      "en": "ECTA Round Dance Festival from 21 to 23 May 2027 at Sporthalle Wegenkamp in Hamburg-Stellingen. More information to follow."
+      "de": "ECTA Round Dance Festival vom 21. bis 23. Mai 2027 in der Sporthalle Wegenkamp in Hamburg-Stellingen: Programm, Preise, Anreise und Unterkunft.",
+      "en": "ECTA Round Dance Festival from 21 to 23 May 2027 at Sporthalle Wegenkamp in Hamburg-Stellingen: programme, prices, directions and accommodation."
     },
     "canonicalUrl": "https://round-festival.kryptikk.de",
     "imprintHref": null,
@@ -50,10 +50,6 @@
       "district": "Stellingen",
       "displayAddress": "Wegenkamp 7, 22527 Hamburg-Stellingen",
       "mapHref": "https://www.openstreetmap.org/way/26778202"
-    },
-    "statusText": {
-      "de": "Weitere Informationen folgen.",
-      "en": "More information to follow."
     }
   },
   "actions": {

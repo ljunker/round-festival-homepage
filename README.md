@@ -10,7 +10,7 @@ bei DejaVu Sans. Bewusst schlicht: keine Karten, Chips oder Deko-Icons (siehe `n
 Das Programm (`subpages.programme` in `src/content.de.json`) folgt den Programmseiten des Flyers
 `Round-Dance-Festival-2027_Flyer_Programm.pdf`: je Tag zwei Hallen nebeneinander, die Zeilen richten sich nach
 den Anfangs- und Endzeiten, ein Farbbalken zeigt das Niveau (Farben `levels` in `src/design-tokens.json`). Auf
-schmalen Bildschirmen wird daraus eine Liste nach Uhrzeit. Bei Änderungen am Programm das PDF in `src/public/`
+schmalen Bildschirmen bleiben die Hallen nebeneinander und das Programm lässt sich seitlich scrollen. Bei Änderungen am Programm das PDF in `src/public/`
 mit austauschen.
 
 Deutsch liegt unter `/`, Englisch unter `/en` (Umschalter oben rechts).
