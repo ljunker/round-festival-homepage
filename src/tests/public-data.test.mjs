@@ -69,7 +69,7 @@ test('directions page content is complete and bilingual', () => {
     page.tickets,
     page.title,
     page.mapLabel,
-    page.routesNavLabel,
+    page.routesHeading,
   ]) {
     assert.ok(isBilingual(text));
   }
@@ -79,7 +79,7 @@ test('directions page content is complete and bilingual', () => {
   }
   assert.ok(page.routes.length > 0);
   for (const route of page.routes) {
-    assert.ok(isBilingual(route.heading), route.id);
+    assert.ok(isBilingual(route.tab), route.id);
     assert.ok(route.options.length > 0, route.id);
     for (const option of route.options) {
       assert.ok(isBilingual(option.title), route.id);

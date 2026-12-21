@@ -18,7 +18,7 @@ Deutsch liegt unter `/`, Englisch unter `/en` (Umschalter oben rechts).
 | `src/app/(de)/`, `src/app/(en)/en/` | Routen: je Sprache ein eigenes Root-Layout (für `<html lang>`), die Seiten selbst rufen nur die Ansichten auf. Startseite `/` bzw. `/en`, Anreise `/directions` bzw. `/en/directions`, Unterkunft `/accommodation` bzw. `/en/accommodation` |
 | `src/app/_views/` | die drei Seiten (`home.tsx`, `directions.tsx`, `accommodation.tsx`), jeweils mit `lang`. Texte zweisprachig (`{ de, en }`) in `content.de.json`; Recherchequellen und Stand unter `editorial.researchSources`. Angaben (Fahrpläne, Hotels) vor dem Festival erneut prüfen |
 | `.claude/skills/hvv-fahrten/` | Skill zum Neuberechnen der ÖPNV-Verbindungen über die hvv-Fahrplanauskunft (Skript `scripts/hvv-verbindungen.cjs`, braucht Playwright) und zum Einpflegen in `content.de.json` |
-| `src/app/_components/` | gemeinsame Bausteine (HTML-Gerüst, Flächen, Kopf- und Fußzeile mit Sprachwechsel, Unterseiten-Rahmen, Liniennummern und Fahrtverlauf in `transit.tsx`) |
+| `src/app/_components/` | gemeinsame Bausteine (HTML-Gerüst, Flächen, Kopf- und Fußzeile mit Sprachwechsel, Unterseiten-Rahmen, Tabs in `tabs.tsx`, Liniennummern und kleine Fahrpläne als Zeitleiste in `transit.tsx`) |
 | `src/app/_lib/` | Sprachhilfen (`i18n.ts`: Pfade je Sprache, `t()`) und Metadaten je Seite (`metadata.ts`) |
 | `src/app/globals.css` | das gesamte CSS (ohne Framework) |
 | `src/public/` | Grafiken, Schriften (woff2 mit OFL-Lizenztexten), `og.png` (Vorschaubild für Links), Favicon |

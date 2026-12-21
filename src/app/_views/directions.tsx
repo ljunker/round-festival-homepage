@@ -1,5 +1,6 @@
 import content from '../../generated/content.public.json';
 import { Subpage } from '../_components/subpage';
+import { Tabs } from '../_components/tabs';
 import { Journey, LineBadge, type JourneyStep } from '../_components/transit';
 import { type Lang, t } from '../_lib/i18n';
 
@@ -34,59 +35,56 @@ export function DirectionsPage({ lang }: { lang: Lang }) {
         </>
       }
     >
-      <nav className="jump-nav" aria-label={t(page.routesNavLabel, lang)}>
-        {page.routes.map((route) => (
-          <a key={route.id} href={`#${route.id}`}>
-            {t(route.heading, lang)}
-          </a>
-        ))}
-        <a href="#night">{t(page.night.heading, lang)}</a>
-      </nav>
-
-      {page.routes.map((route) => (
-        <section
-          key={route.id}
-          id={route.id}
-          className="route"
-          aria-labelledby={`${route.id}-title`}
-        >
-          <h2 id={`${route.id}-title`} className="section-title">
-            {t(route.heading, lang)}
-          </h2>
-          <div className="route-options">
-            {route.options.map((option) => (
-              <div key={option.title.de} className="route-option">
-                <h3>
-                  {t(option.title, lang)}
-                  {option.total && (
-                    <span className="route-total">
-                      , {t(ui.about, lang)} {option.total} {t(ui.minutes, lang)}
-                    </span>
-                  )}
-                </h3>
-                <Journey
-                  steps={option.steps as JourneyStep[]}
-                  ui={ui}
-                  lang={lang}
-                />
-              </div>
-            ))}
-          </div>
-          {'facts' in route && route.facts && (
-            <p className="route-note">
-              {route.facts.map((fact, index) => (
-                <span key={fact.label.de}>
-                  {index > 0 && ' '}
-                  <strong>{t(fact.label, lang)}:</strong> {t(fact.value, lang)}.
-                </span>
-              ))}
-            </p>
-          )}
-          {'hint' in route && route.hint && (
-            <p className="route-note">{t(route.hint, lang)}</p>
-          )}
-        </section>
-      ))}
+      <section className="routes" aria-labelledby="routes-title">
+        <h2 id="routes-title" className="section-title">
+          {t(page.routesHeading, lang)}
+        </h2>
+        <Tabs
+          label={t(page.routesHeading, lang)}
+          tabs={page.routes.map((route) => ({
+            id: route.id,
+            label: t(route.tab, lang),
+            panel: (
+              <>
+                <div className="route-options">
+                  {route.options.map((option) => (
+                    <div key={option.title.de} className="route-option">
+                      <h3>
+                        {t(option.title, lang)}
+                        {option.total && (
+                          <span className="route-total">
+                            , {t(ui.about, lang)} {option.total}{' '}
+                            {t(ui.minutes, lang)}
+                          </span>
+                        )}
+                      </h3>
+                      <Journey
+                        steps={option.steps as JourneyStep[]}
+                        ui={ui}
+                        lang={lang}
+                      />
+                    </div>
+                  ))}
+                </div>
+                {'facts' in route && route.facts && (
+                  <p className="route-note">
+                    {route.facts.map((fact, index) => (
+                      <span key={fact.label.de}>
+                        {index > 0 && ' '}
+                        <strong>{t(fact.label, lang)}:</strong>{' '}
+                        {t(fact.value, lang)}.
+                      </span>
+                    ))}
+                  </p>
+                )}
+                {'hint' in route && route.hint && (
+                  <p className="route-note">{t(route.hint, lang)}</p>
+                )}
+              </>
+            ),
+          }))}
+        />
+      </section>
 
       <div className="directions-extra">
         <section className="timetable" aria-labelledby="timetable-title">
@@ -102,7 +100,11 @@ export function DirectionsPage({ lang }: { lang: Lang }) {
                   <th scope="col">{t(ui.route, lang)}</th>
                   {page.timetable.days.map((day) => (
                     <th key={day.de} scope="col" className="numeric">
-                      {t(day, lang)}
+                      {t(day, lang).split(' ')[0]}
+                      <span className="day-date">
+                        {' '}
+                        {t(day, lang).split(' ').slice(1).join(' ')}
+                      </span>
                     </th>
                   ))}
                 </tr>

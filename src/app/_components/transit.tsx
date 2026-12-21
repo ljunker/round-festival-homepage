@@ -1,3 +1,16 @@
+import {
+  ArrowUp,
+  ArrowUpLeft,
+  ArrowUpRight,
+  Bus,
+  Car,
+  CornerUpLeft,
+  CornerUpRight,
+  Flag,
+  Footprints,
+  TrainFront,
+} from 'lucide-react';
+
 import { type Bilingual, type Lang, t } from '../_lib/i18n';
 
 /* Linienfarben angelehnt an die Haltestellenschilder im hvv. */
@@ -45,13 +58,33 @@ export type JourneyStep = {
 export type JourneyUi = {
   towards: Bilingual;
   minutes: Bilingual;
-  walkTo: Bilingual;
-  to: Bilingual;
-  from: Bilingual;
+  walk: Bilingual;
   turns: Record<string, Bilingual>;
 };
 
-/* Fahrtverlauf als nummerierte Liste: Linie, Richtung, Ziel und Fahrzeit je Abschnitt. */
+const turnIcons = {
+  exit: ArrowUpRight,
+  'keep-left': ArrowUpLeft,
+  straight: ArrowUp,
+  left: CornerUpLeft,
+  right: CornerUpRight,
+  arrive: Flag,
+} as const;
+
+function StepIcon({ step }: { step: JourneyStep }) {
+  const Icon = step.turn
+    ? (turnIcons[step.turn as keyof typeof turnIcons] ?? Car)
+    : step.mode === 'walk'
+      ? Footprints
+      : step.mode === 'ubahn' || step.mode === 'sbahn'
+        ? TrainFront
+        : step.mode === 'car'
+          ? Car
+          : Bus;
+  return <Icon aria-hidden="true" size={16} strokeWidth={2} />;
+}
+
+/* Kleiner Fahrplan als senkrechte Zeitleiste: Linie, Richtung, Ziel und Fahrzeit je Abschnitt. */
 export function Journey({
   steps,
   ui,
@@ -63,40 +96,59 @@ export function Journey({
 }) {
   return (
     <ol className="journey">
-      {steps.map((step, index) => (
-        <li key={index}>
-          {step.line ? (
-            <>
-              <LineBadge mode={step.mode} line={step.line} />{' '}
-              {index === 0 && step.from && (
-                <>
-                  {t(ui.from, lang)} {step.from},{' '}
-                </>
-              )}
-              {step.direction && (
-                <>
-                  {t(ui.towards, lang)} {step.direction},{' '}
-                </>
-              )}
-              {t(ui.to, lang)} <strong>{step.to}</strong>
-            </>
-          ) : step.turn ? (
-            <>
-              {t(ui.turns[step.turn], lang)} <strong>{step.to}</strong>
-            </>
-          ) : (
-            <>
-              {t(ui.walkTo, lang)} <strong>{step.to}</strong>
-            </>
-          )}
-          {step.minutes !== null && (
-            <span className="journey-minutes">
-              , {step.minutes} {t(ui.minutes, lang)}
+      {steps.map((step, index) => {
+        const color = step.line ? lineColor(step.mode, step.line) : undefined;
+        return (
+          <li
+            key={index}
+            className={`journey-step${step.line ? ' journey-step-transit' : ''}`}
+            style={
+              color ? ({ '--line': color } as React.CSSProperties) : undefined
+            }
+          >
+            <span className="journey-icon">
+              <StepIcon step={step} />
             </span>
-          )}
-          {step.alt && <span className="journey-alt">{t(step.alt, lang)}</span>}
-        </li>
-      ))}
+            <div className="journey-body">
+              <p className="journey-head">
+                {step.line ? (
+                  <>
+                    <LineBadge mode={step.mode} line={step.line} />
+                    {step.direction && (
+                      <span className="journey-direction">
+                        {t(ui.towards, lang)} {step.direction}
+                      </span>
+                    )}
+                  </>
+                ) : (
+                  <span className="journey-label">
+                    {step.turn
+                      ? t(ui.turns[step.turn], lang)
+                      : t(ui.walk, lang)}
+                  </span>
+                )}
+              </p>
+              <p className="journey-route">
+                {step.from && (
+                  <>
+                    <span className="journey-from">{step.from}</span>{' '}
+                    <span aria-hidden="true" className="journey-from">
+                      →
+                    </span>{' '}
+                  </>
+                )}
+                <strong>{step.to}</strong>
+              </p>
+              {step.alt && <p className="journey-alt">{t(step.alt, lang)}</p>}
+            </div>
+            {step.minutes !== null && (
+              <span className="journey-minutes">
+                {step.minutes} {t(ui.minutes, lang)}
+              </span>
+            )}
+          </li>
+        );
+      })}
     </ol>
   );
 }

@@ -435,9 +435,9 @@
       "routes": [
         {
           "id": "hbf",
-          "heading": {
-            "de": "Ab Hauptbahnhof und ZOB",
-            "en": "From Hauptbahnhof and ZOB"
+          "tab": {
+            "de": "Hauptbahnhof / ZOB",
+            "en": "Hauptbahnhof / ZOB"
           },
           "options": [
             {
@@ -521,9 +521,9 @@
         },
         {
           "id": "dammtor-altona",
-          "heading": {
-            "de": "Ab Dammtor und Altona",
-            "en": "From Dammtor and Altona"
+          "tab": {
+            "de": "Dammtor / Altona",
+            "en": "Dammtor / Altona"
           },
           "options": [
             {
@@ -594,9 +594,9 @@
         },
         {
           "id": "airport",
-          "heading": {
-            "de": "Vom Flughafen",
-            "en": "From the airport"
+          "tab": {
+            "de": "Flughafen",
+            "en": "Airport"
           },
           "options": [
             {
@@ -740,9 +740,9 @@
         },
         {
           "id": "car",
-          "heading": {
-            "de": "Mit dem Auto",
-            "en": "By car"
+          "tab": {
+            "de": "Auto",
+            "en": "Car"
           },
           "options": [
             {
@@ -1067,21 +1067,13 @@
             "en": "Destination"
           }
         },
-        "walkTo": {
-          "de": "Zu Fuß bis",
-          "en": "Walk to"
-        },
-        "to": {
-          "de": "bis",
-          "en": "to"
-        },
-        "from": {
-          "de": "ab",
-          "en": "from"
-        },
         "about": {
           "de": "etwa",
           "en": "about"
+        },
+        "walk": {
+          "de": "Zu Fuß",
+          "en": "Walk"
         }
       },
       "homeLinkLabel": {
@@ -1092,9 +1084,9 @@
         "de": "Karte",
         "en": "Map"
       },
-      "routesNavLabel": {
-        "de": "Wege zur Halle",
-        "en": "Ways to the hall"
+      "routesHeading": {
+        "de": "Verbindungen",
+        "en": "Connections"
       }
     },
     "navLabel": {
