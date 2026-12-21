@@ -1,3 +1,4 @@
+import { ExternalLink } from 'lucide-react';
 import content from '../../generated/content.public.json';
 import { Subpage } from '../_components/subpage';
 import { Tabs } from '../_components/tabs';
@@ -26,8 +27,10 @@ export function DirectionsPage({ lang }: { lang: Lang }) {
             {page.mapLinks.map((link, index) => (
               <span key={link.href}>
                 {index > 0 && ' · '}
-                <a href={link.href} rel="noopener">
+                <a href={link.href} target="_blank" rel="noopener noreferrer">
                   {t(link.label, lang)}
+                  <ExternalLink className="external-icon" aria-hidden="true" size={12} />
+                  <span className="sr-only"> ({t(ui.newTab, lang)})</span>
                 </a>
               </span>
             ))}

@@ -423,7 +423,7 @@
               "de": "hvv-Fahrplanauskunft",
               "en": "hvv journey planner"
             },
-            "href": "https://www.hvv.de/de/fahrplaene/fahrplanauskunft"
+            "href": "https://geofox.hvv.de/web/de/connections?destination=Wegenkamp%207%2C%20Hamburg"
           }
         ],
         "navLabel": {
@@ -1027,6 +1027,10 @@
           "en": "All details without guarantee, based on the hvv journey planner as of December 2026. Please check before travelling"
         },
         "ui": {
+          "newTab": {
+            "de": "öffnet in neuem Tab",
+            "en": "opens in a new tab"
+          },
           "towards": {
             "de": "Richtung",
             "en": "towards"
